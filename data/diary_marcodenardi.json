@@ -1419,5 +1419,17 @@
   "tmdb": 1154730,
   "url": "https://letterboxd.com/marcodenardi/film/la-gradiva/",
   "review": ""
+ },
+ "letterboxd-watch-1607204690": {
+  "guid": "letterboxd-watch-1607204690",
+  "title": "The Place Beyond the Pines",
+  "year": 2012,
+  "rating": 4.0,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-11-29",
+  "tmdb": 97367,
+  "url": "https://letterboxd.com/marcodenardi/film/the-place-beyond-the-pines/",
+  "review": ""
  }
 }

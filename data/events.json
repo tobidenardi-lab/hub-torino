@@ -101,8 +101,8 @@
  {
   "title": "Effetto VR!",
   "venue": "Il Cinema in Virtual Reality",
-  "start": "2026-11-30",
-  "end": "2026-11-30",
+  "start": "2026-12-01",
+  "end": "2026-12-01",
   "kind": "evento",
   "tag": "cinema",
   "desc": "",
@@ -118,17 +118,6 @@
   "tag": "cinema",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/tff-torino-film-festival-44-edizione",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Pinerolo accende il Natale: luci, spettacoli, mercatini e iniziative per tutta la città",
-  "venue": "Torino",
-  "start": "2026-11-28",
-  "end": "2027-01-10",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/pinerolo-accende-il-natale-luci-spettacoli-mercatini-e-iniziative-per-tutta-la-citta",
   "source": "Turismo Torino"
  },
  {
@@ -198,17 +187,6 @@
   "source": "Turismo Torino"
  },
  {
-  "title": "Una Mole di Panettoni 2026",
-  "venue": "Torino",
-  "start": "2026-11-27",
-  "end": "2026-11-28",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/una-mole-di-panettoni-2026",
-  "source": "Turismo Torino"
- },
- {
   "title": "La nuova stagione del Teatro Sociale 2026-2027",
   "venue": "Torino",
   "start": "2026-11-21",
@@ -261,6 +239,17 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/teatro-colosseo-stagione-2026-2027",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Di padre in figlio. L'universo grafico di Giambattista e Giandomenico Tiepolo",
+  "venue": "Torino",
+  "start": "2026-10-15",
+  "end": "2027-01-17",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/di-padre-in-figlio-l-universo-grafico-di-giambattista-e-giandomenico-tiepolo",
   "source": "Turismo Torino"
  },
  {
