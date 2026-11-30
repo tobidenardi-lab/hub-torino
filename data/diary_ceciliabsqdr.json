@@ -1714,5 +1714,29 @@
   "tmdb": 4837,
   "url": "https://letterboxd.com/ceciliabsqdr/film/la-collectionneuse/",
   "review": "Haydée walked so Samantha Jones could run. 🙌🏼"
+ },
+ "letterboxd-review-1609705328": {
+  "guid": "letterboxd-review-1609705328",
+  "title": "The Girl on a Motorcycle",
+  "year": 1968,
+  "rating": 1.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-11-29",
+  "tmdb": 29722,
+  "url": "https://letterboxd.com/ceciliabsqdr/film/the-girl-on-a-motorcycle/",
+  "review": "No allora…...film OVVIAMENTE visto solo per Alain Delon, soltanto per la sua presenza ci vorrebbero 5 stelle, ma veramente troppo strano non mi è piaciuto per nulla"
+ },
+ "letterboxd-watch-1609702949": {
+  "guid": "letterboxd-watch-1609702949",
+  "title": "Spirited Away",
+  "year": 2001,
+  "rating": 5.0,
+  "like": true,
+  "rewatch": true,
+  "watched": "2026-11-28",
+  "tmdb": 129,
+  "url": "https://letterboxd.com/ceciliabsqdr/film/spirited-away/1/",
+  "review": ""
  }
 }

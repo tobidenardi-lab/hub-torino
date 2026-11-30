@@ -101,8 +101,8 @@
  {
   "title": "Effetto VR!",
   "venue": "Il Cinema in Virtual Reality",
-  "start": "2026-12-01",
-  "end": "2026-12-01",
+  "start": "2026-12-02",
+  "end": "2026-12-02",
   "kind": "evento",
   "tag": "cinema",
   "desc": "",
@@ -118,39 +118,6 @@
   "tag": "cinema",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/tff-torino-film-festival-44-edizione",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Musica in Prossimità 2026",
-  "venue": "Torino",
-  "start": "2026-11-27",
-  "end": "2026-11-29",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/musica-in-prossimita-2026",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Giorgio De Chirico",
-  "venue": "Torino",
-  "start": "2026-11-14",
-  "end": "2026-12-20",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/giorgio-de-chirico",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Gabriele Basilico: paesaggio industriale Olivetti",
-  "venue": "Torino",
-  "start": "2026-11-05",
-  "end": "2026-12-31",
-  "kind": "mostra",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/gabriele-basilico-paesaggio-industriale-olivetti",
   "source": "Turismo Torino"
  },
  {
@@ -173,17 +140,6 @@
   "tag": "cinema",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/saetta-mc-queen-al-museo",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Banksy. Street is the Museum",
-  "venue": "Torino",
-  "start": "2026-10-22",
-  "end": "2027-01-31",
-  "kind": "mostra",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/banksy-street-is-the-museum",
   "source": "Turismo Torino"
  },
  {
@@ -250,6 +206,72 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/di-padre-in-figlio-l-universo-grafico-di-giambattista-e-giandomenico-tiepolo",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Luci d'Artista",
+  "venue": "Torino",
+  "start": "2026-10-23",
+  "end": "2027-01-10",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/luci-dartista",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Luci d'Artista - Tour guidati gratuiti",
+  "venue": "Torino",
+  "start": "2026-11-21",
+  "end": "2026-12-19",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/luci-d-artista-tour-guidati-gratuiti",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Mercatini di Natale nelle Valli 2026",
+  "venue": "Torino",
+  "start": "2026-11-29",
+  "end": "2026-12-13",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/mercatini-di-natale-nelle-valli-2026",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Laboratori LEGO Education",
+  "venue": "Torino",
+  "start": "2026-11-30",
+  "end": "2027-01-05",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/laboratori-lego-education",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Natale in Giostra 2026",
+  "venue": "Torino",
+  "start": "2026-11-28",
+  "end": "2027-01-06",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/natale-in-giostra-2026",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Muri che uniscono, colori che raccontano",
+  "venue": "Torino",
+  "start": "2026-11-28",
+  "end": "2026-12-24",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/muri-che-uniscono-colori-che-raccontano",
   "source": "Turismo Torino"
  },
  {

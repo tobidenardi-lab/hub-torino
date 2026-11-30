@@ -3,6 +3,149 @@
   {
    "date": "2026-12-03",
    "times": [
+    "16:00"
+   ],
+   "title": "Mustang",
+   "director": "K. Smutniak",
+   "year": 2026,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-03",
+   "times": [
+    "20:00"
+   ],
+   "title": "Reel Rock",
+   "director": "",
+   "year": null,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-03",
+   "times": [
+    "16:00",
+    "18:15",
+    "20:30"
+   ],
+   "title": "Mustang",
+   "director": "K. Smutniak",
+   "year": 2026,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-09",
+   "times": [
+    "16:00",
+    "20:30"
+   ],
+   "title": "Mustang",
+   "director": "K. Smutniak",
+   "year": 2026,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-09",
+   "times": [
+    "18:00"
+   ],
+   "title": "La notte dei morti viventi",
+   "director": "G. A. Romero",
+   "year": 1968,
+   "room": null,
+   "note": "Il film è introdotto da Sabrina Negri"
+  },
+  {
+   "date": "2026-12-03",
+   "times": [
+    "16:00",
+    "18:00",
+    "20:30"
+   ],
+   "title": "Il fuoco che ti porti dentro",
+   "director": "E. De Angelis",
+   "year": 2026,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-04",
+   "times": [
+    "16:00",
+    "18:00"
+   ],
+   "title": "Il fuoco che ti porti dentro",
+   "director": "E. De Angelis",
+   "year": 2026,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-04",
+   "times": [
+    "20:30"
+   ],
+   "title": "Alice nel paese dei coloni",
+   "director": "Yanis Mhamdi",
+   "year": 2026,
+   "room": null,
+   "note": "Il film è introdotto da un videomessaggio del regista"
+  },
+  {
+   "date": "2026-12-04",
+   "times": [
+    "16:00",
+    "18:00",
+    "20:30"
+   ],
+   "title": "Il fuoco che ti porti dentro",
+   "director": "E. De Angelis",
+   "year": 2026,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-07",
+   "times": [
+    "16:00",
+    "18:00"
+   ],
+   "title": "Il fuoco che ti porti dentro",
+   "director": "E. De Angelis",
+   "year": 2026,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-07",
+   "times": [
+    "20:30"
+   ],
+   "title": "Hans Clemer- Biografia non autorizzata",
+   "director": "F. Valla",
+   "year": 2026,
+   "room": null,
+   "note": "Al termine incontro con Fredo Valla e Fabio Ferrero"
+  },
+  {
+   "date": "2026-12-07",
+   "times": [
+    "16:00",
+    "18:00",
+    "20:30"
+   ],
+   "title": "Il fuoco che ti porti dentro",
+   "director": "E. De Angelis",
+   "year": 2026,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-03",
+   "times": [
     "15:45"
    ],
    "title": "Cenere e diamanti",
@@ -19,17 +162,6 @@
    "title": "Girl in the Night",
    "director": "L. Marčetić",
    "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-03",
-   "times": [
-    "20:00"
-   ],
-   "title": "Sala 1 Reel Rock",
-   "director": "",
-   "year": null,
    "room": null,
    "note": ""
   },
@@ -54,17 +186,6 @@
    "year": 2025,
    "room": null,
    "note": "Il film è introdotto da Yeh Ju-fen (produttrice) e Chen Yu-hsun (regista)"
-  },
-  {
-   "date": "2026-12-04",
-   "times": [
-    "20:30"
-   ],
-   "title": "Sala 2 Alice nel paese dei coloni",
-   "director": "Yanis Mhamdi",
-   "year": 2026,
-   "room": null,
-   "note": ""
   },
   {
    "date": "2026-12-05",
@@ -153,17 +274,6 @@
    "year": 1979,
    "room": null,
    "note": ""
-  },
-  {
-   "date": "2026-12-07",
-   "times": [
-    "20:30"
-   ],
-   "title": "Sala 2 Hans Clemer- Biografia non autorizzata",
-   "director": "F. Valla",
-   "year": 2026,
-   "room": null,
-   "note": "Al termine incontro con Fredo Valla e Fabio Ferrero"
   },
   {
    "date": "2026-12-08",
