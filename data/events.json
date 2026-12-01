@@ -101,12 +101,23 @@
  {
   "title": "Effetto VR!",
   "venue": "Il Cinema in Virtual Reality",
-  "start": "2026-12-02",
-  "end": "2026-12-02",
+  "start": "2026-12-03",
+  "end": "2026-12-03",
   "kind": "evento",
   "tag": "cinema",
   "desc": "",
-  "url": "https://www.museocinema.it/it/attivita/salita-piedi-della-cupola-visita-autonoma-accompagnata-0",
+  "url": "https://www.museocinema.it/it/attivita/alla-scoperta-del-museo",
+  "source": "Museo Nazionale del Cinema"
+ },
+ {
+  "title": "Cinema Massimo",
+  "venue": "1h30",
+  "start": "2026-12-05",
+  "end": "2026-12-05",
+  "kind": "evento",
+  "tag": "cinema",
+  "desc": "",
+  "url": "https://www.museocinema.it/it/attivita/tavola-rotonda-rassegna-viaggio-taiwan-memoria-e-liberta",
   "source": "Museo Nazionale del Cinema"
  },
  {
@@ -118,6 +129,28 @@
   "tag": "cinema",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/tff-torino-film-festival-44-edizione",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Giorgio De Chirico",
+  "venue": "Torino",
+  "start": "2026-11-14",
+  "end": "2026-12-20",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/giorgio-de-chirico",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Gabriele Basilico: paesaggio industriale Olivetti",
+  "venue": "Torino",
+  "start": "2026-11-05",
+  "end": "2026-12-31",
+  "kind": "mostra",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/gabriele-basilico-paesaggio-industriale-olivetti",
   "source": "Turismo Torino"
  },
  {
@@ -143,6 +176,17 @@
   "source": "Turismo Torino"
  },
  {
+  "title": "Banksy. Street is the Museum",
+  "venue": "Torino",
+  "start": "2026-10-22",
+  "end": "2027-01-31",
+  "kind": "mostra",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/banksy-street-is-the-museum",
+  "source": "Turismo Torino"
+ },
+ {
   "title": "La nuova stagione del Teatro Sociale 2026-2027",
   "venue": "Torino",
   "start": "2026-11-21",
@@ -162,17 +206,6 @@
   "tag": "fotografia",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/world-press-photo-exhibition-2026",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Yayoi Kusama. Infinity Mirrored Room",
-  "venue": "Torino",
-  "start": "2026-10-31",
-  "end": "2027-02-25",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/yayoi-kusama-infinity-mirrored-room",
   "source": "Turismo Torino"
  },
  {
@@ -220,6 +253,28 @@
   "source": "Turismo Torino"
  },
  {
+  "title": "Gaming. La Biblioteca si mette in... gioco!",
+  "venue": "Torino",
+  "start": "2026-12-01",
+  "end": "2026-12-01",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/gaming-la-biblioteca-si-mette-in-gioco-2",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Le Finestre dell'Avvento - Melezet",
+  "venue": "Torino",
+  "start": "2026-12-01",
+  "end": "2026-12-24",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/le-finestre-dell-avvento-melezet",
+  "source": "Turismo Torino"
+ },
+ {
   "title": "Luci d'Artista - Tour guidati gratuiti",
   "venue": "Torino",
   "start": "2026-11-21",
@@ -228,50 +283,6 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/luci-d-artista-tour-guidati-gratuiti",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Mercatini di Natale nelle Valli 2026",
-  "venue": "Torino",
-  "start": "2026-11-29",
-  "end": "2026-12-13",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/mercatini-di-natale-nelle-valli-2026",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Laboratori LEGO Education",
-  "venue": "Torino",
-  "start": "2026-11-30",
-  "end": "2027-01-05",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/laboratori-lego-education",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Natale in Giostra 2026",
-  "venue": "Torino",
-  "start": "2026-11-28",
-  "end": "2027-01-06",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/natale-in-giostra-2026",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Muri che uniscono, colori che raccontano",
-  "venue": "Torino",
-  "start": "2026-11-28",
-  "end": "2026-12-24",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/muri-che-uniscono-colori-che-raccontano",
   "source": "Turismo Torino"
  },
  {

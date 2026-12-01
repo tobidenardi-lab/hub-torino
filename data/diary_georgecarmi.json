@@ -2170,5 +2170,29 @@
   "tmdb": 193610,
   "url": "https://letterboxd.com/georgecarmi/film/the-other-woman-2014/",
   "review": "leslie mann is one of our all-time greats."
+ },
+ "letterboxd-review-1610810857": {
+  "guid": "letterboxd-review-1610810857",
+  "title": "Home Alone",
+  "year": 1990,
+  "rating": 4.5,
+  "like": true,
+  "rewatch": true,
+  "watched": "2026-11-30",
+  "tmdb": 771,
+  "url": "https://letterboxd.com/georgecarmi/film/home-alone/1/",
+  "review": "essential."
+ },
+ "letterboxd-review-1610413307": {
+  "guid": "letterboxd-review-1610413307",
+  "title": "Killers of the Flower Moon",
+  "year": 2023,
+  "rating": 3.5,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-11-30",
+  "tmdb": 466420,
+  "url": "https://letterboxd.com/georgecarmi/film/killers-of-the-flower-moon/",
+  "review": "i wish the casting director did a better job."
  }
 }

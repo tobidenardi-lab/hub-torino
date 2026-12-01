@@ -1,4 +1,4 @@
-embre 2026</span>
+mbre 2026</span>
 
 		</div>
 	</div>
@@ -58,7 +58,7 @@ embre 2026</span>
 								<div class="primary-column mostre">
 					
 											<h2 class="francois-one portal-title">
-							Tutte le <span class="mostre-portal-big">Mostre</span> di Gennaio 2027 a Torino						</h2>
+							Tutte le <span class="mostre-portal-big">Mostre</span> di Febbraio 2027 a Torino						</h2>
 						<ul class="event-list">
 							<li class="clearfix">
 	    <a href="/calendario-arte/torino/mostra-roberto-capucci-vestire-le-muse-104648" class="link_mostre_list">
