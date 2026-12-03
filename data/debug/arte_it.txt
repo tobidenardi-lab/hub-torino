@@ -61,6 +61,20 @@ mbre 2026</span>
 							Tutte le <span class="mostre-portal-big">Mostre</span> di Febbraio 2027 a Torino						</h2>
 						<ul class="event-list">
 							<li class="clearfix">
+	    <a href="/calendario-arte/torino/mostra-andrea-gastaldi-un-pittore-intellettuale-nella-torino-dell-ottocento-104847" class="link_mostre_list">
+    	<span class="thumb"><img src="https://www.arte.it/foto/138x138/21/161835-unnamed_1_.jpg"  alt="Andrea Gastaldi. Un pittore intellettuale nella Torino dell’Ottocento" /></span>
+        <span class="cont_txt">
+			<span class="data">Dal 3 Dicembre 2026 al 4 Aprile 2027</span>             <span class="occhiello">
+            	<span class="citta">Torino</span>				 | 				GAM – Galleria Civica d’Arte Moderna e Contemporanea            </span>
+            <span class="title">
+				<h2>Andrea Gastaldi. Un pittore intellettuale nella Torino dell’Ottocento</h2>
+			</span>            <span class="sommario">Sono passati 200 anni dalla nascita di Andrea Gastaldi, uno dei principali protagonisti della pittura italiana del XIX Secolo. A celebrazione di quest...</span>
+            <span class="l_tutto">&nbsp;</span>
+        </span>
+    </a>
+    
+</li>
+<li class="clearfix">
 	    <a href="/calendario-arte/torino/mostra-roberto-capucci-vestire-le-muse-104648" class="link_mostre_list">
     	<span class="thumb"><img src="https://www.arte.it/foto/138x138/1e/161571-_V2A1076.jpg"  alt="Roberto Capucci. Vestire LE muse" /></span>
         <span class="cont_txt">
@@ -113,23 +127,4 @@ mbre 2026</span>
 			</span>            <span class="sommario">Castello di Rivoli Museo d&rsquo;Arte Contemporanea, Fondazione Merz, GAM &ndash; Galleria Civica d&rsquo;Arte Moderna e Contemporanea di Torino si un...</span>
             <span class="l_tutto">&nbsp;</span>
         </span>
-    </a>
-    
-</li>
-<li class="clearfix">
-	    <a href="/calendario-arte/torino/mostra-marisa-merz-la-danza-delle-ore-103931" class="link_mostre_list">
-    	<span class="thumb"><img src="https://www.arte.it/foto/138x138/fb/160538-6.jpg"  alt="Marisa Merz. La danza delle ore" /></span>
-        <span class="cont_txt">
-			<span class="data">Dal 29 Ottobre 2026 al 4 Aprile 2027</span>             <span class="occhiello">
-            	<span class="citta">Torino</span>				 | 				Sedi varie            </span>
-            <span class="title">
-				<h2>Marisa Merz. La danza delle ore</h2>
-			</span>            <span class="sommario">Castello di Rivoli Museo d&rsquo;Arte Contemporanea, Fondazione Merz, GAM &ndash; Galleria Civica d&rsquo;Arte Moderna e Contemporanea di Torino si un...</span>
-            <span class="l_tutto">&nbsp;</span>
-        </span>
-    </a>
-    
-</li>
-<li class="clearfix">
-	    <a href="/calendario-arte/torino/mostra-song-dong-soul-out-104582" class="link_mostre_list">
-    	<span class="thumb"><
+ 

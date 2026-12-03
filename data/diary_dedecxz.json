@@ -1618,5 +1618,29 @@
   "tmdb": 1765072,
   "url": "https://letterboxd.com/dedecxz/film/you-can-see-everything/1/",
   "review": ""
+ },
+ "letterboxd-watch-1613153691": {
+  "guid": "letterboxd-watch-1613153691",
+  "title": "The Hunger Games: Sunrise on the Reaping",
+  "year": 2026,
+  "rating": 3.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-02",
+  "tmdb": 1300968,
+  "url": "https://letterboxd.com/dedecxz/film/the-hunger-games-sunrise-on-the-reaping/",
+  "review": ""
+ },
+ "letterboxd-watch-1613153392": {
+  "guid": "letterboxd-watch-1613153392",
+  "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+  "year": 2023,
+  "rating": 3.5,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-02",
+  "tmdb": 695721,
+  "url": "https://letterboxd.com/dedecxz/film/the-hunger-games-the-ballad-of-songbirds-snakes/",
+  "review": ""
  }
 }

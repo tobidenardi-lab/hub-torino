@@ -1702,5 +1702,29 @@
   "tmdb": 116,
   "url": "https://letterboxd.com/pippega/film/match-point/",
   "review": ""
+ },
+ "letterboxd-watch-1612847860": {
+  "guid": "letterboxd-watch-1612847860",
+  "title": "The Hunchback, Soul of Paris",
+  "year": 2026,
+  "rating": 3.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-02",
+  "tmdb": 1480665,
+  "url": "https://letterboxd.com/pippega/film/the-hunchback-soul-of-paris/",
+  "review": ""
+ },
+ "letterboxd-watch-1612702523": {
+  "guid": "letterboxd-watch-1612702523",
+  "title": "Heist",
+  "year": 2001,
+  "rating": 3.5,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-02",
+  "tmdb": 11088,
+  "url": "https://letterboxd.com/pippega/film/heist/",
+  "review": ""
  }
 }
