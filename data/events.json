@@ -33,17 +33,6 @@
   "source": "CAMERA - mostre"
  },
  {
-  "title": "Light-years Away",
-  "venue": "CAMERA",
-  "start": "2026-12-03",
-  "end": "2026-12-03",
-  "kind": "conferenza",
-  "tag": "fotografia",
-  "desc": "",
-  "url": "https://camera.to/incontri/light-years-away/",
-  "source": "CAMERA - incontri"
- },
- {
   "title": "The Yokohama Project",
   "venue": "CAMERA",
   "start": "2026-12-14",
@@ -88,17 +77,6 @@
   "source": "CAMERA - incontri"
  },
  {
-  "title": "Effetto VR!",
-  "venue": "Il Cinema in Virtual Reality",
-  "start": "2026-12-05",
-  "end": "2026-12-05",
-  "kind": "evento",
-  "tag": "cinema",
-  "desc": "",
-  "url": "https://www.museocinema.it/it/attivita/laboratorio-di-effetti-speciali",
-  "source": "Museo Nazionale del Cinema"
- },
- {
   "title": "Cinema Massimo",
   "venue": "1h30",
   "start": "2026-12-05",
@@ -108,6 +86,17 @@
   "desc": "",
   "url": "https://www.museocinema.it/it/attivita/tavola-rotonda-rassegna-viaggio-taiwan-memoria-e-liberta",
   "source": "Museo Nazionale del Cinema"
+ },
+ {
+  "title": "Il villaggio di Natale a Torino 2026/2027",
+  "venue": "Torino",
+  "start": "2026-12-04",
+  "end": "2027-01-06",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/il-villaggio-di-natale-a-torino-2026-2027",
+  "source": "Turismo Torino"
  },
  {
   "title": "Giorgio De Chirico",
@@ -242,6 +231,17 @@
   "source": "Turismo Torino"
  },
  {
+  "title": "Natale di Capitale 2026",
+  "venue": "Torino",
+  "start": "2026-11-28",
+  "end": "2027-01-06",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/natale-di-capitale-2026",
+  "source": "Turismo Torino"
+ },
+ {
   "title": "Teatrino di Natale 2026/2027",
   "venue": "Torino",
   "start": "2026-11-28",
@@ -250,28 +250,6 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/teatrino-di-natale-2026-2027",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Le Finestre dell'Avvento - Melezet",
-  "venue": "Torino",
-  "start": "2026-12-01",
-  "end": "2026-12-24",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/le-finestre-dell-avvento-melezet",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Luci d'Artista - Tour guidati gratuiti",
-  "venue": "Torino",
-  "start": "2026-11-21",
-  "end": "2026-12-19",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/luci-d-artista-tour-guidati-gratuiti",
   "source": "Turismo Torino"
  },
  {

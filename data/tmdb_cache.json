@@ -1822,5 +1822,37 @@
    "it will happen tonight",
    "succedera questa notte"
   ]
+ },
+ "altra notte violenta e silenziosa|2026": {
+  "id": 1078446,
+  "titles": [
+   "altra notte violenta e silenziosa",
+   "violent night 2"
+  ]
+ },
+ "behemoth|2015": {
+  "id": 55248,
+  "titles": [
+   "behemoth"
+  ]
+ },
+ "ritorno a buenos aires|2026": {
+  "id": 1597199,
+  "titles": [
+   "back to buenos aires",
+   "ritorno a buenos aires"
+  ]
+ },
+ "shrek|2001": {
+  "id": 808,
+  "titles": [
+   "shrek"
+  ]
+ },
+ "spider man brand new day|2026": {
+  "id": 969681,
+  "titles": [
+   "spider man brand new day"
+  ]
  }
 }

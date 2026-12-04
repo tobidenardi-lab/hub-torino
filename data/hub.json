@@ -1,6 +1,6 @@
 {
- "generated": "03/12/2026 04:09 UTC",
- "today": "2026-12-03",
+ "generated": "04/12/2026 05:29 UTC",
+ "today": "2026-12-04",
  "title": "Torino Culturale",
  "me": "tobi_2117",
  "friends": [
@@ -203,6 +203,76 @@
    "lb_url": null
   },
   {
+   "title": "Un'Altra Notte Violenta E Silenziosa",
+   "year": 2026,
+   "slug": "unaltra-notte-violenta-e-silenziosa",
+   "director": "",
+   "showings": [
+    {
+     "cinema": "Ideal Cityplex",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "19:20",
+       "vo": false
+      },
+      {
+       "t": "21:30",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "Massaua Cityplex",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "16:30",
+       "vo": false
+      },
+      {
+       "t": "21:40",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "The Space Torino",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "19:55",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "UCI Lingotto",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "17:10",
+       "vo": false
+      },
+      {
+       "t": "22:00",
+       "vo": false
+      }
+     ],
+     "room": null
+    }
+   ],
+   "notes": [],
+   "tmdb": 1078446,
+   "seen_by": [],
+   "watchlist": false,
+   "i_seen": false,
+   "lb_url": "https://letterboxd.com/tmdb/1078446/"
+  },
+  {
    "title": "Gli Anni Del Padre",
    "year": 2026,
    "slug": "gli-anni-del-padre",
@@ -210,7 +280,7 @@
    "showings": [
     {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "14:00",
@@ -259,8 +329,19 @@
    "director": "",
    "showings": [
     {
+     "cinema": "Centrale",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "17:00",
+       "vo": true
+      }
+     ],
+     "room": null
+    },
+    {
      "cinema": "Nazionale",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:30",
@@ -307,14 +388,14 @@
    "lb_url": "https://letterboxd.com/tmdb/17295/"
   },
   {
-   "title": "Behemoth! Una Vita. Da Ricomporre.",
-   "year": 2026,
+   "title": "Behemoth",
+   "year": 2015,
    "slug": "behemoth",
    "director": "",
    "showings": [
     {
      "cinema": "Greenwich Village",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:30",
@@ -326,10 +407,58 @@
       }
      ],
      "room": null
+    }
+   ],
+   "notes": [],
+   "tmdb": 55248,
+   "seen_by": [],
+   "watchlist": false,
+   "i_seen": false,
+   "lb_url": "https://letterboxd.com/tmdb/55248/"
+  },
+  {
+   "title": "Behemoth! Una Vita. Da Ricomporre.",
+   "year": 2026,
+   "slug": "behemoth",
+   "director": "",
+   "showings": [
+    {
+     "cinema": "Ideal Cityplex",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "18:30",
+       "vo": false
+      },
+      {
+       "t": "21:30",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "Movie Planet Lux",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "17:15",
+       "vo": false
+      },
+      {
+       "t": "19:50",
+       "vo": false
+      },
+      {
+       "t": "22:15",
+       "vo": false
+      }
+     ],
+     "room": null
     },
     {
      "cinema": "Reposi",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "19:35",
@@ -344,7 +473,7 @@
     },
     {
      "cinema": "Romano",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "16:00",
@@ -356,6 +485,28 @@
       },
       {
        "t": "21:15",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "The Space Torino",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "15:45",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "UCI Lingotto",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "14:15",
        "vo": false
       }
      ],
@@ -421,7 +572,7 @@
    "showings": [
     {
      "cinema": "Ideal Cityplex",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:15",
@@ -435,8 +586,34 @@
      "room": null
     },
     {
+     "cinema": "Massaua Cityplex",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "16:40",
+       "vo": false
+      },
+      {
+       "t": "21:50",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "The Space Torino",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "22:20",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "19:45",
@@ -475,7 +652,7 @@
    "showings": [
     {
      "cinema": "Romano",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:45",
@@ -533,10 +710,10 @@
    "showings": [
     {
      "cinema": "Centrale",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
-       "t": "17:25",
+       "t": "21:45",
        "vo": true
       }
      ],
@@ -683,7 +860,7 @@
    "showings": [
     {
      "cinema": "Due Giardini",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "16:00",
@@ -702,7 +879,7 @@
     },
     {
      "cinema": "Greenwich Village",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:30",
@@ -721,7 +898,7 @@
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:10",
@@ -893,7 +1070,7 @@
    "showings": [
     {
      "cinema": "Fratelli Marx",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "18:15",
@@ -943,7 +1120,7 @@
    "showings": [
     {
      "cinema": "Fratelli Marx",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "16:00",
@@ -969,31 +1146,6 @@
    "lb_url": "https://letterboxd.com/tmdb/1329664/"
   },
   {
-   "title": "Emilia Perez",
-   "year": 2024,
-   "slug": "emilia-perez",
-   "director": "",
-   "showings": [
-    {
-     "cinema": "Centrale",
-     "date": "2026-12-03",
-     "times": [
-      {
-       "t": "21:00",
-       "vo": true
-      }
-     ],
-     "room": null
-    }
-   ],
-   "notes": [],
-   "tmdb": 974950,
-   "seen_by": [],
-   "watchlist": false,
-   "i_seen": false,
-   "lb_url": "https://letterboxd.com/tmdb/974950/"
-  },
-  {
    "title": "L'Essere Amato",
    "year": 2026,
    "slug": "lessere-amato",
@@ -1001,7 +1153,7 @@
    "showings": [
     {
      "cinema": "Greenwich Village",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:30",
@@ -1088,7 +1240,7 @@
    "showings": [
     {
      "cinema": "Eliseo",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:45",
@@ -1107,7 +1259,7 @@
     },
     {
      "cinema": "Greenwich Village",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:30",
@@ -1126,7 +1278,7 @@
     },
     {
      "cinema": "Nazionale",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:45",
@@ -1268,10 +1420,10 @@
    "showings": [
     {
      "cinema": "Centrale",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
-       "t": "19:10",
+       "t": "15:00",
        "vo": true
       }
      ],
@@ -1395,7 +1547,7 @@
    "showings": [
     {
      "cinema": "Ideal Cityplex",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:00",
@@ -1410,14 +1562,10 @@
     },
     {
      "cinema": "Massaua Cityplex",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "17:20",
-       "vo": false
-      },
-      {
-       "t": "19:00",
        "vo": false
       }
      ],
@@ -1425,7 +1573,7 @@
     },
     {
      "cinema": "Reposi",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:25",
@@ -1439,8 +1587,27 @@
      "room": null
     },
     {
+     "cinema": "The Space Torino",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "14:20",
+       "vo": false
+      },
+      {
+       "t": "16:35",
+       "vo": false
+      },
+      {
+       "t": "18:35",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "14:00",
@@ -1451,7 +1618,7 @@
        "vo": false
       },
       {
-       "t": "17:45",
+       "t": "17:40",
        "vo": false
       }
      ],
@@ -1473,7 +1640,7 @@
    "showings": [
     {
      "cinema": "Ideal Cityplex",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:15",
@@ -1492,12 +1659,27 @@
     },
     {
      "cinema": "Massaua Cityplex",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
-       "t": "16:50",
+       "t": "16:40",
        "vo": false
       },
+      {
+       "t": "18:25",
+       "vo": false
+      },
+      {
+       "t": "21:30",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "Movie Planet Lux",
+     "date": "2026-12-04",
+     "times": [
       {
        "t": "21:15",
        "vo": false
@@ -1506,23 +1688,8 @@
      "room": null
     },
     {
-     "cinema": "Movie Planet Lux",
-     "date": "2026-12-03",
-     "times": [
-      {
-       "t": "18:00",
-       "vo": false
-      },
-      {
-       "t": "21:00",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
      "cinema": "Reposi",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:30",
@@ -1540,8 +1707,27 @@
      "room": null
     },
     {
+     "cinema": "The Space Torino",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "14:00",
+       "vo": false
+      },
+      {
+       "t": "21:40",
+       "vo": false
+      },
+      {
+       "t": "22:30",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "14:10",
@@ -1560,7 +1746,7 @@
        "vo": true
       },
       {
-       "t": "22:20",
+       "t": "22:10",
        "vo": false
       }
      ],
@@ -1612,41 +1798,6 @@
    "lb_url": "https://letterboxd.com/tmdb/1300968/"
   },
   {
-   "title": "Je So' Pazzo",
-   "year": 2026,
-   "slug": "je-so-pazzo",
-   "director": "",
-   "showings": [
-    {
-     "cinema": "Agnelli",
-     "date": "2026-12-03",
-     "times": [
-      {
-       "t": "21:00",
-       "vo": false
-      }
-     ],
-     "room": null
-    }
-   ],
-   "notes": [],
-   "tmdb": 1438966,
-   "seen_by": [
-    {
-     "user": "ceciliabsqdr",
-     "rating": 3.5,
-     "review": "There is no review for this diary entry. Add a review?",
-     "slug": "je-so-pazzo",
-     "like": true,
-     "url": "https://letterboxd.com/ceciliabsqdr/film/je-so-pazzo/",
-     "watched": "2026-10-20"
-    }
-   ],
-   "watchlist": false,
-   "i_seen": false,
-   "lb_url": "https://letterboxd.com/tmdb/1438966/"
-  },
-  {
    "title": "Kiki - Consegne A Domicilio",
    "year": 1989,
    "slug": "kiki-consegne-a-domicilio",
@@ -1654,7 +1805,7 @@
    "showings": [
     {
      "cinema": "Nazionale",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "16:00",
@@ -1668,8 +1819,19 @@
      "room": null
     },
     {
+     "cinema": "The Space Torino",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "19:20",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "19:30",
@@ -1745,31 +1907,6 @@
    "watchlist": false,
    "i_seen": false,
    "lb_url": "https://letterboxd.com/tmdb/4286/"
-  },
-  {
-   "title": "Lorenzo - L'Incredibile Avventura Di Jovanotti",
-   "year": 2026,
-   "slug": "lorenzo-lincredibile-avventura-di-jovanotti",
-   "director": "",
-   "showings": [
-    {
-     "cinema": "Massaua Cityplex",
-     "date": "2026-12-03",
-     "times": [
-      {
-       "t": "19:40",
-       "vo": false
-      }
-     ],
-     "room": null
-    }
-   ],
-   "notes": [],
-   "tmdb": 1726926,
-   "seen_by": [],
-   "watchlist": false,
-   "i_seen": false,
-   "lb_url": "https://letterboxd.com/tmdb/1726926/"
   },
   {
    "title": "Lost Paradise",
@@ -1967,22 +2104,14 @@
    "showings": [
     {
      "cinema": "Massaua Cityplex",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
-       "t": "16:50",
+       "t": "16:40",
        "vo": false
       },
       {
-       "t": "18:50",
-       "vo": false
-      },
-      {
-       "t": "19:20",
-       "vo": false
-      },
-      {
-       "t": "21:05",
+       "t": "20:10",
        "vo": false
       }
      ],
@@ -1990,7 +2119,7 @@
     },
     {
      "cinema": "Reposi",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:30",
@@ -2008,8 +2137,27 @@
      "room": null
     },
     {
+     "cinema": "The Space Torino",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "14:25",
+       "vo": false
+      },
+      {
+       "t": "19:15",
+       "vo": false
+      },
+      {
+       "t": "21:15",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "19:20",
@@ -2087,8 +2235,27 @@
    "director": "",
    "showings": [
     {
+     "cinema": "Movie Planet Lux",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "17:30",
+       "vo": false
+      },
+      {
+       "t": "20:00",
+       "vo": false
+      },
+      {
+       "t": "22:15",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
      "cinema": "Reposi",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:30",
@@ -2100,6 +2267,21 @@
       },
       {
        "t": "19:50",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "UCI Lingotto",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "14:50",
+       "vo": false
+      },
+      {
+       "t": "18:30",
        "vo": false
       }
      ],
@@ -2460,11 +2642,11 @@
    "showings": [
     {
      "cinema": "Centrale",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
-       "t": "15:00",
-       "vo": false
+       "t": "19:25",
+       "vo": true
       }
      ],
      "room": null
@@ -2510,7 +2692,7 @@
    "showings": [
     {
      "cinema": "Reposi",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "17:40",
@@ -2520,8 +2702,19 @@
      "room": null
     },
     {
+     "cinema": "The Space Torino",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "17:00",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "14:30",
@@ -2568,17 +2761,17 @@
    "lb_url": "https://letterboxd.com/tmdb/289213/"
   },
   {
-   "title": "Il Rumore Delle Cose Nuove",
+   "title": "Ritorno A Buenos Aires",
    "year": 2026,
-   "slug": "il-rumore-delle-cose-nuove",
+   "slug": "ritorno-a-buenos-aires",
    "director": "",
    "showings": [
     {
-     "cinema": "Massaua Cityplex",
-     "date": "2026-12-03",
+     "cinema": "Esedra",
+     "date": "2026-12-04",
      "times": [
       {
-       "t": "19:00",
+       "t": "21:15",
        "vo": false
       }
      ],
@@ -2586,30 +2779,11 @@
     }
    ],
    "notes": [],
-   "tmdb": 1544126,
-   "seen_by": [
-    {
-     "user": "ceciliabsqdr",
-     "rating": 2.5,
-     "review": "Claudio Santamaria per te ascolterei tutta la musica classica del mondo",
-     "slug": "the-noise-of-new-things",
-     "like": false,
-     "url": "https://letterboxd.com/ceciliabsqdr/film/the-noise-of-new-things/",
-     "watched": "2026-11-12"
-    },
-    {
-     "user": "giuliabissi",
-     "rating": 2.0,
-     "review": "There is no review for this diary entry. Add a review?",
-     "slug": "the-noise-of-new-things",
-     "like": false,
-     "url": "https://letterboxd.com/giuliabissi/film/the-noise-of-new-things/",
-     "watched": "2026-11-12"
-    }
-   ],
+   "tmdb": 1597199,
+   "seen_by": [],
    "watchlist": false,
    "i_seen": false,
-   "lb_url": "https://letterboxd.com/tmdb/1544126/"
+   "lb_url": "https://letterboxd.com/tmdb/1597199/"
   },
   {
    "title": "Sala 1 Blade Runner",
@@ -2804,7 +2978,7 @@
    "showings": [
     {
      "cinema": "Ideal Cityplex",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "19:15",
@@ -2815,10 +2989,10 @@
     },
     {
      "cinema": "Massaua Cityplex",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
-       "t": "21:15",
+       "t": "19:25",
        "vo": false
       }
      ],
@@ -2826,7 +3000,7 @@
     },
     {
      "cinema": "Reposi",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "22:00",
@@ -2836,8 +3010,23 @@
      "room": null
     },
     {
+     "cinema": "The Space Torino",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "14:40",
+       "vo": false
+      },
+      {
+       "t": "22:10",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "16:20",
@@ -2876,7 +3065,7 @@
    "showings": [
     {
      "cinema": "Fratelli Marx",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "16:15",
@@ -2891,7 +3080,7 @@
     },
     {
      "cinema": "Ideal Cityplex",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "17:10",
@@ -2902,14 +3091,10 @@
     },
     {
      "cinema": "Massaua Cityplex",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
-       "t": "16:50",
-       "vo": false
-      },
-      {
-       "t": "21:00",
+       "t": "21:15",
        "vo": false
       }
      ],
@@ -2917,10 +3102,21 @@
     },
     {
      "cinema": "Reposi",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "22:00",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "The Space Torino",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "17:30",
        "vo": false
       }
      ],
@@ -2933,6 +3129,84 @@
    "watchlist": false,
    "i_seen": false,
    "lb_url": "https://letterboxd.com/tmdb/1583853/"
+  },
+  {
+   "title": "Shrek",
+   "year": 2001,
+   "slug": "shrek",
+   "director": "",
+   "showings": [
+    {
+     "cinema": "Ideal Cityplex",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "17:30",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "Massaua Cityplex",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "18:30",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "The Space Torino",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "14:10",
+       "vo": false
+      },
+      {
+       "t": "16:50",
+       "vo": false
+      },
+      {
+       "t": "19:00",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "UCI Lingotto",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "15:00",
+       "vo": false
+      },
+      {
+       "t": "17:21",
+       "vo": false
+      },
+      {
+       "t": "19:40",
+       "vo": false
+      },
+      {
+       "t": "21:00",
+       "vo": false
+      }
+     ],
+     "room": null
+    }
+   ],
+   "notes": [],
+   "tmdb": 808,
+   "seen_by": [],
+   "watchlist": false,
+   "i_seen": false,
+   "lb_url": "https://letterboxd.com/tmdb/808/"
   },
   {
    "title": "Le signorine di Wilko",
@@ -2996,6 +3270,214 @@
    "lb_url": "https://letterboxd.com/tmdb/77951/"
   },
   {
+   "title": "Spider-Man - Brand New Day",
+   "year": 2026,
+   "slug": "spiderman-brand-new-day",
+   "director": "",
+   "showings": [
+    {
+     "cinema": "Ideal Cityplex",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "15:30",
+       "vo": false
+      },
+      {
+       "t": "21:00",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "Massaua Cityplex",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "18:30",
+       "vo": false
+      },
+      {
+       "t": "21:15",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "The Space Torino",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "17:30",
+       "vo": false
+      },
+      {
+       "t": "21:00",
+       "vo": false
+      },
+      {
+       "t": "22:45",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "UCI Lingotto",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "14:20",
+       "vo": false
+      },
+      {
+       "t": "17:40",
+       "vo": false
+      },
+      {
+       "t": "18:10",
+       "vo": true
+      },
+      {
+       "t": "19:11",
+       "vo": false
+      },
+      {
+       "t": "21:20",
+       "vo": false
+      }
+     ],
+     "room": null
+    }
+   ],
+   "notes": [],
+   "tmdb": 969681,
+   "seen_by": [
+    {
+     "user": "helmy2005",
+     "rating": 4.5,
+     "review": "hits so much different when you just lost the love of ur life.",
+     "slug": "spider-man-brand-new-day",
+     "like": true,
+     "url": "https://letterboxd.com/helmy2005/film/spider-man-brand-new-day/2/",
+     "watched": "2026-09-18"
+    },
+    {
+     "user": "benjisdiary",
+     "rating": 4.5,
+     "review": "cant get enough of this😭\n\nreason why this isnt 10/10 or closer to 10/10 is because there is parts/moments in this movie that could hit harder or resonate with me more.\nBut they just dont for some reason, and I mean all of the more emotional scenes.\n\nFull of goosebumps\n\n9.2/10",
+     "slug": "spider-man-brand-new-day",
+     "like": false,
+     "url": "https://letterboxd.com/benjisdiary/film/spider-man-brand-new-day/2/",
+     "watched": "2026-08-20"
+    },
+    {
+     "user": "marcodenardi",
+     "rating": 4.0,
+     "review": "There is no review for this diary entry. Add a review?",
+     "slug": "spider-man-brand-new-day",
+     "like": true,
+     "url": "https://letterboxd.com/marcodenardi/film/spider-man-brand-new-day/1/",
+     "watched": "2026-10-03"
+    },
+    {
+     "user": "pippega",
+     "rating": 4.0,
+     "review": "There is no review for this diary entry. Add a review?",
+     "slug": "spider-man-brand-new-day",
+     "like": false,
+     "url": "https://letterboxd.com/pippega/film/spider-man-brand-new-day/",
+     "watched": "2026-08-16"
+    },
+    {
+     "user": "camillocueto",
+     "rating": 4.0,
+     "review": "There is no review for this diary entry. Add a review?",
+     "slug": "spider-man-brand-new-day",
+     "like": true,
+     "url": "https://letterboxd.com/camillocueto/film/spider-man-brand-new-day/",
+     "watched": "2026-07-30"
+    },
+    {
+     "user": "giuliabissi",
+     "rating": 4.0,
+     "review": "There is no review for this diary entry. Add a review?",
+     "slug": "spider-man-brand-new-day",
+     "like": false,
+     "url": "https://letterboxd.com/giuliabissi/film/spider-man-brand-new-day/",
+     "watched": "2026-07-30"
+    },
+    {
+     "user": "dedecxz",
+     "rating": 4.0,
+     "review": "There is no review for this diary entry. Add a review?",
+     "slug": "spider-man-brand-new-day",
+     "like": false,
+     "url": "https://letterboxd.com/dedecxz/film/spider-man-brand-new-day/",
+     "watched": "2026-08-03"
+    },
+    {
+     "user": "sethsreviews",
+     "rating": 4.0,
+     "review": "Constantly found myself moved by the slightest things in its final act: small signs, cheers and crowd embraces. A city intimately linked to its hero. The everyday neighbourhood protector, stripped of his support system. This is a real fucking Spider-Man project. Littered with pulpy comic-book moments that would make Raimi proud, the kind we've been painfully missing in these films. Street-level instances that actually feel localised rather than just part of a larger extended universe. And the characters that it does involve genuinely help to advance the realisation of Peter's character, rather than impede it. Oh, and a live-action Spider-Man film with genuinely textured images in 2026? They weren’t lying when they said give Cretton the keys. It’s insane how much better this looks than the previous 3: it’s not even in the same stratosphere. Admittedly flawed in moments - bits of the more action focused set-pieces stumble, it can be a little bit too reflective for its own good, and it’s not stripped of all the typical mcu-isms but it's far superior to nearly all other films in the franchise and made me smile a lot. Made me cry too.",
+     "slug": "spider-man-brand-new-day",
+     "like": false,
+     "url": "https://letterboxd.com/sethsreviews/film/spider-man-brand-new-day/",
+     "watched": null
+    },
+    {
+     "user": "georgecarmi",
+     "rating": 4.0,
+     "review": "it’s all just small potato stuff gng. stay locked in.",
+     "slug": "spider-man-brand-new-day",
+     "like": true,
+     "url": "https://letterboxd.com/georgecarmi/film/spider-man-brand-new-day/2/",
+     "watched": "2026-10-13"
+    },
+    {
+     "user": "ceciliabsqdr",
+     "rating": 3.5,
+     "review": "There is no review for this diary entry. Add a review?",
+     "slug": "spider-man-brand-new-day",
+     "like": true,
+     "url": "https://letterboxd.com/ceciliabsqdr/film/spider-man-brand-new-day/",
+     "watched": "2026-07-31"
+    },
+    {
+     "user": "annuzzaemarcuzz",
+     "rating": 3.0,
+     "review": "There is no review for this diary entry. Add a review?",
+     "slug": "spider-man-brand-new-day",
+     "like": false,
+     "url": "https://letterboxd.com/annuzzaemarcuzz/film/spider-man-brand-new-day/",
+     "watched": "2026-08-08"
+    },
+    {
+     "user": "francescocauto",
+     "rating": 2.5,
+     "review": "There is no review for this diary entry. Add a review?",
+     "slug": "spider-man-brand-new-day",
+     "like": false,
+     "url": "https://letterboxd.com/francescocauto/film/spider-man-brand-new-day/",
+     "watched": "2026-08-23"
+    },
+    {
+     "user": "watchedbyadrien",
+     "rating": 2.0,
+     "review": "This review may contain spoilers.\n\ncontrary to what some of you may think, i don’t want to be right all the time (or most of the time). I want to be proven wrong. I want early reactions to be trustworthy. i want that 4.1 average to actually be somewhat accurate. believe it or not, i really do.\n\nbut alas… here we go again.\n\nand before someone says I went in biased, I didn’t.  I am 95% of the time immune to biases. I joke about these things online, sure. but the second the lights go down and the projector turns on, my mind goes blank. I’ve been pleasantly surprised by plenty of films I thought I was going to hate. and funnily enough, for the first 20 minutes of this, I was in.\n\nunfortunately after that, as much as I tried, the quality spoke for itself.\n\nfirst things first. no, this isn’t a good movie. but more than that, it’s a highly forgettable movie. it’s barely a good spider-man movie.\nand when it ended I actually found myself slightly nostalgic for the raimi trilogy (yes, even spider-man 3)\nwe’re so far removed from that level of filmmaking and storytelling that i don’t think we appreciate enough what we had.\n\nnow, some of you are going to ask how i can rate this lower than homecoming, no way home, or far from home.\nthe truth is, I don’t actually think those films are better. I actually believe that if I were to rewatch them (I won’t), i’d most likely rate then lower than bnd (except for maybe no way home).\n\nthe difference is context.\n\nthose tom holland spidey films came out during the absolute peak of the MCU. we weren’t just judging them as individual films. we were judging them as chapters in something much bigger. there was a level of excitement and goodwill surrounding marvel that inevitably elevated the experience.\n\nthat time is gone. we have now entered the dark ages of MCU slop. and so post endgame, we’re judging these films on their own.\n\nand when brand new day has to stand on its own…\n\ndo I really have to go through everything that doesn’t work... I’d rather talk to you about the one thing that did work. but sure, I’ll rapidly go through the glaring flaws.\n\nthe writing is painfully predictable. the emotional moments are forced rather than earned (especially the MJ stuff. what wasted potential).\nevery major plot point goes exactly where you think it’s gonna go. it lacks as much creativity in the story as it does in the uninspired camera work.\n\nthe structure and pacing are also a mess.\nthe hulk fight and that whole sequence plays like a third act climax. except it isn’t. so the film peaks too early and never really recovers. everything that follows feels smaller, and the momentum disappears.\n\njean grey is another example of wasted potential. she’s barely developed. her motivations, her backstory… everything is reduced to its simplest possible version. we’re constantly being told to care instead of actually being given reasons to.\n\nand so all in all, the emotional core never exists. (and the MCU used to craft incredible emotional cores)\n\nthere is, however, one thing i genuinely loved:\n\nthe punisher.\n\nmore specifically, the dynamic between bernthal and holland. that worked.\nbernthal is fantastic. their banter is funny, their chemistry feels natural, and that is the only time I had a genuine smile on my face.\n\nhonestly, if this had just been a buddy comedy between the two, it would’ve probably been a masterpiece.\n\nthat’s also what’s a little frustrating. there are glimpses of a much better film buried in here.\nthey’re just buried beneath a screenplay that constantly settles for the easiest, safest, most obvious choice.\n\nis this the worst tom holland spider-man? maybe. who knows.\n\nbut in no way home’s defense, for all of its cameo-driven fan service and its glaring plot holes, it at least had genuine emotion. it had actual ideas. the green goblin alone in that film carried more weight than anything in brand new day.\n\nanyways, I’ve already forgotten about this film. I upheld my duty, that’s all that matters.\n\nhopefully next time, I’ll be wrong. 🤞",
+     "slug": "spider-man-brand-new-day",
+     "like": false,
+     "url": "https://letterboxd.com/watchedbyadrien/film/spider-man-brand-new-day/",
+     "watched": "2026-08-03"
+    }
+   ],
+   "watchlist": false,
+   "i_seen": true,
+   "lb_url": "https://letterboxd.com/tmdb/969681/"
+  },
+  {
    "title": "Storie Parallele",
    "year": 2026,
    "slug": "storie-parallele",
@@ -3003,7 +3485,7 @@
    "showings": [
     {
      "cinema": "Romano",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:15",
@@ -3036,7 +3518,7 @@
    "showings": [
     {
      "cinema": "Eliseo",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "16:15",
@@ -3055,7 +3537,7 @@
     },
     {
      "cinema": "Fratelli Marx",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "16:15",
@@ -3074,7 +3556,7 @@
     },
     {
      "cinema": "Nazionale",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "16:15",
@@ -3092,13 +3574,28 @@
      "room": null
     },
     {
-     "cinema": "UCI Lingotto",
-     "date": "2026-12-03",
+     "cinema": "The Space Torino",
+     "date": "2026-12-04",
      "times": [
       {
-       "t": "14:05",
+       "t": "16:00",
        "vo": false
       },
+      {
+       "t": "18:15",
+       "vo": false
+      },
+      {
+       "t": "20:50",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "UCI Lingotto",
+     "date": "2026-12-04",
+     "times": [
       {
        "t": "16:30",
        "vo": false
@@ -3279,7 +3776,7 @@
    "showings": [
     {
      "cinema": "Ideal Cityplex",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "19:20",
@@ -3290,14 +3787,21 @@
     },
     {
      "cinema": "Massaua Cityplex",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
-       "t": "16:50",
+       "t": "19:20",
        "vo": false
-      },
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "Movie Planet Lux",
+     "date": "2026-12-04",
+     "times": [
       {
-       "t": "21:30",
+       "t": "18:00",
        "vo": false
       }
      ],
@@ -3305,7 +3809,7 @@
     },
     {
      "cinema": "Reposi",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:30",
@@ -3323,8 +3827,27 @@
      "room": null
     },
     {
+     "cinema": "The Space Torino",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "15:30",
+       "vo": false
+      },
+      {
+       "t": "20:10",
+       "vo": false
+      },
+      {
+       "t": "23:25",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:30",
@@ -3416,6 +3939,31 @@
    "lb_url": "https://letterboxd.com/tmdb/862/"
   },
   {
+   "title": "Un Tranquillo Funerale Di Famiglia",
+   "year": 2026,
+   "slug": "un-tranquillo-funerale-di-famiglia",
+   "director": "",
+   "showings": [
+    {
+     "cinema": "Teatro Monterosa",
+     "date": "2026-12-04",
+     "times": [
+      {
+       "t": "21:00",
+       "vo": false
+      }
+     ],
+     "room": null
+    }
+   ],
+   "notes": [],
+   "tmdb": 1678120,
+   "seen_by": [],
+   "watchlist": false,
+   "i_seen": false,
+   "lb_url": "https://letterboxd.com/tmdb/1678120/"
+  },
+  {
    "title": "Il viaggio di Arlo",
    "year": 1988,
    "slug": null,
@@ -3448,7 +3996,7 @@
    "showings": [
     {
      "cinema": "Classico",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "15:45",
@@ -3467,7 +4015,7 @@
     },
     {
      "cinema": "Due Giardini",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "16:15",
@@ -3486,7 +4034,7 @@
     },
     {
      "cinema": "Eliseo",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "16:00",
@@ -3505,7 +4053,7 @@
     },
     {
      "cinema": "Greenwich Village",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "18:00",
@@ -3516,7 +4064,7 @@
     },
     {
      "cinema": "Nazionale",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "times": [
       {
        "t": "18:45",
@@ -3628,17 +4176,6 @@
    "source": "CAMERA - mostre"
   },
   {
-   "title": "Light-years Away",
-   "venue": "CAMERA",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "kind": "conferenza",
-   "tag": "fotografia",
-   "desc": "",
-   "url": "https://camera.to/incontri/light-years-away/",
-   "source": "CAMERA - incontri"
-  },
-  {
    "title": "The Yokohama Project",
    "venue": "CAMERA",
    "start": "2026-12-14",
@@ -3683,17 +4220,6 @@
    "source": "CAMERA - incontri"
   },
   {
-   "title": "Effetto VR!",
-   "venue": "Il Cinema in Virtual Reality",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "kind": "evento",
-   "tag": "cinema",
-   "desc": "",
-   "url": "https://www.museocinema.it/it/attivita/laboratorio-di-effetti-speciali",
-   "source": "Museo Nazionale del Cinema"
-  },
-  {
    "title": "Cinema Massimo",
    "venue": "1h30",
    "start": "2026-12-05",
@@ -3703,6 +4229,17 @@
    "desc": "",
    "url": "https://www.museocinema.it/it/attivita/tavola-rotonda-rassegna-viaggio-taiwan-memoria-e-liberta",
    "source": "Museo Nazionale del Cinema"
+  },
+  {
+   "title": "Il villaggio di Natale a Torino 2026/2027",
+   "venue": "Torino",
+   "start": "2026-12-04",
+   "end": "2027-01-06",
+   "kind": "evento",
+   "tag": "arte",
+   "desc": "",
+   "url": "https://turismotorino.org/it/visita/eventi/il-villaggio-di-natale-a-torino-2026-2027",
+   "source": "Turismo Torino"
   },
   {
    "title": "Giorgio De Chirico",
@@ -3837,6 +4374,17 @@
    "source": "Turismo Torino"
   },
   {
+   "title": "Natale di Capitale 2026",
+   "venue": "Torino",
+   "start": "2026-11-28",
+   "end": "2027-01-06",
+   "kind": "evento",
+   "tag": "arte",
+   "desc": "",
+   "url": "https://turismotorino.org/it/visita/eventi/natale-di-capitale-2026",
+   "source": "Turismo Torino"
+  },
+  {
    "title": "Teatrino di Natale 2026/2027",
    "venue": "Torino",
    "start": "2026-11-28",
@@ -3845,28 +4393,6 @@
    "tag": "arte",
    "desc": "",
    "url": "https://turismotorino.org/it/visita/eventi/teatrino-di-natale-2026-2027",
-   "source": "Turismo Torino"
-  },
-  {
-   "title": "Le Finestre dell'Avvento - Melezet",
-   "venue": "Torino",
-   "start": "2026-12-01",
-   "end": "2026-12-24",
-   "kind": "evento",
-   "tag": "arte",
-   "desc": "",
-   "url": "https://turismotorino.org/it/visita/eventi/le-finestre-dell-avvento-melezet",
-   "source": "Turismo Torino"
-  },
-  {
-   "title": "Luci d'Artista - Tour guidati gratuiti",
-   "venue": "Torino",
-   "start": "2026-11-21",
-   "end": "2026-12-19",
-   "kind": "evento",
-   "tag": "arte",
-   "desc": "",
-   "url": "https://turismotorino.org/it/visita/eventi/luci-d-artista-tour-guidati-gratuiti",
    "source": "Turismo Torino"
   },
   {
@@ -3906,80 +4432,80 @@
  "health": {
   "mymovies_cinema": {
    "ok": true,
-   "count": 63,
+   "count": 96,
    "note": "",
-   "checked": "2026-12-03 04:08 UTC",
-   "last_ok": "2026-12-03"
+   "checked": "2026-12-04 05:28 UTC",
+   "last_ok": "2026-12-04"
   },
   "massimo_calendario": {
    "ok": true,
    "count": 87,
    "note": "",
-   "checked": "2026-12-03 04:08 UTC",
-   "last_ok": "2026-12-03"
+   "checked": "2026-12-04 05:28 UTC",
+   "last_ok": "2026-12-04"
   },
   "letterboxd_seguiti": {
    "ok": true,
    "count": 24,
    "note": "",
-   "checked": "2026-12-03 04:08 UTC",
-   "last_ok": "2026-12-03"
+   "checked": "2026-12-04 05:28 UTC",
+   "last_ok": "2026-12-04"
   },
   "letterboxd_diari": {
    "ok": true,
    "count": 25,
    "note": "",
-   "checked": "2026-12-03 04:08 UTC",
-   "last_ok": "2026-12-03"
+   "checked": "2026-12-04 05:28 UTC",
+   "last_ok": "2026-12-04"
   },
   "letterboxd_watchlist": {
    "ok": true,
    "count": 164,
    "note": "",
-   "checked": "2026-12-03 04:08 UTC",
-   "last_ok": "2026-12-03"
+   "checked": "2026-12-04 05:28 UTC",
+   "last_ok": "2026-12-04"
   },
   "eventi: Museo Nazionale del Cinema": {
    "ok": true,
    "count": 8,
    "note": "",
-   "checked": "2026-12-03 04:09 UTC",
-   "last_ok": "2026-12-03"
+   "checked": "2026-12-04 05:29 UTC",
+   "last_ok": "2026-12-04"
   },
   "letterboxd_storico": {
    "ok": true,
    "count": 5,
    "note": "0 film importati oggi; completi 5/25; Letterboxd ha rifiutato richieste, riprovo domani",
-   "checked": "2026-12-03 04:08 UTC",
-   "last_ok": "2026-12-03"
+   "checked": "2026-12-04 05:28 UTC",
+   "last_ok": "2026-12-04"
   },
   "eventi: arte.it": {
    "ok": false,
    "count": 0,
-   "note": "nessun evento riconosciuto. 69162 byte; titolo: Mostre d'arte - Torino - Eventi d'arte - Esposizio; link totali: 99; link mostra/evento: 27",
-   "checked": "2026-12-03 04:09 UTC",
+   "note": "nessun evento riconosciuto. 69921 byte; titolo: Mostre d'arte - Torino - Eventi d'arte - Esposizio; link totali: 100; link mostra/evento: 28",
+   "checked": "2026-12-04 05:29 UTC",
    "last_ok": "2026-10-20"
   },
   "eventi: CAMERA - mostre": {
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-03 04:09 UTC",
-   "last_ok": "2026-12-03"
+   "checked": "2026-12-04 05:29 UTC",
+   "last_ok": "2026-12-04"
   },
   "eventi: Turismo Torino": {
    "ok": true,
    "count": 15,
    "note": "",
-   "checked": "2026-12-03 04:09 UTC",
-   "last_ok": "2026-12-03"
+   "checked": "2026-12-04 05:29 UTC",
+   "last_ok": "2026-12-04"
   },
   "eventi: CAMERA - incontri": {
    "ok": true,
-   "count": 5,
+   "count": 4,
    "note": "",
-   "checked": "2026-12-03 04:09 UTC",
-   "last_ok": "2026-12-03"
+   "checked": "2026-12-04 05:29 UTC",
+   "last_ok": "2026-12-04"
   }
  }
 }

@@ -1,44 +1,31 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "showings": [
+  {
+   "title": "La Ballata Del Re Delle Api",
+   "year": 2025,
+   "slug": "la-ballata-del-re-delle-api",
+   "times": [
+    {
+     "t": "17:00",
+     "vo": true
+    }
+   ],
+   "cinema": "Centrale",
+   "date": "2026-12-04"
+  },
   {
    "title": "La Furia",
    "year": 2025,
    "slug": "la-furia",
    "times": [
     {
-     "t": "19:10",
-     "vo": true
-    }
-   ],
-   "cinema": "Centrale",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Radio Praga - Le Onde Della Libertà",
-   "year": 2026,
-   "slug": "radio-praga-le-onde-della-liberta",
-   "times": [
-    {
      "t": "15:00",
-     "vo": false
-    }
-   ],
-   "cinema": "Centrale",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Emilia Perez",
-   "year": 2024,
-   "slug": "emilia-perez",
-   "times": [
-    {
-     "t": "21:00",
      "vo": true
     }
    ],
    "cinema": "Centrale",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
    "title": "Il Canto Della Foresta",
@@ -46,25 +33,25 @@
    "slug": "il-canto-della-foresta",
    "times": [
     {
-     "t": "17:25",
+     "t": "21:45",
      "vo": true
     }
    ],
    "cinema": "Centrale",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
-   "title": "Je So' Pazzo",
+   "title": "Radio Praga - Le Onde Della Libertà",
    "year": 2026,
-   "slug": "je-so-pazzo",
+   "slug": "radio-praga-le-onde-della-liberta",
    "times": [
     {
-     "t": "21:00",
-     "vo": false
+     "t": "19:25",
+     "vo": true
     }
    ],
-   "cinema": "Agnelli",
-   "date": "2026-12-03"
+   "cinema": "Centrale",
+   "date": "2026-12-04"
   },
   {
    "title": "Wild Horse Nine",
@@ -85,28 +72,7 @@
     }
    ],
    "cinema": "Classico",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "year": 2026,
-   "slug": "wild-horse-nine",
-   "times": [
-    {
-     "t": "16:15",
-     "vo": false
-    },
-    {
-     "t": "18:45",
-     "vo": false
-    },
-    {
-     "t": "21:15",
-     "vo": false
-    }
-   ],
-   "cinema": "Due Giardini",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
    "title": "Club Kid",
@@ -127,28 +93,7 @@
     }
    ],
    "cinema": "Due Giardini",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Fjord",
-   "year": 2026,
-   "slug": "fjord",
-   "times": [
-    {
-     "t": "15:45",
-     "vo": false
-    },
-    {
-     "t": "18:15",
-     "vo": false
-    },
-    {
-     "t": "21:00",
-     "vo": false
-    }
-   ],
-   "cinema": "Eliseo",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
    "title": "Wild Horse Nine",
@@ -156,7 +101,7 @@
    "slug": "wild-horse-nine",
    "times": [
     {
-     "t": "16:00",
+     "t": "16:15",
      "vo": false
     },
     {
@@ -168,8 +113,8 @@
      "vo": false
     }
    ],
-   "cinema": "Eliseo",
-   "date": "2026-12-03"
+   "cinema": "Due Giardini",
+   "date": "2026-12-04"
   },
   {
    "title": "Succederà Questa Notte",
@@ -190,7 +135,100 @@
     }
    ],
    "cinema": "Eliseo",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "year": 2026,
+   "slug": "wild-horse-nine",
+   "times": [
+    {
+     "t": "16:00",
+     "vo": false
+    },
+    {
+     "t": "18:45",
+     "vo": false
+    },
+    {
+     "t": "21:15",
+     "vo": false
+    }
+   ],
+   "cinema": "Eliseo",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Fjord",
+   "year": 2026,
+   "slug": "fjord",
+   "times": [
+    {
+     "t": "15:45",
+     "vo": false
+    },
+    {
+     "t": "18:15",
+     "vo": false
+    },
+    {
+     "t": "21:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Eliseo",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Ritorno A Buenos Aires",
+   "year": 2026,
+   "slug": "ritorno-a-buenos-aires",
+   "times": [
+    {
+     "t": "21:15",
+     "vo": false
+    }
+   ],
+   "cinema": "Esedra",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Succederà Questa Notte",
+   "year": 2026,
+   "slug": "succedera-questa-notte",
+   "times": [
+    {
+     "t": "16:15",
+     "vo": false
+    },
+    {
+     "t": "18:30",
+     "vo": false
+    },
+    {
+     "t": "20:45",
+     "vo": false
+    }
+   ],
+   "cinema": "Fratelli Marx",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Se Domani Non Torno",
+   "year": 2026,
+   "slug": "se-domani-non-torno",
+   "times": [
+    {
+     "t": "16:15",
+     "vo": false
+    },
+    {
+     "t": "21:15",
+     "vo": false
+    }
+   ],
+   "cinema": "Fratelli Marx",
+   "date": "2026-12-04"
   },
   {
    "title": "È Andata Così",
@@ -211,24 +249,7 @@
     }
    ],
    "cinema": "Fratelli Marx",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Se Domani Non Torno",
-   "year": 2026,
-   "slug": "se-domani-non-torno",
-   "times": [
-    {
-     "t": "16:15",
-     "vo": false
-    },
-    {
-     "t": "21:15",
-     "vo": false
-    }
-   ],
-   "cinema": "Fratelli Marx",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
    "title": "Dio Ride",
@@ -241,83 +262,7 @@
     }
    ],
    "cinema": "Fratelli Marx",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Succederà Questa Notte",
-   "year": 2026,
-   "slug": "succedera-questa-notte",
-   "times": [
-    {
-     "t": "16:15",
-     "vo": false
-    },
-    {
-     "t": "18:30",
-     "vo": false
-    },
-    {
-     "t": "20:45",
-     "vo": false
-    }
-   ],
-   "cinema": "Fratelli Marx",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Fjord",
-   "year": 2026,
-   "slug": "fjord",
-   "times": [
-    {
-     "t": "15:30",
-     "vo": false
-    },
-    {
-     "t": "18:00",
-     "vo": false
-    },
-    {
-     "t": "21:00",
-     "vo": false
-    }
-   ],
-   "cinema": "Greenwich Village",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "L'Essere Amato",
-   "year": 2026,
-   "slug": "lessere-amato",
-   "times": [
-    {
-     "t": "15:30",
-     "vo": false
-    },
-    {
-     "t": "18:15",
-     "vo": false
-    },
-    {
-     "t": "21:15",
-     "vo": false
-    }
-   ],
-   "cinema": "Greenwich Village",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "year": 2026,
-   "slug": "wild-horse-nine",
-   "times": [
-    {
-     "t": "18:00",
-     "vo": false
-    }
-   ],
-   "cinema": "Greenwich Village",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
    "title": "Club Kid",
@@ -338,11 +283,66 @@
     }
    ],
    "cinema": "Greenwich Village",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
-   "title": "Behemoth! Una Vita. Da Ricomporre.",
+   "title": "Wild Horse Nine",
    "year": 2026,
+   "slug": "wild-horse-nine",
+   "times": [
+    {
+     "t": "18:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Greenwich Village",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "L'Essere Amato",
+   "year": 2026,
+   "slug": "lessere-amato",
+   "times": [
+    {
+     "t": "15:30",
+     "vo": false
+    },
+    {
+     "t": "18:15",
+     "vo": false
+    },
+    {
+     "t": "21:15",
+     "vo": false
+    }
+   ],
+   "cinema": "Greenwich Village",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Fjord",
+   "year": 2026,
+   "slug": "fjord",
+   "times": [
+    {
+     "t": "15:30",
+     "vo": false
+    },
+    {
+     "t": "18:00",
+     "vo": false
+    },
+    {
+     "t": "21:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Greenwich Village",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Behemoth",
+   "year": 2015,
    "slug": "behemoth",
    "times": [
     {
@@ -355,37 +355,58 @@
     }
    ],
    "cinema": "Greenwich Village",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
-   "title": "Hexe - Il Regno Delle Streghe",
+   "title": "Un'Altra Notte Violenta E Silenziosa",
    "year": 2026,
-   "slug": "hexe-il-regno-delle-streghe",
-   "times": [
-    {
-     "t": "15:00",
-     "vo": false
-    },
-    {
-     "t": "17:10",
-     "vo": false
-    }
-   ],
-   "cinema": "Ideal Cityplex",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Ti Presento I Fotter",
-   "year": 2026,
-   "slug": "ti-presento-i-fotter",
+   "slug": "unaltra-notte-violenta-e-silenziosa",
    "times": [
     {
      "t": "19:20",
      "vo": false
+    },
+    {
+     "t": "21:30",
+     "vo": false
     }
    ],
    "cinema": "Ideal Cityplex",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Buddy",
+   "year": 2026,
+   "slug": "buddy",
+   "times": [
+    {
+     "t": "15:15",
+     "vo": false
+    },
+    {
+     "t": "21:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Ideal Cityplex",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Behemoth! Una Vita. Da Ricomporre.",
+   "year": 2026,
+   "slug": "behemoth",
+   "times": [
+    {
+     "t": "18:30",
+     "vo": false
+    },
+    {
+     "t": "21:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Ideal Cityplex",
+   "date": "2026-12-04"
   },
   {
    "title": "Se Domani Non Torno",
@@ -398,7 +419,7 @@
     }
    ],
    "cinema": "Ideal Cityplex",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
    "title": "Hunger Games - L'Alba Sulla Mietitura",
@@ -419,7 +440,7 @@
     }
    ],
    "cinema": "Ideal Cityplex",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
    "title": "Scrooge E Gli Spiriti Del Natale",
@@ -432,66 +453,7 @@
     }
    ],
    "cinema": "Ideal Cityplex",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Buddy",
-   "year": 2026,
-   "slug": "buddy",
-   "times": [
-    {
-     "t": "15:15",
-     "vo": false
-    },
-    {
-     "t": "21:30",
-     "vo": false
-    }
-   ],
-   "cinema": "Ideal Cityplex",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Hexe - Il Regno Delle Streghe",
-   "year": 2026,
-   "slug": "hexe-il-regno-delle-streghe",
-   "times": [
-    {
-     "t": "17:20",
-     "vo": false
-    },
-    {
-     "t": "19:00",
-     "vo": false
-    }
-   ],
-   "cinema": "Massaua Cityplex",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "La Notte Delle Fragole",
-   "year": 2026,
-   "slug": "la-notte-delle-fragole",
-   "times": [
-    {
-     "t": "16:50",
-     "vo": false
-    },
-    {
-     "t": "18:50",
-     "vo": false
-    },
-    {
-     "t": "19:20",
-     "vo": false
-    },
-    {
-     "t": "21:05",
-     "vo": false
-    }
-   ],
-   "cinema": "Massaua Cityplex",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
    "title": "Ti Presento I Fotter",
@@ -499,111 +461,47 @@
    "slug": "ti-presento-i-fotter",
    "times": [
     {
-     "t": "16:50",
+     "t": "19:20",
+     "vo": false
+    }
+   ],
+   "cinema": "Ideal Cityplex",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Shrek",
+   "year": 2001,
+   "slug": "shrek",
+   "times": [
+    {
+     "t": "17:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Ideal Cityplex",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Hexe - Il Regno Delle Streghe",
+   "year": 2026,
+   "slug": "hexe-il-regno-delle-streghe",
+   "times": [
+    {
+     "t": "15:00",
      "vo": false
     },
     {
-     "t": "21:30",
+     "t": "17:10",
      "vo": false
     }
    ],
-   "cinema": "Massaua Cityplex",
-   "date": "2026-12-03"
+   "cinema": "Ideal Cityplex",
+   "date": "2026-12-04"
   },
   {
-   "title": "Se Domani Non Torno",
+   "title": "Spider-Man - Brand New Day",
    "year": 2026,
-   "slug": "se-domani-non-torno",
-   "times": [
-    {
-     "t": "16:50",
-     "vo": false
-    },
-    {
-     "t": "21:00",
-     "vo": false
-    }
-   ],
-   "cinema": "Massaua Cityplex",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Hunger Games - L'Alba Sulla Mietitura",
-   "year": 2026,
-   "slug": "hunger-games-lalba-sulla-mietitura",
-   "times": [
-    {
-     "t": "16:50",
-     "vo": false
-    },
-    {
-     "t": "21:15",
-     "vo": false
-    }
-   ],
-   "cinema": "Massaua Cityplex",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Lorenzo - L'Incredibile Avventura Di Jovanotti",
-   "year": 2026,
-   "slug": "lorenzo-lincredibile-avventura-di-jovanotti",
-   "times": [
-    {
-     "t": "19:40",
-     "vo": false
-    }
-   ],
-   "cinema": "Massaua Cityplex",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Il Rumore Delle Cose Nuove",
-   "year": 2026,
-   "slug": "il-rumore-delle-cose-nuove",
-   "times": [
-    {
-     "t": "19:00",
-     "vo": false
-    }
-   ],
-   "cinema": "Massaua Cityplex",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Scrooge E Gli Spiriti Del Natale",
-   "year": 2026,
-   "slug": "scrooge-e-gli-spiriti-del-natale",
-   "times": [
-    {
-     "t": "21:15",
-     "vo": false
-    }
-   ],
-   "cinema": "Massaua Cityplex",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Hunger Games - L'Alba Sulla Mietitura",
-   "year": 2026,
-   "slug": "hunger-games-lalba-sulla-mietitura",
-   "times": [
-    {
-     "t": "18:00",
-     "vo": false
-    },
-    {
-     "t": "21:00",
-     "vo": false
-    }
-   ],
-   "cinema": "Movie Planet Lux",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "La Ballata Del Re Delle Api",
-   "year": 2025,
-   "slug": "la-ballata-del-re-delle-api",
+   "slug": "spiderman-brand-new-day",
    "times": [
     {
      "t": "15:30",
@@ -614,37 +512,67 @@
      "vo": false
     }
    ],
-   "cinema": "Nazionale",
-   "date": "2026-12-03"
+   "cinema": "Ideal Cityplex",
+   "date": "2026-12-04"
   },
   {
-   "title": "Fjord",
+   "title": "Un'Altra Notte Violenta E Silenziosa",
    "year": 2026,
-   "slug": "fjord",
+   "slug": "unaltra-notte-violenta-e-silenziosa",
    "times": [
     {
-     "t": "15:45",
+     "t": "16:30",
      "vo": false
     },
     {
-     "t": "18:00",
-     "vo": false
-    },
-    {
-     "t": "21:00",
+     "t": "21:40",
      "vo": false
     }
    ],
-   "cinema": "Nazionale",
-   "date": "2026-12-03"
+   "cinema": "Massaua Cityplex",
+   "date": "2026-12-04"
   },
   {
-   "title": "Wild Horse Nine",
+   "title": "Buddy",
    "year": 2026,
-   "slug": "wild-horse-nine",
+   "slug": "buddy",
    "times": [
     {
-     "t": "18:45",
+     "t": "16:40",
+     "vo": false
+    },
+    {
+     "t": "21:50",
+     "vo": false
+    }
+   ],
+   "cinema": "Massaua Cityplex",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Se Domani Non Torno",
+   "year": 2026,
+   "slug": "se-domani-non-torno",
+   "times": [
+    {
+     "t": "21:15",
+     "vo": false
+    }
+   ],
+   "cinema": "Massaua Cityplex",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Hunger Games - L'Alba Sulla Mietitura",
+   "year": 2026,
+   "slug": "hunger-games-lalba-sulla-mietitura",
+   "times": [
+    {
+     "t": "16:40",
+     "vo": false
+    },
+    {
+     "t": "18:25",
      "vo": false
     },
     {
@@ -652,25 +580,222 @@
      "vo": false
     }
    ],
-   "cinema": "Nazionale",
-   "date": "2026-12-03"
+   "cinema": "Massaua Cityplex",
+   "date": "2026-12-04"
   },
   {
-   "title": "Kiki - Consegne A Domicilio",
-   "year": 1989,
-   "slug": "kiki-consegne-a-domicilio",
+   "title": "Scrooge E Gli Spiriti Del Natale",
+   "year": 2026,
+   "slug": "scrooge-e-gli-spiriti-del-natale",
+   "times": [
+    {
+     "t": "19:25",
+     "vo": false
+    }
+   ],
+   "cinema": "Massaua Cityplex",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "La Notte Delle Fragole",
+   "year": 2026,
+   "slug": "la-notte-delle-fragole",
+   "times": [
+    {
+     "t": "16:40",
+     "vo": false
+    },
+    {
+     "t": "20:10",
+     "vo": false
+    }
+   ],
+   "cinema": "Massaua Cityplex",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Ti Presento I Fotter",
+   "year": 2026,
+   "slug": "ti-presento-i-fotter",
+   "times": [
+    {
+     "t": "19:20",
+     "vo": false
+    }
+   ],
+   "cinema": "Massaua Cityplex",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Shrek",
+   "year": 2001,
+   "slug": "shrek",
+   "times": [
+    {
+     "t": "18:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Massaua Cityplex",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Hexe - Il Regno Delle Streghe",
+   "year": 2026,
+   "slug": "hexe-il-regno-delle-streghe",
+   "times": [
+    {
+     "t": "17:20",
+     "vo": false
+    }
+   ],
+   "cinema": "Massaua Cityplex",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Spider-Man - Brand New Day",
+   "year": 2026,
+   "slug": "spiderman-brand-new-day",
+   "times": [
+    {
+     "t": "18:30",
+     "vo": false
+    },
+    {
+     "t": "21:15",
+     "vo": false
+    }
+   ],
+   "cinema": "Massaua Cityplex",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Il Fuoco Che Ti Porti Dentro",
+   "year": 2026,
+   "slug": "il-fuoco-che-ti-porti-dentro",
    "times": [
     {
      "t": "16:00",
      "vo": false
     },
     {
-     "t": "18:45",
+     "t": "18:00",
+     "vo": false
+    },
+    {
+     "t": "20:30",
      "vo": false
     }
    ],
-   "cinema": "Nazionale",
-   "date": "2026-12-03"
+   "cinema": "Massimo (MNC)",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Mustang",
+   "year": 2026,
+   "slug": "mustang",
+   "times": [
+    {
+     "t": "16:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Massimo (MNC)",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Cenere E Diamanti",
+   "year": 1958,
+   "slug": "cenere-e-diamanti",
+   "times": [
+    {
+     "t": "15:45",
+     "vo": true
+    }
+   ],
+   "cinema": "Massimo (MNC)",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "I Dannati Di Varsavia",
+   "year": 1957,
+   "slug": "i-dannati-di-varsavia",
+   "times": [
+    {
+     "t": "20:30",
+     "vo": true
+    }
+   ],
+   "cinema": "Massimo (MNC)",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Behemoth! Una Vita. Da Ricomporre.",
+   "year": 2026,
+   "slug": "behemoth",
+   "times": [
+    {
+     "t": "17:15",
+     "vo": false
+    },
+    {
+     "t": "19:50",
+     "vo": false
+    },
+    {
+     "t": "22:15",
+     "vo": false
+    }
+   ],
+   "cinema": "Movie Planet Lux",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Novembre 1963 - L'Assassinio Di J. F. Kennedy",
+   "year": 2026,
+   "slug": "novembre-1963",
+   "times": [
+    {
+     "t": "17:30",
+     "vo": false
+    },
+    {
+     "t": "20:00",
+     "vo": false
+    },
+    {
+     "t": "22:15",
+     "vo": false
+    }
+   ],
+   "cinema": "Movie Planet Lux",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Hunger Games - L'Alba Sulla Mietitura",
+   "year": 2026,
+   "slug": "hunger-games-lalba-sulla-mietitura",
+   "times": [
+    {
+     "t": "21:15",
+     "vo": false
+    }
+   ],
+   "cinema": "Movie Planet Lux",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Ti Presento I Fotter",
+   "year": 2026,
+   "slug": "ti-presento-i-fotter",
+   "times": [
+    {
+     "t": "18:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Movie Planet Lux",
+   "date": "2026-12-04"
   },
   {
    "title": "Succederà Questa Notte",
@@ -691,91 +816,32 @@
     }
    ],
    "cinema": "Nazionale",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
-   "title": "Hexe - Il Regno Delle Streghe",
-   "year": 2026,
-   "slug": "hexe-il-regno-delle-streghe",
+   "title": "Kiki - Consegne A Domicilio",
+   "year": 1989,
+   "slug": "kiki-consegne-a-domicilio",
    "times": [
     {
-     "t": "15:25",
+     "t": "16:00",
      "vo": false
     },
     {
-     "t": "17:30",
+     "t": "18:45",
      "vo": false
     }
    ],
-   "cinema": "Reposi",
-   "date": "2026-12-03"
+   "cinema": "Nazionale",
+   "date": "2026-12-04"
   },
   {
-   "title": "La Notte Delle Fragole",
+   "title": "Wild Horse Nine",
    "year": 2026,
-   "slug": "la-notte-delle-fragole",
+   "slug": "wild-horse-nine",
    "times": [
     {
-     "t": "15:30",
-     "vo": false
-    },
-    {
-     "t": "17:40",
-     "vo": false
-    },
-    {
-     "t": "20:00",
-     "vo": false
-    }
-   ],
-   "cinema": "Reposi",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Ti Presento I Fotter",
-   "year": 2026,
-   "slug": "ti-presento-i-fotter",
-   "times": [
-    {
-     "t": "15:30",
-     "vo": false
-    },
-    {
-     "t": "19:50",
-     "vo": false
-    },
-    {
-     "t": "22:00",
-     "vo": false
-    }
-   ],
-   "cinema": "Reposi",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Se Domani Non Torno",
-   "year": 2026,
-   "slug": "se-domani-non-torno",
-   "times": [
-    {
-     "t": "22:00",
-     "vo": false
-    }
-   ],
-   "cinema": "Reposi",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Hunger Games - L'Alba Sulla Mietitura",
-   "year": 2026,
-   "slug": "hunger-games-lalba-sulla-mietitura",
-   "times": [
-    {
-     "t": "15:30",
-     "vo": false
-    },
-    {
-     "t": "18:30",
+     "t": "18:45",
      "vo": false
     },
     {
@@ -783,21 +849,63 @@
      "vo": false
     }
    ],
-   "cinema": "Reposi",
-   "date": "2026-12-03"
+   "cinema": "Nazionale",
+   "date": "2026-12-04"
   },
   {
-   "title": "Scrooge E Gli Spiriti Del Natale",
-   "year": 2026,
-   "slug": "scrooge-e-gli-spiriti-del-natale",
+   "title": "La Ballata Del Re Delle Api",
+   "year": 2025,
+   "slug": "la-ballata-del-re-delle-api",
    "times": [
+    {
+     "t": "15:30",
+     "vo": false
+    },
+    {
+     "t": "21:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Nazionale",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Fjord",
+   "year": 2026,
+   "slug": "fjord",
+   "times": [
+    {
+     "t": "15:45",
+     "vo": false
+    },
+    {
+     "t": "18:00",
+     "vo": false
+    },
+    {
+     "t": "21:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Nazionale",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Behemoth! Una Vita. Da Ricomporre.",
+   "year": 2026,
+   "slug": "behemoth",
+   "times": [
+    {
+     "t": "19:35",
+     "vo": false
+    },
     {
      "t": "22:00",
      "vo": false
     }
    ],
    "cinema": "Reposi",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
    "title": "Novembre 1963 - L'Assassinio Di J. F. Kennedy",
@@ -818,7 +926,96 @@
     }
    ],
    "cinema": "Reposi",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Se Domani Non Torno",
+   "year": 2026,
+   "slug": "se-domani-non-torno",
+   "times": [
+    {
+     "t": "22:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Reposi",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Hunger Games - L'Alba Sulla Mietitura",
+   "year": 2026,
+   "slug": "hunger-games-lalba-sulla-mietitura",
+   "times": [
+    {
+     "t": "15:30",
+     "vo": false
+    },
+    {
+     "t": "18:30",
+     "vo": false
+    },
+    {
+     "t": "21:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Reposi",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Scrooge E Gli Spiriti Del Natale",
+   "year": 2026,
+   "slug": "scrooge-e-gli-spiriti-del-natale",
+   "times": [
+    {
+     "t": "22:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Reposi",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "La Notte Delle Fragole",
+   "year": 2026,
+   "slug": "la-notte-delle-fragole",
+   "times": [
+    {
+     "t": "15:30",
+     "vo": false
+    },
+    {
+     "t": "17:40",
+     "vo": false
+    },
+    {
+     "t": "20:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Reposi",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Ti Presento I Fotter",
+   "year": 2026,
+   "slug": "ti-presento-i-fotter",
+   "times": [
+    {
+     "t": "15:30",
+     "vo": false
+    },
+    {
+     "t": "19:50",
+     "vo": false
+    },
+    {
+     "t": "22:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Reposi",
+   "date": "2026-12-04"
   },
   {
    "title": "Il Re Dei Re - La Più Grande Storia Mai Raccontata",
@@ -831,45 +1028,24 @@
     }
    ],
    "cinema": "Reposi",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
-   "title": "Behemoth! Una Vita. Da Ricomporre.",
+   "title": "Hexe - Il Regno Delle Streghe",
    "year": 2026,
-   "slug": "behemoth",
+   "slug": "hexe-il-regno-delle-streghe",
    "times": [
     {
-     "t": "19:35",
+     "t": "15:25",
      "vo": false
     },
     {
-     "t": "22:00",
+     "t": "17:30",
      "vo": false
     }
    ],
    "cinema": "Reposi",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Storie Parallele",
-   "year": 2026,
-   "slug": "storie-parallele",
-   "times": [
-    {
-     "t": "15:15",
-     "vo": false
-    },
-    {
-     "t": "18:00",
-     "vo": false
-    },
-    {
-     "t": "20:45",
-     "vo": false
-    }
-   ],
-   "cinema": "Romano",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
    "title": "Butterfly Jam",
@@ -890,7 +1066,7 @@
     }
    ],
    "cinema": "Romano",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
    "title": "Behemoth! Una Vita. Da Ricomporre.",
@@ -911,28 +1087,152 @@
     }
    ],
    "cinema": "Romano",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
-   "title": "Hexe - Il Regno Delle Streghe",
+   "title": "Storie Parallele",
    "year": 2026,
-   "slug": "hexe-il-regno-delle-streghe",
+   "slug": "storie-parallele",
+   "times": [
+    {
+     "t": "15:15",
+     "vo": false
+    },
+    {
+     "t": "18:00",
+     "vo": false
+    },
+    {
+     "t": "20:45",
+     "vo": false
+    }
+   ],
+   "cinema": "Romano",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Un Tranquillo Funerale Di Famiglia",
+   "year": 2026,
+   "slug": "un-tranquillo-funerale-di-famiglia",
+   "times": [
+    {
+     "t": "21:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Teatro Monterosa",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Succederà Questa Notte",
+   "year": 2026,
+   "slug": "succedera-questa-notte",
+   "times": [
+    {
+     "t": "16:00",
+     "vo": false
+    },
+    {
+     "t": "18:15",
+     "vo": false
+    },
+    {
+     "t": "20:50",
+     "vo": false
+    }
+   ],
+   "cinema": "The Space Torino",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Un'Altra Notte Violenta E Silenziosa",
+   "year": 2026,
+   "slug": "unaltra-notte-violenta-e-silenziosa",
+   "times": [
+    {
+     "t": "19:55",
+     "vo": false
+    }
+   ],
+   "cinema": "The Space Torino",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Buddy",
+   "year": 2026,
+   "slug": "buddy",
+   "times": [
+    {
+     "t": "22:20",
+     "vo": false
+    }
+   ],
+   "cinema": "The Space Torino",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Behemoth! Una Vita. Da Ricomporre.",
+   "year": 2026,
+   "slug": "behemoth",
+   "times": [
+    {
+     "t": "15:45",
+     "vo": false
+    }
+   ],
+   "cinema": "The Space Torino",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Se Domani Non Torno",
+   "year": 2026,
+   "slug": "se-domani-non-torno",
+   "times": [
+    {
+     "t": "17:30",
+     "vo": false
+    }
+   ],
+   "cinema": "The Space Torino",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Hunger Games - L'Alba Sulla Mietitura",
+   "year": 2026,
+   "slug": "hunger-games-lalba-sulla-mietitura",
    "times": [
     {
      "t": "14:00",
      "vo": false
     },
     {
-     "t": "16:40",
+     "t": "21:40",
      "vo": false
     },
     {
-     "t": "17:45",
+     "t": "22:30",
      "vo": false
     }
    ],
-   "cinema": "UCI Lingotto",
-   "date": "2026-12-03"
+   "cinema": "The Space Torino",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Scrooge E Gli Spiriti Del Natale",
+   "year": 2026,
+   "slug": "scrooge-e-gli-spiriti-del-natale",
+   "times": [
+    {
+     "t": "14:40",
+     "vo": false
+    },
+    {
+     "t": "22:10",
+     "vo": false
+    }
+   ],
+   "cinema": "The Space Torino",
+   "date": "2026-12-04"
   },
   {
    "title": "La Notte Delle Fragole",
@@ -940,16 +1240,20 @@
    "slug": "la-notte-delle-fragole",
    "times": [
     {
-     "t": "19:20",
+     "t": "14:25",
      "vo": false
     },
     {
-     "t": "21:40",
+     "t": "19:15",
+     "vo": false
+    },
+    {
+     "t": "21:15",
      "vo": false
     }
    ],
-   "cinema": "UCI Lingotto",
-   "date": "2026-12-03"
+   "cinema": "The Space Torino",
+   "date": "2026-12-04"
   },
   {
    "title": "Ti Presento I Fotter",
@@ -963,10 +1267,205 @@
     {
      "t": "20:10",
      "vo": false
+    },
+    {
+     "t": "23:25",
+     "vo": false
+    }
+   ],
+   "cinema": "The Space Torino",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Shrek",
+   "year": 2001,
+   "slug": "shrek",
+   "times": [
+    {
+     "t": "14:10",
+     "vo": false
+    },
+    {
+     "t": "16:50",
+     "vo": false
+    },
+    {
+     "t": "19:00",
+     "vo": false
+    }
+   ],
+   "cinema": "The Space Torino",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Kiki - Consegne A Domicilio",
+   "year": 1989,
+   "slug": "kiki-consegne-a-domicilio",
+   "times": [
+    {
+     "t": "19:20",
+     "vo": false
+    }
+   ],
+   "cinema": "The Space Torino",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Il Re Dei Re - La Più Grande Storia Mai Raccontata",
+   "year": 2025,
+   "slug": "il-re-dei-re-la-piu-grande-storia-mai-raccontata",
+   "times": [
+    {
+     "t": "17:00",
+     "vo": false
+    }
+   ],
+   "cinema": "The Space Torino",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Hexe - Il Regno Delle Streghe",
+   "year": 2026,
+   "slug": "hexe-il-regno-delle-streghe",
+   "times": [
+    {
+     "t": "14:20",
+     "vo": false
+    },
+    {
+     "t": "16:35",
+     "vo": false
+    },
+    {
+     "t": "18:35",
+     "vo": false
+    }
+   ],
+   "cinema": "The Space Torino",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Spider-Man - Brand New Day",
+   "year": 2026,
+   "slug": "spiderman-brand-new-day",
+   "times": [
+    {
+     "t": "17:30",
+     "vo": false
+    },
+    {
+     "t": "21:00",
+     "vo": false
+    },
+    {
+     "t": "22:45",
+     "vo": false
+    }
+   ],
+   "cinema": "The Space Torino",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Succederà Questa Notte",
+   "year": 2026,
+   "slug": "succedera-questa-notte",
+   "times": [
+    {
+     "t": "16:30",
+     "vo": false
+    },
+    {
+     "t": "19:00",
+     "vo": false
+    },
+    {
+     "t": "21:50",
+     "vo": false
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Club Kid",
+   "year": 2026,
+   "slug": "club-kid",
+   "times": [
+    {
+     "t": "15:10",
+     "vo": false
+    },
+    {
+     "t": "22:10",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Un'Altra Notte Violenta E Silenziosa",
+   "year": 2026,
+   "slug": "unaltra-notte-violenta-e-silenziosa",
+   "times": [
+    {
+     "t": "17:10",
+     "vo": false
+    },
+    {
+     "t": "22:00",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Buddy",
+   "year": 2026,
+   "slug": "buddy",
+   "times": [
+    {
+     "t": "19:45",
+     "vo": false
+    },
+    {
+     "t": "22:45",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Behemoth! Una Vita. Da Ricomporre.",
+   "year": 2026,
+   "slug": "behemoth",
+   "times": [
+    {
+     "t": "14:15",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Novembre 1963 - L'Assassinio Di J. F. Kennedy",
+   "year": 2026,
+   "slug": "novembre-1963",
+   "times": [
+    {
+     "t": "14:50",
+     "vo": false
+    },
+    {
+     "t": "18:30",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
+   "date": "2026-12-04"
   },
   {
    "title": "Hunger Games - L'Alba Sulla Mietitura",
@@ -990,12 +1489,12 @@
      "vo": true
     },
     {
-     "t": "22:20",
+     "t": "22:10",
      "vo": false
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
    "title": "Scrooge E Gli Spiriti Del Natale",
@@ -1012,24 +1511,66 @@
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
-   "title": "Club Kid",
+   "title": "La Notte Delle Fragole",
    "year": 2026,
-   "slug": "club-kid",
+   "slug": "la-notte-delle-fragole",
    "times": [
     {
-     "t": "15:10",
+     "t": "19:20",
      "vo": false
     },
     {
-     "t": "22:10",
+     "t": "21:40",
      "vo": false
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Ti Presento I Fotter",
+   "year": 2026,
+   "slug": "ti-presento-i-fotter",
+   "times": [
+    {
+     "t": "15:30",
+     "vo": false
+    },
+    {
+     "t": "20:10",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Shrek",
+   "year": 2001,
+   "slug": "shrek",
+   "times": [
+    {
+     "t": "15:00",
+     "vo": false
+    },
+    {
+     "t": "17:21",
+     "vo": false
+    },
+    {
+     "t": "19:40",
+     "vo": false
+    },
+    {
+     "t": "21:00",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
+   "date": "2026-12-04"
   },
   {
    "title": "Kiki - Consegne A Domicilio",
@@ -1042,32 +1583,7 @@
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Succederà Questa Notte",
-   "year": 2026,
-   "slug": "succedera-questa-notte",
-   "times": [
-    {
-     "t": "14:05",
-     "vo": false
-    },
-    {
-     "t": "16:30",
-     "vo": false
-    },
-    {
-     "t": "19:00",
-     "vo": false
-    },
-    {
-     "t": "21:50",
-     "vo": false
-    }
-   ],
-   "cinema": "UCI Lingotto",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
    "title": "Il Re Dei Re - La Più Grande Storia Mai Raccontata",
@@ -1084,24 +1600,57 @@
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
-   "title": "Buddy",
+   "title": "Hexe - Il Regno Delle Streghe",
    "year": 2026,
-   "slug": "buddy",
+   "slug": "hexe-il-regno-delle-streghe",
    "times": [
     {
-     "t": "19:45",
+     "t": "14:00",
      "vo": false
     },
     {
-     "t": "22:45",
+     "t": "16:40",
+     "vo": false
+    },
+    {
+     "t": "17:40",
      "vo": false
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Spider-Man - Brand New Day",
+   "year": 2026,
+   "slug": "spiderman-brand-new-day",
+   "times": [
+    {
+     "t": "14:20",
+     "vo": false
+    },
+    {
+     "t": "17:40",
+     "vo": false
+    },
+    {
+     "t": "18:10",
+     "vo": true
+    },
+    {
+     "t": "19:11",
+     "vo": false
+    },
+    {
+     "t": "21:20",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
+   "date": "2026-12-04"
   },
   {
    "title": "Gli Anni Del Padre",
@@ -1114,7 +1663,7 @@
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   }
  ]
 }

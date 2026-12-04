@@ -61,6 +61,20 @@ mbre 2026</span>
 							Tutte le <span class="mostre-portal-big">Mostre</span> di Febbraio 2027 a Torino						</h2>
 						<ul class="event-list">
 							<li class="clearfix">
+	    <a href="/calendario-arte/torino/mostra-l-ultimo-leonardesco-figino-sacra-famiglia-104950" class="link_mostre_list">
+    	<span class="thumb"><img src="https://www.arte.it/foto/138x138/38/161985-FIGINO_Sacra_Famiglia_con_sant_Agostino_LD.jpg"  alt="L'ultimo leonardesco. Figino. Sacra Famiglia" /></span>
+        <span class="cont_txt">
+			<span class="data">Dal 4 Dicembre 2026 al 10 Gennaio 2027</span>             <span class="occhiello">
+            	<span class="citta">Torino</span>				 | 				Gallerie d'Italia Torino            </span>
+            <span class="title">
+				<h2>L'ultimo leonardesco. Figino. Sacra Famiglia</h2>
+			</span>            <span class="sommario">Anche quest&rsquo;anno, negli spazi espositivi al secondo piano di Palazzo Turinetti alle Gallerie d&rsquo;Italia di Torino, &egrave; in programma una...</span>
+            <span class="l_tutto">&nbsp;</span>
+        </span>
+    </a>
+    
+</li>
+<li class="clearfix">
 	    <a href="/calendario-arte/torino/mostra-andrea-gastaldi-un-pittore-intellettuale-nella-torino-dell-ottocento-104847" class="link_mostre_list">
     	<span class="thumb"><img src="https://www.arte.it/foto/138x138/21/161835-unnamed_1_.jpg"  alt="Andrea Gastaldi. Un pittore intellettuale nella Torino dell’Ottocento" /></span>
         <span class="cont_txt">
@@ -111,20 +125,4 @@ mbre 2026</span>
             <span class="title">
 				<h2>The Quantum Effect - Yayoi Kusama. The Eternally Infinite Light of the Universe Illuminating the Quest for Truth</h2>
 			</span>            <span class="sommario">Dal 31 ottobre 2026 al 28 febbraio 2027, le OGR Torino, l&rsquo;hub della Fondazione CRT, presentano The Quantum Effect, una grande mostra sull&rsquo;...</span>
-            <span class="l_tutto">&nbsp;</span>
-        </span>
-    </a>
-    
-</li>
-<li class="clearfix">
-	    <a href="/calendario-arte/torino/mostra-marisa-merz-la-danza-delle-ore-104555" class="link_mostre_list">
-    	<span class="thumb"><img src="https://www.arte.it/foto/138x138/76/161412-Marisa-Merz-indossa-_Scarpette_-Galleria-L_Attico-1975_Photo-Abate-1.jpg"  alt="Marisa Merz. La danza delle ore" /></span>
-        <span class="cont_txt">
-			<span class="data">Dal 29 Ottobre 2026 al 4 Aprile 2027</span>             <span class="occhiello">
-            	<span class="citta">Rivoli</span>				 | 				Castello di Rivoli            </span>
-            <span class="title">
-				<h2>Marisa Merz. La danza delle ore</h2>
-			</span>            <span class="sommario">Castello di Rivoli Museo d&rsquo;Arte Contemporanea, Fondazione Merz, GAM &ndash; Galleria Civica d&rsquo;Arte Moderna e Contemporanea di Torino si un...</span>
-            <span class="l_tutto">&nbsp;</span>
-        </span>
- 
+            <span class="l_tutto">&nbsp;</spa
