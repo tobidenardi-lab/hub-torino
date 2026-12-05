@@ -1,41 +1,6 @@
 {
  "shows": [
   {
-   "date": "2026-12-03",
-   "times": [
-    "16:00"
-   ],
-   "title": "Mustang",
-   "director": "K. Smutniak",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-03",
-   "times": [
-    "20:00"
-   ],
-   "title": "Reel Rock",
-   "director": "",
-   "year": null,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-03",
-   "times": [
-    "16:00",
-    "18:15",
-    "20:30"
-   ],
-   "title": "Mustang",
-   "director": "K. Smutniak",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
    "date": "2026-12-09",
    "times": [
     "16:00",
@@ -57,19 +22,6 @@
    "year": 1968,
    "room": null,
    "note": "Il film è introdotto da Sabrina Negri"
-  },
-  {
-   "date": "2026-12-03",
-   "times": [
-    "16:00",
-    "18:00",
-    "20:30"
-   ],
-   "title": "Il fuoco che ti porti dentro",
-   "director": "E. De Angelis",
-   "year": 2026,
-   "room": null,
-   "note": ""
   },
   {
    "date": "2026-12-04",
@@ -139,28 +91,6 @@
    ],
    "title": "Il fuoco che ti porti dentro",
    "director": "E. De Angelis",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-03",
-   "times": [
-    "15:45"
-   ],
-   "title": "Cenere e diamanti",
-   "director": "A. Wajda",
-   "year": 1958,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-03",
-   "times": [
-    "18:00"
-   ],
-   "title": "Girl in the Night",
-   "director": "L. Marčetić",
    "year": 2026,
    "room": null,
    "note": ""
