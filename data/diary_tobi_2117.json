@@ -1606,5 +1606,29 @@
   "tmdb": 771,
   "url": "https://letterboxd.com/tobi_2117/film/home-alone/",
   "review": ""
+ },
+ "letterboxd-watch-1619898391": {
+  "guid": "letterboxd-watch-1619898391",
+  "title": "The Hunger Games",
+  "year": 2012,
+  "rating": 4.0,
+  "like": true,
+  "rewatch": true,
+  "watched": "2026-12-07",
+  "tmdb": 70160,
+  "url": "https://letterboxd.com/tobi_2117/film/the-hunger-games/",
+  "review": ""
+ },
+ "letterboxd-watch-1619869522": {
+  "guid": "letterboxd-watch-1619869522",
+  "title": "Cado dalle nubi",
+  "year": 2009,
+  "rating": 3.5,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-07",
+  "tmdb": 35554,
+  "url": "https://letterboxd.com/tobi_2117/film/cado-dalle-nubi/",
+  "review": ""
  }
 }

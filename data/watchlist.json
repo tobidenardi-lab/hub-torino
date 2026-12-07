@@ -1,5 +1,30 @@
 [
  {
+  "slug": "paprika-2006",
+  "title": "Paprika",
+  "year": 2006
+ },
+ {
+  "slug": "brazil",
+  "title": "Brazil",
+  "year": 1985
+ },
+ {
+  "slug": "altered-states",
+  "title": "Altered States",
+  "year": 1980
+ },
+ {
+  "slug": "children-of-men",
+  "title": "Children of Men",
+  "year": 2006
+ },
+ {
+  "slug": "until-the-end-of-the-world",
+  "title": "Until the End of the World",
+  "year": 1991
+ },
+ {
   "slug": "deep-red",
   "title": "Deep Red",
   "year": 1975

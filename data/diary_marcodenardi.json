@@ -1443,5 +1443,17 @@
   "tmdb": null,
   "url": "https://letterboxd.com/marcodenardi/film/american-primeval-2025/",
   "review": ""
+ },
+ "letterboxd-watch-1618992824": {
+  "guid": "letterboxd-watch-1618992824",
+  "title": "Wild Horse Nine",
+  "year": 2026,
+  "rating": 5.0,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-07",
+  "tmdb": 891621,
+  "url": "https://letterboxd.com/marcodenardi/film/wild-horse-nine/",
+  "review": ""
  }
 }

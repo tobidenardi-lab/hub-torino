@@ -1618,5 +1618,17 @@
   "tmdb": 87827,
   "url": "https://letterboxd.com/camillocueto/film/life-of-pi/",
   "review": ""
+ },
+ "letterboxd-watch-1618823229": {
+  "guid": "letterboxd-watch-1618823229",
+  "title": "Gran Torino",
+  "year": 2008,
+  "rating": 4.0,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-06",
+  "tmdb": 13223,
+  "url": "https://letterboxd.com/camillocueto/film/gran-torino/",
+  "review": ""
  }
 }

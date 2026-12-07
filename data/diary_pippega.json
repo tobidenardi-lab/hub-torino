@@ -1726,5 +1726,17 @@
   "tmdb": 11088,
   "url": "https://letterboxd.com/pippega/film/heist/",
   "review": ""
+ },
+ "letterboxd-watch-1618792263": {
+  "guid": "letterboxd-watch-1618792263",
+  "title": "Natale a Rio",
+  "year": 2008,
+  "rating": 3.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-06",
+  "tmdb": 42437,
+  "url": "https://letterboxd.com/pippega/film/natale-a-rio/",
+  "review": ""
  }
 }

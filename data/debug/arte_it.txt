@@ -89,6 +89,20 @@ mbre 2026</span>
     
 </li>
 <li class="clearfix">
+	    <a href="/calendario-arte/torino/mostra-sabrina-mezzaqui-i-quaderni-di-hannah-arendt-105004" class="link_mostre_list">
+    	<span class="thumb"><img src="https://www.arte.it/foto/138x138/d6/162066-unnamed_2_.jpg"  alt="Sabrina Mezzaqui. I quaderni di Hannah Arendt" /></span>
+        <span class="cont_txt">
+			<span class="data">Dal 3 Dicembre 2026 al 4 Aprile 2027</span>             <span class="occhiello">
+            	<span class="citta">Torino</span>				 | 				GAM – Galleria Civica d’Arte Moderna e Contemporanea            </span>
+            <span class="title">
+				<h2>Sabrina Mezzaqui. I quaderni di Hannah Arendt</h2>
+			</span>            <span class="sommario">Nell&rsquo;ambito della QUINTA RISONANZA, dal 3 dicembre 2026 al 4 aprile 2027&nbsp;la GAM Galleria Civica d&rsquo;Arte Moderna e Contemporanea di Tor...</span>
+            <span class="l_tutto">&nbsp;</span>
+        </span>
+    </a>
+    
+</li>
+<li class="clearfix">
 	    <a href="/calendario-arte/torino/mostra-roberto-capucci-vestire-le-muse-104648" class="link_mostre_list">
     	<span class="thumb"><img src="https://www.arte.it/foto/138x138/1e/161571-_V2A1076.jpg"  alt="Roberto Capucci. Vestire LE muse" /></span>
         <span class="cont_txt">
@@ -117,12 +131,4 @@ mbre 2026</span>
     
 </li>
 <li class="clearfix">
-	    <a href="/calendario-arte/torino/mostra-the-quantum-effect-yayoi-kusama-the-eternally-infinite-light-of-the-universe-illuminating-the-quest-for-truth-104219" class="link_mostre_list">
-    	<span class="thumb"><img src="https://www.arte.it/foto/138x138/dd/160966-01_The_Quantum_Effect_Jacqui_Davies_Cinematic_Blossoming_IV_Dark_Matter_2025.jpg"  alt="The Quantum Effect - Yayoi Kusama. The Eternally Infinite Light of the Universe Illuminating the Quest for Truth" /></span>
-        <span class="cont_txt">
-			<span class="data">Dal 30 Ottobre 2026 al 28 Febbraio 2027</span>             <span class="occhiello">
-            	<span class="citta">Torino</span>				 | 				OGR Torino | Binario 1            </span>
-            <span class="title">
-				<h2>The Quantum Effect - Yayoi Kusama. The Eternally Infinite Light of the Universe Illuminating the Quest for Truth</h2>
-			</span>            <span class="sommario">Dal 31 ottobre 2026 al 28 febbraio 2027, le OGR Torino, l&rsquo;hub della Fondazione CRT, presentano The Quantum Effect, una grande mostra sull&rsquo;...</span>
-            <span class="l_tutto">&nbsp;</spa
+	    <a href="/calendario-arte/torino/mostra-the-quantum-effect-yayoi-kusama-the-eternally-infinite-light-of-the-universe-illuminating-the-quest-for-truth-104219" class="link_mo
