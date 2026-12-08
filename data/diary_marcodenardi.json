@@ -1455,5 +1455,17 @@
   "tmdb": 891621,
   "url": "https://letterboxd.com/marcodenardi/film/wild-horse-nine/",
   "review": ""
+ },
+ "letterboxd-watch-1621074974": {
+  "guid": "letterboxd-watch-1621074974",
+  "title": "Minotaur",
+  "year": 2026,
+  "rating": 3.5,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-08",
+  "tmdb": 848700,
+  "url": "https://letterboxd.com/marcodenardi/film/minotaur-2026/",
+  "review": ""
  }
 }

@@ -90,23 +90,56 @@
  {
   "title": "Effetto VR!",
   "venue": "Il Cinema in Virtual Reality",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
   "kind": "evento",
   "tag": "cinema",
   "desc": "",
-  "url": "https://www.museocinema.it/it/attivita/laboratorio-di-effetti-speciali",
+  "url": "https://www.museocinema.it/it/attivita/i-segreti-della-mole",
   "source": "Museo Nazionale del Cinema"
  },
  {
   "title": "Il villaggio di Natale a Torino 2026/2027",
   "venue": "Torino",
-  "start": "2026-12-04",
-  "end": "2027-01-06",
+  "start": "2026-12-08",
+  "end": "2026-12-08",
   "kind": "evento",
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/il-villaggio-di-natale-a-torino-2026-2027",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Giorgio De Chirico",
+  "venue": "Torino",
+  "start": "2026-11-14",
+  "end": "2026-12-20",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/giorgio-de-chirico",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Jingle Quartet. Concerto per l'accensione dell'albero di Natale",
+  "venue": "Torino",
+  "start": "2026-12-08",
+  "end": "2026-12-30",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/jingle-quartet-concerto-per-l-accensione-dell-albero-di-natale",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Gabriele Basilico: paesaggio industriale Olivetti",
+  "venue": "Torino",
+  "start": "2026-11-05",
+  "end": "2026-12-31",
+  "kind": "mostra",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/gabriele-basilico-paesaggio-industriale-olivetti",
   "source": "Turismo Torino"
  },
  {
@@ -134,9 +167,9 @@
  {
   "title": "Banksy. Street is the Museum",
   "venue": "Torino",
-  "start": "2026-12-07",
-  "end": "2026-12-07",
-  "kind": "evento",
+  "start": "2026-10-22",
+  "end": "2027-01-31",
+  "kind": "mostra",
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/banksy-street-is-the-museum",
@@ -167,8 +200,8 @@
  {
   "title": "Yayoi Kusama. Infinity Mirrored Room",
   "venue": "Torino",
-  "start": "2026-10-31",
-  "end": "2027-02-25",
+  "start": "2026-12-08",
+  "end": "2026-12-08",
   "kind": "evento",
   "tag": "arte",
   "desc": "",
@@ -206,61 +239,6 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/di-padre-in-figlio-l-universo-grafico-di-giambattista-e-giandomenico-tiepolo",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Luci d'Artista",
-  "venue": "Torino",
-  "start": "2026-10-23",
-  "end": "2027-01-10",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/luci-dartista",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Soglia",
-  "venue": "Torino",
-  "start": "2026-12-06",
-  "end": "2027-01-31",
-  "kind": "evento",
-  "tag": "fotografia",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/soglia",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Casa FIAF: grande inaugurazione! Porte aperte",
-  "venue": "Torino",
-  "start": "2026-12-04",
-  "end": "2027-01-07",
-  "kind": "evento",
-  "tag": "fotografia",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/casa-fiaf-grande-inaugurazione-porte-aperte",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Pista di pattinaggio su ghiaccio vero",
-  "venue": "Torino",
-  "start": "2026-11-27",
-  "end": "2027-01-31",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/pista-di-pattinaggio-su-ghiaccio-vero",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Natale di Capitale 2026",
-  "venue": "Torino",
-  "start": "2026-11-28",
-  "end": "2027-01-06",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/natale-di-capitale-2026",
   "source": "Turismo Torino"
  },
  {

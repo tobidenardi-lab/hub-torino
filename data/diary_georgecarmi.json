@@ -2278,5 +2278,17 @@
   "tmdb": 772,
   "url": "https://letterboxd.com/georgecarmi/film/home-alone-2-lost-in-new-york/4/",
   "review": "better than\nthe godfather."
+ },
+ "letterboxd-review-1620855217": {
+  "guid": "letterboxd-review-1620855217",
+  "title": "Dune: Part Three",
+  "year": 2026,
+  "rating": 5.0,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-07",
+  "tmdb": 1170608,
+  "url": "https://letterboxd.com/georgecarmi/film/dune-part-three/",
+  "review": "i cried a lot and i sweat a lot and i am just so deeply in love with everything this trilogy is and everything this trilogy has meant to me."
  }
 }
