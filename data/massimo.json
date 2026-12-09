@@ -3,12 +3,11 @@
   {
    "date": "2026-12-09",
    "times": [
-    "16:00",
-    "20:30"
+    "15:30"
    ],
-   "title": "Mustang",
-   "director": "K. Smutniak",
-   "year": 2026,
+   "title": "I Swear",
+   "director": "K. Jones",
+   "year": 2025,
    "room": null,
    "note": ""
   },
@@ -24,206 +23,230 @@
    "note": "Il film è introdotto da Sabrina Negri"
   },
   {
-   "date": "2026-12-04",
-   "times": [
-    "16:00",
-    "18:00"
-   ],
-   "title": "Il fuoco che ti porti dentro",
-   "director": "E. De Angelis",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-04",
+   "date": "2026-12-09",
    "times": [
     "20:30"
    ],
-   "title": "Alice nel paese dei coloni",
-   "director": "Yanis Mhamdi",
-   "year": 2026,
-   "room": null,
-   "note": "Il film è introdotto da un videomessaggio del regista"
-  },
-  {
-   "date": "2026-12-04",
-   "times": [
-    "16:00",
-    "18:00",
-    "20:30"
-   ],
-   "title": "Il fuoco che ti porti dentro",
-   "director": "E. De Angelis",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-07",
-   "times": [
-    "16:00",
-    "18:00"
-   ],
-   "title": "Il fuoco che ti porti dentro",
-   "director": "E. De Angelis",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-07",
-   "times": [
-    "20:30"
-   ],
-   "title": "Hans Clemer- Biografia non autorizzata",
-   "director": "F. Valla",
-   "year": 2026,
-   "room": null,
-   "note": "Al termine incontro con Fredo Valla e Fabio Ferrero"
-  },
-  {
-   "date": "2026-12-07",
-   "times": [
-    "16:00",
-    "18:00",
-    "20:30"
-   ],
-   "title": "Il fuoco che ti porti dentro",
-   "director": "E. De Angelis",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-04",
-   "times": [
-    "16:00"
-   ],
-   "title": "Città dolente",
-   "director": "Hou Hsiao-hsien",
-   "year": 1989,
-   "room": null,
-   "note": "Il film è introdotto da Shih Wei-Chu (Su Ui-tiok)"
-  },
-  {
-   "date": "2026-12-04",
-   "times": [
-    "20:30"
-   ],
-   "title": "A Foggy Tale",
-   "director": "Chen Yu-hsun",
+   "title": "I Swear",
+   "director": "K. Jones",
    "year": 2025,
    "room": null,
-   "note": "Il film è introdotto da Yeh Ju-fen (produttrice) e Chen Yu-hsun (regista)"
+   "note": ""
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-09",
    "times": [
-    "16:00"
+    "15:30"
    ],
-   "title": "Super Citizen Ko",
-   "director": "Wan Jen",
-   "year": 1995,
+   "title": "I Swear",
+   "director": "K. Jones",
+   "year": 2025,
    "room": null,
    "note": ""
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-09",
    "times": [
-    "18:30"
+    "18:00",
+    "20:30"
    ],
-   "title": "Tavola rotonda con Chen Yu-hsun, John Hsu, Wan Jen, Yeh Ju-feng, Lee Lieh, Shih Wei-Chu e il curatore Stefano Centini",
+   "title": "I Swear",
+   "director": "K. Jones",
+   "year": 2025,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-14",
+   "times": [
+    "15:30"
+   ],
+   "title": "I Swear",
+   "director": "K. Jones",
+   "year": 2025,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-14",
+   "times": [
+    "18:00"
+   ],
+   "title": "I Swear",
+   "director": "K. Jones",
+   "year": 2025,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-14",
+   "times": [
+    "20:30"
+   ],
+   "title": "L’incontro",
+   "director": "F. Galatea",
+   "year": 2026,
+   "room": null,
+   "note": "Al termine incontro con Fabrizio Galatea, Giorgio Bazzega, Guido Bertagna, Giuseppe Culicchia e Paolo Manera"
+  },
+  {
+   "date": "2026-12-15",
+   "times": [
+    "15:30"
+   ],
+   "title": "I Swear",
+   "director": "K. Jones",
+   "year": 2025,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-15",
+   "times": [
+    "18:00"
+   ],
+   "title": "Dio non guarda l’orologio",
+   "director": "L. Cantore",
+   "year": 2026,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-15",
+   "times": [
+    "20:30"
+   ],
+   "title": "Jurassic World",
+   "director": "C. Trevorrow",
+   "year": 2015,
+   "room": null,
+   "note": "Il film è introdotto da Glen McIntosh"
+  },
+  {
+   "date": "2026-12-16",
+   "times": [
+    "15:30"
+   ],
+   "title": "I Swear",
+   "director": "K. Jones",
+   "year": 2025,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-16",
+   "times": [
+    "18:00"
+   ],
+   "title": "Blade Runner",
+   "director": "R. Scott",
+   "year": 1982,
+   "room": null,
+   "note": "Il film è introdotto da Giaime Alonge, Silvio Alovisio, Giovanna Maina, Sabrina Negri, Bruno Surace, Paola Valentini"
+  },
+  {
+   "date": "2026-12-16",
+   "times": [
+    "20:30"
+   ],
+   "title": "Sottodiciotto Film Festival & Campus",
    "director": "",
    "year": null,
    "room": null,
    "note": ""
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-09",
+   "times": [
+    "16:00",
+    "18:00",
+    "20:30"
+   ],
+   "title": "Il fuoco che ti porti dentro",
+   "director": "E. De Angelis",
+   "year": 2026,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "times": [
+    "16:00",
+    "18:00"
+   ],
+   "title": "Il fuoco che ti porti dentro",
+   "director": "E. De Angelis",
+   "year": 2026,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-10",
    "times": [
     "20:30"
    ],
-   "title": "Detention",
-   "director": "John Hsu",
-   "year": 2019,
-   "room": null,
-   "note": "Il film è introdotto da Lee Lieh (produttrice) e John Hsu (regista)"
-  },
-  {
-   "date": "2026-12-06",
-   "times": [
-    "16:00"
-   ],
-   "title": "La terra della grande promessa",
-   "director": "A. Wajda",
-   "year": 1975,
+   "title": "Giulio Regeni – Tutto il male del mondo",
+   "director": "S. Manetti",
+   "year": 2026,
    "room": null,
    "note": ""
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-12-10",
+   "times": [
+    "16:00",
+    "18:00",
+    "20:30"
+   ],
+   "title": "Il fuoco che ti porti dentro",
+   "director": "E. De Angelis",
+   "year": 2026,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-15",
+   "times": [
+    "16:00",
+    "18:00"
+   ],
+   "title": "Il fuoco che ti porti dentro",
+   "director": "E. De Angelis",
+   "year": 2026,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-15",
    "times": [
     "20:30"
    ],
-   "title": "A Foggy Tale",
-   "director": "Chen Yu-hsun",
-   "year": 2025,
+   "title": "Controvento",
+   "director": "F. Conti e M. Bosco",
+   "year": 2026,
    "room": null,
-   "note": ""
+   "note": "Al termine incontro coi registi e Sea Watch Italia"
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-16",
    "times": [
-    "16:00"
+    "16:00",
+    "20:30"
    ],
-   "title": "Detention",
-   "director": "John Hsu",
-   "year": 2019,
+   "title": "Il fuoco che ti porti dentro",
+   "director": "E. De Angelis",
+   "year": 2026,
    "room": null,
    "note": ""
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-16",
    "times": [
     "18:00"
    ],
-   "title": "Super Citizen Ko",
-   "director": "Wan Jen",
-   "year": 1995,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-07",
-   "times": [
-    "20:30"
-   ],
-   "title": "Le signorine di Wilko",
-   "director": "A. Wajda",
-   "year": 1979,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-08",
-   "times": [
-    "16:00"
-   ],
-   "title": "La terra della grande promessa",
-   "director": "A. Wajda",
-   "year": 1975,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-08",
-   "times": [
-    "20:30"
-   ],
-   "title": "Danton",
-   "director": "A. Wajda",
-   "year": 1983,
+   "title": "Sottodiciotto Film Festival & Campus",
+   "director": "",
+   "year": null,
    "room": null,
    "note": ""
   },
@@ -248,17 +271,6 @@
    "year": 1952,
    "room": null,
    "note": ""
-  },
-  {
-   "date": "2026-12-09",
-   "times": [
-    "18:00"
-   ],
-   "title": "Sala 1 La notte dei morti viventi",
-   "director": "G. A. Romero",
-   "year": 1968,
-   "room": null,
-   "note": "Il film è introdotto da Sabrina Negri"
   },
   {
    "date": "2026-12-10",
@@ -290,17 +302,6 @@
    "title": "Cenere e diamanti",
    "director": "A. Wajda",
    "year": 1958,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-10",
-   "times": [
-    "20:30"
-   ],
-   "title": "Sala 2 Giulio Regeni – Tutto il male del mondo",
-   "director": "S. Manetti",
-   "year": 2026,
    "room": null,
    "note": ""
   },
@@ -415,17 +416,6 @@
    "note": ""
   },
   {
-   "date": "2026-12-14",
-   "times": [
-    "20:30"
-   ],
-   "title": "Sala 1 L’incontro",
-   "director": "F. Galatea",
-   "year": 2026,
-   "room": null,
-   "note": "Al termine incontro con Fabrizio Galatea"
-  },
-  {
    "date": "2026-12-15",
    "times": [
     "15:00"
@@ -459,28 +449,6 @@
    "note": ""
   },
   {
-   "date": "2026-12-15",
-   "times": [
-    "20:30"
-   ],
-   "title": "Sala 1 Jurassic World",
-   "director": "C. Trevorrow",
-   "year": 2015,
-   "room": null,
-   "note": "Il film è introdotto da Glen McIntosh"
-  },
-  {
-   "date": "2026-12-15",
-   "times": [
-    "20:30"
-   ],
-   "title": "Sala 2 Controvento",
-   "director": "F. Conti e M. Bosco",
-   "year": 2026,
-   "room": null,
-   "note": "Al termine incontro con i registi e Sea Watch Italia"
-  },
-  {
    "date": "2026-12-16",
    "times": [
     "15:30"
@@ -512,17 +480,6 @@
    "year": 1962,
    "room": null,
    "note": "Il film è introdotto da Stefania Pandolfo"
-  },
-  {
-   "date": "2026-12-16",
-   "times": [
-    "18:00"
-   ],
-   "title": "Sala 1 Blade Runner",
-   "director": "R. Scott",
-   "year": 1982,
-   "room": null,
-   "note": "Il film è introdotto da Giaime Alonge, Silvio Alovisio, Giovanna Maina, Sabrina Negri, Bruno Surace, Paola Valentini"
   },
   {
    "date": "2026-12-22",

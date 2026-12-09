@@ -1104,5 +1104,41 @@
   "tmdb": 97367,
   "url": "https://letterboxd.com/annuzzaemarcuzz/film/the-place-beyond-the-pines/",
   "review": ""
+ },
+ "letterboxd-watch-1622687812": {
+  "guid": "letterboxd-watch-1622687812",
+  "title": "Vermiglio",
+  "year": 2024,
+  "rating": 4.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-09",
+  "tmdb": 1151244,
+  "url": "https://letterboxd.com/annuzzaemarcuzz/film/vermiglio/",
+  "review": ""
+ },
+ "letterboxd-watch-1622687590": {
+  "guid": "letterboxd-watch-1622687590",
+  "title": "Minotaur",
+  "year": 2026,
+  "rating": 3.5,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-09",
+  "tmdb": 848700,
+  "url": "https://letterboxd.com/annuzzaemarcuzz/film/minotaur-2026/",
+  "review": ""
+ },
+ "letterboxd-watch-1622687364": {
+  "guid": "letterboxd-watch-1622687364",
+  "title": "Wild Horse Nine",
+  "year": 2026,
+  "rating": 5.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-09",
+  "tmdb": 891621,
+  "url": "https://letterboxd.com/annuzzaemarcuzz/film/wild-horse-nine/",
+  "review": ""
  }
 }

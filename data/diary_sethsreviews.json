@@ -1858,5 +1858,29 @@
   "tmdb": 881,
   "url": "https://letterboxd.com/sethsreviews/film/a-few-good-men/",
   "review": "lovely shouting match at the end there; Nicholson and Cruise is a team-up like no other. As for the rest of it, I’m not sure how well it balances the melodrama with its pointed confrontations in moments (aside the final David vs Goliath-type stand off of course). Solid little plane watch though, for sure!"
+ },
+ "letterboxd-watch-1622618210": {
+  "guid": "letterboxd-watch-1622618210",
+  "title": "Ali",
+  "year": 2001,
+  "rating": null,
+  "like": true,
+  "rewatch": true,
+  "watched": "2026-12-09",
+  "tmdb": 8489,
+  "url": "https://letterboxd.com/sethsreviews/film/ali/1/",
+  "review": ""
+ },
+ "letterboxd-review-1622260946": {
+  "guid": "letterboxd-review-1622260946",
+  "title": "Dune: Part Two",
+  "year": 2024,
+  "rating": 5.0,
+  "like": false,
+  "rewatch": true,
+  "watched": "2026-12-08",
+  "tmdb": 693134,
+  "url": "https://letterboxd.com/sethsreviews/film/dune-part-two/2/",
+  "review": "I am ready."
  }
 }

@@ -1897,5 +1897,46 @@
   "titles": [
    "rocky"
   ]
+ },
+ "blade runner|1982": {
+  "id": 78,
+  "titles": [
+   "blade runner"
+  ]
+ },
+ "controvento|2026": null,
+ "dio non guarda lorologio|2026": null,
+ "dune|2021": {
+  "id": 438631,
+  "titles": [
+   "dune"
+  ]
+ },
+ "giulio regeni tutto il male del mondo|2026": {
+  "id": 1606533,
+  "titles": [
+   "giulio regeni all the evil in the world",
+   "giulio regeni tutto il male del mondo"
+  ]
+ },
+ "jurassic world|2015": {
+  "id": 135397,
+  "titles": [
+   "jurassic world"
+  ]
+ },
+ "lincontro|2026": {
+  "id": 1788439,
+  "titles": [
+   "lincontro"
+  ]
+ },
+ "sottodiciotto film festival and campus|": null,
+ "swear|2025": {
+  "id": 1317149,
+  "titles": [
+   "swear",
+   "swear e piu forte di me"
+  ]
  }
 }

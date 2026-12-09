@@ -1654,5 +1654,53 @@
   "tmdb": 1375441,
   "url": "https://letterboxd.com/dedecxz/film/primetime-2026/",
   "review": ""
+ },
+ "letterboxd-watch-1621532656": {
+  "guid": "letterboxd-watch-1621532656",
+  "title": "The Hunger Games: Mockingjay – Part 2",
+  "year": 2015,
+  "rating": 2.5,
+  "like": false,
+  "rewatch": true,
+  "watched": "2026-12-08",
+  "tmdb": 131634,
+  "url": "https://letterboxd.com/dedecxz/film/the-hunger-games-mockingjay-part-2/",
+  "review": ""
+ },
+ "letterboxd-watch-1621532504": {
+  "guid": "letterboxd-watch-1621532504",
+  "title": "The Hunger Games: Mockingjay – Part 1",
+  "year": 2014,
+  "rating": 3.5,
+  "like": false,
+  "rewatch": true,
+  "watched": "2026-12-08",
+  "tmdb": 131631,
+  "url": "https://letterboxd.com/dedecxz/film/the-hunger-games-mockingjay-part-1/",
+  "review": ""
+ },
+ "letterboxd-watch-1621532354": {
+  "guid": "letterboxd-watch-1621532354",
+  "title": "The Hunger Games: Catching Fire",
+  "year": 2013,
+  "rating": 4.0,
+  "like": false,
+  "rewatch": true,
+  "watched": "2026-12-08",
+  "tmdb": 101299,
+  "url": "https://letterboxd.com/dedecxz/film/the-hunger-games-catching-fire/",
+  "review": ""
+ },
+ "letterboxd-watch-1621532239": {
+  "guid": "letterboxd-watch-1621532239",
+  "title": "The Hunger Games",
+  "year": 2012,
+  "rating": 3.5,
+  "like": false,
+  "rewatch": true,
+  "watched": "2026-12-08",
+  "tmdb": 70160,
+  "url": "https://letterboxd.com/dedecxz/film/the-hunger-games/1/",
+  "review": ""
  }
 }
