@@ -1,6 +1,6 @@
 {
- "generated": "09/12/2026 18:17 UTC",
- "today": "2026-12-09",
+ "generated": "10/12/2026 20:02 UTC",
+ "today": "2026-12-10",
  "title": "Torino Culturale",
  "me": "tobi_2117",
  "friends": [
@@ -176,46 +176,6 @@
    "lb_url": "https://letterboxd.com/tmdb/700391/"
   },
   {
-   "title": "Un'Altra Notte Violenta E Silenziosa",
-   "year": 2026,
-   "slug": "unaltra-notte-violenta-e-silenziosa",
-   "director": "",
-   "showings": [
-    {
-     "cinema": "The Space Torino",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "19:35",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
-     "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "17:10",
-       "vo": false
-      },
-      {
-       "t": "21:40",
-       "vo": false
-      }
-     ],
-     "room": null
-    }
-   ],
-   "notes": [],
-   "tmdb": 1078446,
-   "seen_by": [],
-   "watchlist": false,
-   "i_seen": false,
-   "lb_url": "https://letterboxd.com/tmdb/1078446/"
-  },
-  {
    "title": "Baby. Il segreto della leggenda perduta",
    "year": 1985,
    "slug": null,
@@ -248,7 +208,7 @@
    "showings": [
     {
      "cinema": "Agnelli",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "21:00",
@@ -259,25 +219,25 @@
     },
     {
      "cinema": "Centrale",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "18:45",
-       "vo": true
+       "t": "16:30",
+       "vo": false
       }
      ],
      "room": null
     },
     {
      "cinema": "Nazionale",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "15:30",
+       "t": "18:15",
        "vo": false
       },
       {
-       "t": "21:00",
+       "t": "20:45",
        "vo": false
       }
      ],
@@ -323,54 +283,9 @@
    "director": "",
    "showings": [
     {
-     "cinema": "Greenwich Village",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "15:30",
-       "vo": false
-      },
-      {
-       "t": "20:30",
-       "vo": true
-      }
-     ],
-     "room": null
-    },
-    {
      "cinema": "Movie Planet Lux",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
-      {
-       "t": "18:30",
-       "vo": false
-      },
-      {
-       "t": "21:00",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
-     "cinema": "Reposi",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "22:00",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
-     "cinema": "Romano",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "16:00",
-       "vo": false
-      },
       {
        "t": "18:30",
        "vo": false
@@ -383,22 +298,26 @@
      "room": null
     },
     {
-     "cinema": "The Space Torino",
-     "date": "2026-12-09",
+     "cinema": "Reposi",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "15:45",
+       "t": "19:35",
+       "vo": false
+      },
+      {
+       "t": "22:00",
        "vo": false
       }
      ],
      "room": null
     },
     {
-     "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
+     "cinema": "Romano",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "14:15",
+       "t": "21:00",
        "vo": false
       }
      ],
@@ -491,7 +410,7 @@
    "showings": [
     {
      "cinema": "Ideal Cityplex",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "15:15",
@@ -505,37 +424,11 @@
      "room": null
     },
     {
-     "cinema": "Massaua Cityplex",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "17:00",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
-     "cinema": "The Space Torino",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "22:25",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "19:20",
-       "vo": false
-      },
-      {
-       "t": "22:15",
+       "t": "22:40",
        "vo": false
       }
      ],
@@ -545,6 +438,15 @@
    "notes": [],
    "tmdb": 1514026,
    "seen_by": [
+    {
+     "user": "benjisdiary",
+     "rating": 2.0,
+     "review": "Fuck that oliver guy,  he a snitch\n\n4.2/10",
+     "slug": "buddy-2026",
+     "like": false,
+     "url": "https://letterboxd.com/benjisdiary/film/buddy-2026/",
+     "watched": "2026-12-09"
+    },
     {
      "user": "georgecarmi",
      "rating": null,
@@ -567,18 +469,10 @@
    "showings": [
     {
      "cinema": "Romano",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "15:45",
-       "vo": false
-      },
-      {
-       "t": "18:10",
-       "vo": false
-      },
-      {
-       "t": "20:30",
+       "t": "18:30",
        "vo": false
       }
      ],
@@ -618,31 +512,6 @@
    "lb_url": "https://letterboxd.com/tmdb/62789/"
   },
   {
-   "title": "Il Canto Della Foresta",
-   "year": 2025,
-   "slug": "il-canto-della-foresta",
-   "director": "",
-   "showings": [
-    {
-     "cinema": "Centrale",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "15:00",
-       "vo": true
-      }
-     ],
-     "room": null
-    }
-   ],
-   "notes": [],
-   "tmdb": 1309373,
-   "seen_by": [],
-   "watchlist": false,
-   "i_seen": false,
-   "lb_url": "https://letterboxd.com/tmdb/1309373/"
-  },
-  {
    "title": "Il Casanova di federico Fellini",
    "year": 1976,
    "slug": null,
@@ -666,6 +535,39 @@
    "watchlist": false,
    "i_seen": false,
    "lb_url": "https://letterboxd.com/tmdb/42236/"
+  },
+  {
+   "title": "Il Caso Marie-Claire",
+   "year": 2026,
+   "slug": "il-caso-marieclaire",
+   "director": "",
+   "showings": [
+    {
+     "cinema": "Romano",
+     "date": "2026-12-10",
+     "times": [
+      {
+       "t": "16:15",
+       "vo": false
+      },
+      {
+       "t": "18:30",
+       "vo": false
+      },
+      {
+       "t": "20:45",
+       "vo": false
+      }
+     ],
+     "room": null
+    }
+   ],
+   "notes": [],
+   "tmdb": 1003494,
+   "seen_by": [],
+   "watchlist": false,
+   "i_seen": false,
+   "lb_url": "https://letterboxd.com/tmdb/1003494/"
   },
   {
    "title": "Cenere e diamanti",
@@ -737,10 +639,10 @@
    "showings": [
     {
      "cinema": "Due Giardini",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "16:00",
+       "t": "21:15",
        "vo": false
       }
      ],
@@ -748,30 +650,19 @@
     },
     {
      "cinema": "Greenwich Village",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "15:30",
+       "t": "15:45",
        "vo": false
       },
       {
        "t": "18:30",
-       "vo": true
+       "vo": false
       },
       {
-       "t": "21:00",
+       "t": "21:15",
        "vo": true
-      }
-     ],
-     "room": null
-    },
-    {
-     "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "21:20",
-       "vo": false
       }
      ],
      "room": null
@@ -831,6 +722,112 @@
    "lb_url": null
   },
   {
+   "title": "Il Corsetto",
+   "year": 2026,
+   "slug": "il-corsetto",
+   "director": "",
+   "showings": [
+    {
+     "cinema": "Due Giardini",
+     "date": "2026-12-10",
+     "times": [
+      {
+       "t": "15:30",
+       "vo": false
+      },
+      {
+       "t": "19:30",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "Greenwich Village",
+     "date": "2026-12-10",
+     "times": [
+      {
+       "t": "15:30",
+       "vo": false
+      },
+      {
+       "t": "17:30",
+       "vo": false
+      },
+      {
+       "t": "19:30",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "Nazionale",
+     "date": "2026-12-10",
+     "times": [
+      {
+       "t": "16:15",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "Reposi",
+     "date": "2026-12-10",
+     "times": [
+      {
+       "t": "15:45",
+       "vo": false
+      },
+      {
+       "t": "17:40",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "The Space Torino",
+     "date": "2026-12-10",
+     "times": [
+      {
+       "t": "16:45",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "UCI Lingotto",
+     "date": "2026-12-10",
+     "times": [
+      {
+       "t": "16:40",
+       "vo": false
+      }
+     ],
+     "room": null
+    }
+   ],
+   "notes": [],
+   "tmdb": 947493,
+   "seen_by": [
+    {
+     "user": "georgecarmi",
+     "rating": null,
+     "review": "beautiful. lovely. sad :’)",
+     "slug": "iron-boy",
+     "like": true,
+     "url": "https://letterboxd.com/georgecarmi/film/iron-boy/",
+     "watched": "2026-09-28"
+    }
+   ],
+   "watchlist": false,
+   "i_seen": false,
+   "lb_url": "https://letterboxd.com/tmdb/947493/"
+  },
+  {
    "title": "I dannati di Varsavia",
    "year": 1957,
    "slug": null,
@@ -887,22 +884,11 @@
    "director": "",
    "showings": [
     {
-     "cinema": "The Space Torino",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "18:30",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "19:40",
+       "t": "18:50",
        "vo": false
       }
      ],
@@ -974,10 +960,10 @@
    "showings": [
     {
      "cinema": "Fratelli Marx",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "18:15",
+       "t": "18:30",
        "vo": false
       }
      ],
@@ -1024,10 +1010,10 @@
    "showings": [
     {
      "cinema": "Ideal Cityplex",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "15:20",
+       "t": "15:30",
        "vo": false
       },
       {
@@ -1039,7 +1025,7 @@
     },
     {
      "cinema": "The Space Torino",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "21:30",
@@ -1050,11 +1036,19 @@
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "18:00",
-       "vo": true
+       "t": "14:00",
+       "vo": false
+      },
+      {
+       "t": "16:10",
+       "vo": false
+      },
+      {
+       "t": "17:50",
+       "vo": false
       },
       {
        "t": "21:30",
@@ -1161,14 +1155,14 @@
    "showings": [
     {
      "cinema": "Fratelli Marx",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "16:00",
+       "t": "15:45",
        "vo": false
       },
       {
-       "t": "18:45",
+       "t": "18:15",
        "vo": false
       },
       {
@@ -1194,7 +1188,7 @@
    "showings": [
     {
      "cinema": "Greenwich Village",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "15:30",
@@ -1205,8 +1199,8 @@
        "vo": false
       },
       {
-       "t": "21:15",
-       "vo": false
+       "t": "21:00",
+       "vo": true
       }
      ],
      "room": null
@@ -1228,6 +1222,50 @@
    "watchlist": false,
    "i_seen": false,
    "lb_url": "https://letterboxd.com/tmdb/1074074/"
+  },
+  {
+   "title": "Exit 8",
+   "year": 2025,
+   "slug": "exit-8",
+   "director": "",
+   "showings": [
+    {
+     "cinema": "The Space Torino",
+     "date": "2026-12-10",
+     "times": [
+      {
+       "t": "15:00",
+       "vo": false
+      },
+      {
+       "t": "19:30",
+       "vo": false
+      },
+      {
+       "t": "22:20",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "UCI Lingotto",
+     "date": "2026-12-10",
+     "times": [
+      {
+       "t": "22:30",
+       "vo": false
+      }
+     ],
+     "room": null
+    }
+   ],
+   "notes": [],
+   "tmdb": 1408208,
+   "seen_by": [],
+   "watchlist": false,
+   "i_seen": false,
+   "lb_url": "https://letterboxd.com/tmdb/1408208/"
   },
   {
    "title": "La fine di Oak Street",
@@ -1281,18 +1319,18 @@
    "showings": [
     {
      "cinema": "Eliseo",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "15:45",
+       "t": "16:00",
        "vo": false
       },
       {
-       "t": "18:15",
+       "t": "18:00",
        "vo": false
       },
       {
-       "t": "21:00",
+       "t": "20:45",
        "vo": false
       }
      ],
@@ -1300,15 +1338,15 @@
     },
     {
      "cinema": "Greenwich Village",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "15:30",
        "vo": false
       },
       {
-       "t": "18:00",
-       "vo": true
+       "t": "18:15",
+       "vo": false
       },
       {
        "t": "21:00",
@@ -1319,10 +1357,10 @@
     },
     {
      "cinema": "Nazionale",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "15:45",
+       "t": "16:00",
        "vo": false
       },
       {
@@ -1330,7 +1368,7 @@
        "vo": false
       },
       {
-       "t": "21:00",
+       "t": "20:45",
        "vo": false
       }
      ],
@@ -1350,25 +1388,6 @@
    "slug": null,
    "director": "E. De Angelis",
    "showings": [
-    {
-     "cinema": "Massimo (MNC)",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "16:00",
-       "vo": false
-      },
-      {
-       "t": "18:00",
-       "vo": false
-      },
-      {
-       "t": "20:30",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
     {
      "cinema": "Massimo (MNC)",
      "date": "2026-12-10",
@@ -1427,29 +1446,29 @@
    "lb_url": "https://letterboxd.com/tmdb/1632188/"
   },
   {
-   "title": "La Furia",
-   "year": 2025,
-   "slug": "la-furia",
+   "title": "La Gabbianella E Il Gatto",
+   "year": 1998,
+   "slug": "la-gabbianella-e-il-gatto",
    "director": "",
    "showings": [
     {
      "cinema": "Centrale",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "16:45",
-       "vo": true
+       "t": "15:00",
+       "vo": false
       }
      ],
      "room": null
     }
    ],
    "notes": [],
-   "tmdb": 580489,
+   "tmdb": 49992,
    "seen_by": [],
    "watchlist": false,
    "i_seen": false,
-   "lb_url": "https://letterboxd.com/tmdb/580489/"
+   "lb_url": "https://letterboxd.com/tmdb/49992/"
   },
   {
    "title": "Giulio Regeni – Tutto il male del mondo",
@@ -1534,7 +1553,7 @@
    "showings": [
     {
      "cinema": "Ideal Cityplex",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "15:00",
@@ -1548,22 +1567,15 @@
      "room": null
     },
     {
-     "cinema": "Massaua Cityplex",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "17:15",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
      "cinema": "Reposi",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "15:25",
+       "vo": false
+      },
+      {
+       "t": "17:30",
        "vo": false
       }
      ],
@@ -1571,18 +1583,14 @@
     },
     {
      "cinema": "The Space Torino",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "14:50",
+       "t": "14:05",
        "vo": false
       },
       {
-       "t": "15:35",
-       "vo": false
-      },
-      {
-       "t": "18:10",
+       "t": "17:25",
        "vo": false
       }
      ],
@@ -1590,14 +1598,14 @@
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "14:00",
+       "t": "14:40",
        "vo": false
       },
       {
-       "t": "16:40",
+       "t": "17:00",
        "vo": false
       }
      ],
@@ -1619,10 +1627,10 @@
    "showings": [
     {
      "cinema": "Ideal Cityplex",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "15:30",
+       "t": "15:15",
        "vo": false
       },
       {
@@ -1637,23 +1645,8 @@
      "room": null
     },
     {
-     "cinema": "Massaua Cityplex",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "18:40",
-       "vo": false
-      },
-      {
-       "t": "21:30",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
      "cinema": "Movie Planet Lux",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "18:00",
@@ -1668,14 +1661,10 @@
     },
     {
      "cinema": "Reposi",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "15:30",
-       "vo": false
-      },
-      {
-       "t": "18:30",
+       "t": "18:00",
        "vo": false
       },
       {
@@ -1687,14 +1676,18 @@
     },
     {
      "cinema": "The Space Torino",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "15:30",
+       "t": "14:25",
        "vo": false
       },
       {
-       "t": "21:20",
+       "t": "18:00",
+       "vo": false
+      },
+      {
+       "t": "21:30",
        "vo": false
       }
      ],
@@ -1702,10 +1695,10 @@
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "14:10",
+       "t": "14:20",
        "vo": false
       },
       {
@@ -1713,11 +1706,11 @@
        "vo": false
       },
       {
-       "t": "20:45",
+       "t": "20:10",
        "vo": true
       },
       {
-       "t": "21:10",
+       "t": "21:00",
        "vo": false
       }
      ],
@@ -1815,67 +1808,6 @@
    "lb_url": "https://letterboxd.com/tmdb/135397/"
   },
   {
-   "title": "Kiki - Consegne A Domicilio",
-   "year": 1989,
-   "slug": "kiki-consegne-a-domicilio",
-   "director": "",
-   "showings": [
-    {
-     "cinema": "Nazionale",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "16:00",
-       "vo": false
-      },
-      {
-       "t": "18:45",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
-     "cinema": "The Space Torino",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "19:20",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
-     "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "19:30",
-       "vo": false
-      }
-     ],
-     "room": null
-    }
-   ],
-   "notes": [],
-   "tmdb": 16859,
-   "seen_by": [
-    {
-     "user": "benjisdiary",
-     "rating": 3.0,
-     "review": "Super adorable, cute, wholesome, lovely\nBUT\nMy expectations became true, i didnt get invested to the story that much nor didnt find it that interesting\n\nJiji my goat",
-     "slug": "kikis-delivery-service",
-     "like": false,
-     "url": "https://letterboxd.com/benjisdiary/film/kikis-delivery-service/",
-     "watched": "2026-08-30"
-    }
-   ],
-   "watchlist": false,
-   "i_seen": false,
-   "lb_url": "https://letterboxd.com/tmdb/16859/"
-  },
-  {
    "title": "L’Agnese va a morire",
    "year": 1976,
    "slug": null,
@@ -1899,6 +1831,31 @@
    "watchlist": false,
    "i_seen": false,
    "lb_url": "https://letterboxd.com/tmdb/57341/"
+  },
+  {
+   "title": "Lei Che Brilla Nella Battaglia",
+   "year": 2025,
+   "slug": "lei-che-brilla-nella-battaglia",
+   "director": "",
+   "showings": [
+    {
+     "cinema": "Centrale",
+     "date": "2026-12-10",
+     "times": [
+      {
+       "t": "19:00",
+       "vo": true
+      }
+     ],
+     "room": null
+    }
+   ],
+   "notes": [],
+   "tmdb": 1308618,
+   "seen_by": [],
+   "watchlist": false,
+   "i_seen": false,
+   "lb_url": "https://letterboxd.com/tmdb/1308618/"
   },
   {
    "title": "L’incontro",
@@ -1987,17 +1944,6 @@
    "showings": [
     {
      "cinema": "Massimo (MNC)",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "16:00",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
-     "cinema": "Massimo (MNC)",
      "date": "2026-12-11",
      "times": [
       {
@@ -2066,31 +2012,33 @@
    "lb_url": "https://letterboxd.com/tmdb/3591/"
   },
   {
-   "title": "La notte dei morti viventi",
-   "year": 1968,
-   "slug": null,
-   "director": "G. A. Romero",
+   "title": "Il Mio Nemico Immaginario",
+   "year": 2026,
+   "slug": "il-mio-nemico-immaginario",
+   "director": "",
    "showings": [
     {
-     "cinema": "Massimo (MNC)",
-     "date": "2026-12-09",
+     "cinema": "UCI Lingotto",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "18:00",
+       "t": "13:45",
+       "vo": false
+      },
+      {
+       "t": "18:30",
        "vo": false
       }
      ],
      "room": null
     }
    ],
-   "notes": [
-    "Il film è introdotto da Sabrina Negri"
-   ],
-   "tmdb": 10331,
+   "notes": [],
+   "tmdb": 1632190,
    "seen_by": [],
    "watchlist": false,
    "i_seen": false,
-   "lb_url": "https://letterboxd.com/tmdb/10331/"
+   "lb_url": "https://letterboxd.com/tmdb/1632190/"
   },
   {
    "title": "La Notte Delle Fragole",
@@ -2099,27 +2047,8 @@
    "director": "",
    "showings": [
     {
-     "cinema": "Massaua Cityplex",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "17:00",
-       "vo": false
-      },
-      {
-       "t": "19:00",
-       "vo": false
-      },
-      {
-       "t": "21:00",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
      "cinema": "Reposi",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "15:30",
@@ -2138,18 +2067,18 @@
     },
     {
      "cinema": "The Space Torino",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "14:20",
+       "t": "14:35",
        "vo": false
       },
       {
-       "t": "16:55",
+       "t": "17:00",
        "vo": false
       },
       {
-       "t": "19:00",
+       "t": "22:40",
        "vo": false
       }
      ],
@@ -2157,14 +2086,14 @@
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "14:40",
+       "t": "19:20",
        "vo": false
       },
       {
-       "t": "18:30",
+       "t": "21:40",
        "vo": false
       }
      ],
@@ -2236,7 +2165,7 @@
    "showings": [
     {
      "cinema": "Movie Planet Lux",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "18:20",
@@ -2251,7 +2180,7 @@
     },
     {
      "cinema": "Reposi",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "15:30",
@@ -2263,17 +2192,6 @@
       },
       {
        "t": "19:50",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
-     "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "15:30",
        "vo": false
       }
      ],
@@ -2627,6 +2545,50 @@
    "lb_url": "https://letterboxd.com/tmdb/137051/"
   },
   {
+   "title": "Puella Magi Madoka Magica The Movie - Il Risveglio Di Walpurgisnacht",
+   "year": 2026,
+   "slug": "puella-magi-madoka-magica-the-movie-il-risveglio-di-walpurgisnacht",
+   "director": "",
+   "showings": [
+    {
+     "cinema": "The Space Torino",
+     "date": "2026-12-10",
+     "times": [
+      {
+       "t": "19:00",
+       "vo": false
+      },
+      {
+       "t": "19:40",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "UCI Lingotto",
+     "date": "2026-12-10",
+     "times": [
+      {
+       "t": "16:30",
+       "vo": false
+      },
+      {
+       "t": "21:20",
+       "vo": false
+      }
+     ],
+     "room": null
+    }
+   ],
+   "notes": [],
+   "tmdb": 822653,
+   "seen_by": [],
+   "watchlist": false,
+   "i_seen": false,
+   "lb_url": "https://letterboxd.com/tmdb/822653/"
+  },
+  {
    "title": "Radio Praga - Le Onde Della Libertà",
    "year": 2026,
    "slug": "radio-praga-le-onde-della-liberta",
@@ -2634,10 +2596,10 @@
    "showings": [
     {
      "cinema": "Centrale",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "21:15",
+       "t": "21:00",
        "vo": true
       }
      ],
@@ -2652,64 +2614,17 @@
    "lb_url": "https://letterboxd.com/tmdb/1251621/"
   },
   {
-   "title": "Ragazzi al cinema",
-   "year": 1952,
-   "slug": null,
-   "director": "V. Sabel",
-   "showings": [
-    {
-     "cinema": "Massimo (MNC)",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "20:30",
-       "vo": false
-      }
-     ],
-     "room": null
-    }
-   ],
-   "notes": [],
-   "tmdb": null,
-   "seen_by": [],
-   "watchlist": false,
-   "i_seen": false,
-   "lb_url": null
-  },
-  {
    "title": "Il Re Dei Re - La Più Grande Storia Mai Raccontata",
    "year": 2025,
    "slug": "il-re-dei-re-la-piu-grande-storia-mai-raccontata",
    "director": "",
    "showings": [
     {
-     "cinema": "Reposi",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "17:40",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
-     "cinema": "The Space Torino",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "17:00",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "16:50",
+       "t": "14:30",
        "vo": false
       }
      ],
@@ -2731,7 +2646,7 @@
    "showings": [
     {
      "cinema": "Ideal Cityplex",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "18:30",
@@ -2745,26 +2660,11 @@
      "room": null
     },
     {
-     "cinema": "Massaua Cityplex",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "17:00",
-       "vo": false
-      },
-      {
-       "t": "21:15",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
      "cinema": "The Space Torino",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "21:10",
+       "t": "21:50",
        "vo": false
       }
      ],
@@ -2772,7 +2672,7 @@
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "21:50",
@@ -2822,7 +2722,7 @@
    "showings": [
     {
      "cinema": "Ideal Cityplex",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "19:15",
@@ -2836,19 +2736,8 @@
      "room": null
     },
     {
-     "cinema": "Massaua Cityplex",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "19:00",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
      "cinema": "Reposi",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "22:00",
@@ -2859,14 +2748,22 @@
     },
     {
      "cinema": "The Space Torino",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "15:20",
+       "t": "14:10",
        "vo": false
       },
       {
-       "t": "21:25",
+       "t": "17:00",
+       "vo": false
+      },
+      {
+       "t": "19:15",
+       "vo": false
+      },
+      {
+       "t": "22:00",
        "vo": false
       }
      ],
@@ -2874,12 +2771,8 @@
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
-      {
-       "t": "15:10",
-       "vo": false
-      },
       {
        "t": "22:00",
        "vo": false
@@ -2913,14 +2806,14 @@
    "showings": [
     {
      "cinema": "Fratelli Marx",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "16:15",
        "vo": false
       },
       {
-       "t": "21:15",
+       "t": "20:45",
        "vo": false
       }
      ],
@@ -2928,7 +2821,7 @@
     },
     {
      "cinema": "Ideal Cityplex",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "17:10",
@@ -2942,22 +2835,30 @@
      "room": null
     },
     {
-     "cinema": "Massaua Cityplex",
-     "date": "2026-12-09",
+     "cinema": "Reposi",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "21:15",
+       "t": "22:00",
        "vo": false
       }
      ],
      "room": null
     },
     {
-     "cinema": "Reposi",
-     "date": "2026-12-09",
+     "cinema": "The Space Torino",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "22:00",
+       "t": "16:25",
+       "vo": false
+      },
+      {
+       "t": "19:50",
+       "vo": false
+      },
+      {
+       "t": "22:30",
        "vo": false
       }
      ],
@@ -2978,42 +2879,8 @@
    "director": "",
    "showings": [
     {
-     "cinema": "Massaua Cityplex",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "17:00",
-       "vo": false
-      },
-      {
-       "t": "19:30",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
-     "cinema": "The Space Torino",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "14:35",
-       "vo": false
-      },
-      {
-       "t": "19:00",
-       "vo": false
-      },
-      {
-       "t": "21:55",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "15:00",
@@ -3125,7 +2992,7 @@
    "showings": [
     {
      "cinema": "Ideal Cityplex",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "18:30",
@@ -3135,30 +3002,11 @@
      "room": null
     },
     {
-     "cinema": "The Space Torino",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "17:30",
-       "vo": false
-      },
-      {
-       "t": "21:00",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "14:20",
-       "vo": false
-      },
-      {
-       "t": "17:40",
+       "t": "16:00",
        "vo": false
       },
       {
@@ -3166,7 +3014,7 @@
        "vo": false
       },
       {
-       "t": "21:20",
+       "t": "21:10",
        "vo": false
       }
      ],
@@ -3306,7 +3154,7 @@
    "showings": [
     {
      "cinema": "Romano",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "15:15",
@@ -3339,18 +3187,22 @@
    "showings": [
     {
      "cinema": "Eliseo",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "16:15",
+       "t": "15:30",
        "vo": false
       },
       {
-       "t": "18:30",
+       "t": "17:30",
        "vo": false
       },
       {
-       "t": "20:45",
+       "t": "19:30",
+       "vo": false
+      },
+      {
+       "t": "21:30",
        "vo": false
       }
      ],
@@ -3358,18 +3210,22 @@
     },
     {
      "cinema": "Fratelli Marx",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "16:15",
+       "t": "15:30",
        "vo": false
       },
       {
-       "t": "18:30",
+       "t": "17:30",
        "vo": false
       },
       {
-       "t": "21:15",
+       "t": "19:30",
+       "vo": false
+      },
+      {
+       "t": "21:30",
        "vo": false
       }
      ],
@@ -3377,18 +3233,22 @@
     },
     {
      "cinema": "Nazionale",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "16:15",
+       "t": "15:30",
        "vo": false
       },
       {
-       "t": "18:30",
+       "t": "17:30",
        "vo": false
       },
       {
-       "t": "20:45",
+       "t": "19:30",
+       "vo": false
+      },
+      {
+       "t": "21:30",
        "vo": false
       }
      ],
@@ -3396,18 +3256,18 @@
     },
     {
      "cinema": "The Space Torino",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "16:00",
        "vo": false
       },
       {
-       "t": "18:50",
+       "t": "19:00",
        "vo": false
       },
       {
-       "t": "20:50",
+       "t": "20:05",
        "vo": false
       }
      ],
@@ -3415,10 +3275,22 @@
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "16:40",
+       "t": "14:10",
+       "vo": false
+      },
+      {
+       "t": "16:20",
+       "vo": false
+      },
+      {
+       "t": "19:30",
+       "vo": false
+      },
+      {
+       "t": "22:10",
        "vo": false
       }
      ],
@@ -3427,7 +3299,26 @@
    ],
    "notes": [],
    "tmdb": 1499546,
-   "seen_by": [],
+   "seen_by": [
+    {
+     "user": "ceciliabsqdr",
+     "rating": 3.0,
+     "review": "Ah io per Garrel lascerei lavoro, marito e figli poi BOH",
+     "slug": "it-will-happen-tonight",
+     "like": false,
+     "url": "https://letterboxd.com/ceciliabsqdr/film/it-will-happen-tonight/",
+     "watched": "2026-12-09"
+    },
+    {
+     "user": "giuliabissi",
+     "rating": 2.0,
+     "review": "There is no review for this diary entry. Add a review?",
+     "slug": "it-will-happen-tonight",
+     "like": false,
+     "url": "https://letterboxd.com/giuliabissi/film/it-will-happen-tonight/",
+     "watched": "2026-12-10"
+    }
+   ],
    "watchlist": false,
    "i_seen": false,
    "lb_url": "https://letterboxd.com/tmdb/1499546/"
@@ -3490,25 +3381,6 @@
    "slug": null,
    "director": "K. Jones",
    "showings": [
-    {
-     "cinema": "Massimo (MNC)",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "15:30",
-       "vo": false
-      },
-      {
-       "t": "18:00",
-       "vo": false
-      },
-      {
-       "t": "20:30",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
     {
      "cinema": "Massimo (MNC)",
      "date": "2026-12-14",
@@ -3581,7 +3453,7 @@
    "showings": [
     {
      "cinema": "Due Giardini",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "15:45",
@@ -3600,14 +3472,10 @@
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "15:40",
-       "vo": false
-      },
-      {
-       "t": "20:50",
+       "t": "19:00",
        "vo": false
       }
      ],
@@ -3647,22 +3515,11 @@
    "director": "",
    "showings": [
     {
-     "cinema": "Massaua Cityplex",
-     "date": "2026-12-09",
-     "times": [
-      {
-       "t": "19:10",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
      "cinema": "Reposi",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "15:30",
+       "t": "15:40",
        "vo": false
       },
       {
@@ -3677,15 +3534,34 @@
      "room": null
     },
     {
-     "cinema": "UCI Lingotto",
-     "date": "2026-12-09",
+     "cinema": "The Space Torino",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "15:30",
+       "t": "14:00",
        "vo": false
       },
       {
-       "t": "18:10",
+       "t": "16:35",
+       "vo": false
+      },
+      {
+       "t": "22:25",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "UCI Lingotto",
+     "date": "2026-12-10",
+     "times": [
+      {
+       "t": "17:40",
+       "vo": false
+      },
+      {
+       "t": "19:50",
        "vo": false
       }
      ],
@@ -3802,7 +3678,7 @@
    "showings": [
     {
      "cinema": "Classico",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
        "t": "15:45",
@@ -3821,14 +3697,10 @@
     },
     {
      "cinema": "Due Giardini",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "18:30",
-       "vo": false
-      },
-      {
-       "t": "20:45",
+       "t": "17:15",
        "vo": false
       }
      ],
@@ -3836,10 +3708,10 @@
     },
     {
      "cinema": "Eliseo",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "16:00",
+       "t": "15:45",
        "vo": false
       },
       {
@@ -3847,7 +3719,7 @@
        "vo": false
       },
       {
-       "t": "21:15",
+       "t": "21:00",
        "vo": false
       }
      ],
@@ -3855,10 +3727,10 @@
     },
     {
      "cinema": "Greenwich Village",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
       {
-       "t": "18:00",
+       "t": "21:30",
        "vo": false
       }
      ],
@@ -3866,14 +3738,18 @@
     },
     {
      "cinema": "Nazionale",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "times": [
+      {
+       "t": "15:45",
+       "vo": false
+      },
       {
        "t": "18:45",
        "vo": false
       },
       {
-       "t": "21:30",
+       "t": "21:00",
        "vo": false
       }
      ],
@@ -4053,18 +3929,18 @@
   {
    "title": "Effetto VR!",
    "venue": "Il Cinema in Virtual Reality",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
    "kind": "evento",
    "tag": "cinema",
    "desc": "",
-   "url": "https://www.museocinema.it/it/attivita/alla-scoperta-del-museo",
+   "url": "https://www.museocinema.it/it/attivita/glen-mcintosh-introduce-jurassic-world",
    "source": "Museo Nazionale del Cinema"
   },
   {
    "title": "Mole Antonelliana illuminata per le Feste 2026",
    "venue": "Torino",
-   "start": "2026-12-01",
+   "start": "2026-12-04",
    "end": "2027-01-06",
    "kind": "evento",
    "tag": "arte",
@@ -4183,6 +4059,17 @@
    "source": "Turismo Torino"
   },
   {
+   "title": "Still image. Fotografie di Jessica Lange",
+   "venue": "Torino",
+   "start": "2026-10-07",
+   "end": "2027-02-07",
+   "kind": "evento",
+   "tag": "fotografia",
+   "desc": "",
+   "url": "https://turismotorino.org/it/visita/eventi/still-image-fotografie-di-jessica-lange",
+   "source": "Turismo Torino"
+  },
+  {
    "title": "Teatro Colosseo Stagione 2026/2027",
    "venue": "Torino",
    "start": "2026-10-03",
@@ -4194,6 +4081,17 @@
    "source": "Turismo Torino"
   },
   {
+   "title": "Di padre in figlio. L'universo grafico di Giambattista e Giandomenico Tiepolo",
+   "venue": "Torino",
+   "start": "2026-10-15",
+   "end": "2027-01-17",
+   "kind": "evento",
+   "tag": "arte",
+   "desc": "",
+   "url": "https://turismotorino.org/it/visita/eventi/di-padre-in-figlio-l-universo-grafico-di-giambattista-e-giandomenico-tiepolo",
+   "source": "Turismo Torino"
+  },
+  {
    "title": "Luci d'Artista",
    "venue": "Torino",
    "start": "2026-10-23",
@@ -4202,28 +4100,6 @@
    "tag": "arte",
    "desc": "",
    "url": "https://turismotorino.org/it/visita/eventi/luci-dartista",
-   "source": "Turismo Torino"
-  },
-  {
-   "title": "Natale a Susa - gli appuntamenti delle Feste",
-   "venue": "Torino",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "kind": "evento",
-   "tag": "arte",
-   "desc": "",
-   "url": "https://turismotorino.org/it/visita/eventi/natale-a-susa-gli-appuntamenti-delle-feste-2026",
-   "source": "Turismo Torino"
-  },
-  {
-   "title": "BardoMont- Come nel grande nord",
-   "venue": "Torino",
-   "start": "2026-12-05",
-   "end": "2026-12-30",
-   "kind": "mostra",
-   "tag": "fotografia",
-   "desc": "",
-   "url": "https://turismotorino.org/it/visita/eventi/bardo-mont-come-nel-grande-nord",
    "source": "Turismo Torino"
   },
   {
@@ -4263,80 +4139,80 @@
  "health": {
   "mymovies_cinema": {
    "ok": true,
-   "count": 97,
+   "count": 87,
    "note": "",
-   "checked": "2026-12-09 18:15 UTC",
-   "last_ok": "2026-12-09"
+   "checked": "2026-12-10 20:00 UTC",
+   "last_ok": "2026-12-10"
   },
   "massimo_calendario": {
    "ok": true,
-   "count": 77,
+   "count": 69,
    "note": "",
-   "checked": "2026-12-09 18:15 UTC",
-   "last_ok": "2026-12-09"
+   "checked": "2026-12-10 20:00 UTC",
+   "last_ok": "2026-12-10"
   },
   "letterboxd_seguiti": {
    "ok": true,
    "count": 24,
    "note": "",
-   "checked": "2026-12-09 18:15 UTC",
-   "last_ok": "2026-12-09"
+   "checked": "2026-12-10 20:01 UTC",
+   "last_ok": "2026-12-10"
   },
   "letterboxd_diari": {
    "ok": true,
    "count": 25,
    "note": "",
-   "checked": "2026-12-09 18:16 UTC",
-   "last_ok": "2026-12-09"
+   "checked": "2026-12-10 20:01 UTC",
+   "last_ok": "2026-12-10"
   },
   "letterboxd_watchlist": {
    "ok": true,
    "count": 169,
    "note": "",
-   "checked": "2026-12-09 18:16 UTC",
-   "last_ok": "2026-12-09"
+   "checked": "2026-12-10 20:01 UTC",
+   "last_ok": "2026-12-10"
   },
   "eventi: Museo Nazionale del Cinema": {
    "ok": true,
-   "count": 5,
+   "count": 6,
    "note": "",
-   "checked": "2026-12-09 18:16 UTC",
-   "last_ok": "2026-12-09"
+   "checked": "2026-12-10 20:01 UTC",
+   "last_ok": "2026-12-10"
   },
   "letterboxd_storico": {
    "ok": true,
    "count": 5,
    "note": "0 film importati oggi; completi 5/25; Letterboxd ha rifiutato richieste, riprovo domani",
-   "checked": "2026-12-09 18:16 UTC",
-   "last_ok": "2026-12-09"
+   "checked": "2026-12-10 20:01 UTC",
+   "last_ok": "2026-12-10"
   },
   "eventi: arte.it": {
    "ok": false,
    "count": 0,
-   "note": "nessun evento riconosciuto. 71117 byte; titolo: Mostre d'arte - Torino - Eventi d'arte - Esposizio; link totali: 101; link mostra/evento: 29",
-   "checked": "2026-12-09 18:16 UTC",
+   "note": "nessun evento riconosciuto. 70987 byte; titolo: Mostre d'arte - Torino - Eventi d'arte - Esposizio; link totali: 101; link mostra/evento: 29",
+   "checked": "2026-12-10 20:01 UTC",
    "last_ok": "2026-10-20"
   },
   "eventi: CAMERA - mostre": {
    "ok": true,
    "count": 3,
    "note": "",
-   "checked": "2026-12-09 18:16 UTC",
-   "last_ok": "2026-12-09"
+   "checked": "2026-12-10 20:01 UTC",
+   "last_ok": "2026-12-10"
   },
   "eventi: Turismo Torino": {
    "ok": true,
    "count": 15,
    "note": "",
-   "checked": "2026-12-09 18:16 UTC",
-   "last_ok": "2026-12-09"
+   "checked": "2026-12-10 20:01 UTC",
+   "last_ok": "2026-12-10"
   },
   "eventi: CAMERA - incontri": {
    "ok": true,
    "count": 5,
    "note": "",
-   "checked": "2026-12-09 18:16 UTC",
-   "last_ok": "2026-12-09"
+   "checked": "2026-12-10 20:01 UTC",
+   "last_ok": "2026-12-10"
   }
  }
 }

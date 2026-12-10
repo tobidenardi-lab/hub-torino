@@ -1938,5 +1938,52 @@
    "swear",
    "swear e piu forte di me"
   ]
+ },
+ "caso marie claire|2026": {
+  "id": 1003494,
+  "titles": [
+   "caso marie claire",
+   "laffaire marie claire",
+   "women on trial"
+  ]
+ },
+ "corsetto|2026": {
+  "id": 947493,
+  "titles": [
+   "corset",
+   "corsetto",
+   "iron boy"
+  ]
+ },
+ "exit 8|2025": {
+  "id": 1408208,
+  "titles": [
+   "8",
+   "exit 8"
+  ]
+ },
+ "lei che brilla nella battaglia|2025": {
+  "id": 1308618,
+  "titles": [
+   "lei che brilla nella battaglia",
+   "qui brille au combat",
+   "wonderers"
+  ]
+ },
+ "mio nemico immaginario|2026": {
+  "id": 1632190,
+  "titles": [
+   "mio nemico immaginario",
+   "my imaginary enemy"
+  ]
+ },
+ "puella magi madoka magica the movie il risveglio di walpurgisnacht|2026": {
+  "id": 822653,
+  "titles": [
+   "",
+   "puella magi madoka magica the movie il risveglio di walpurgis",
+   "puella magi madoka magica the movie il risveglio di walpurgisnacht",
+   "puella magi madoka magica the movie walpurgisnacht rising"
+  ]
  }
 }

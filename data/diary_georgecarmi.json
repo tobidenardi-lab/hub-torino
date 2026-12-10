@@ -2302,5 +2302,17 @@
   "tmdb": 70512,
   "url": "https://letterboxd.com/georgecarmi/film/dantes-inferno-1911/",
   "review": "hey, man... what the fuck ?"
+ },
+ "letterboxd-review-1623520732": {
+  "guid": "letterboxd-review-1623520732",
+  "title": "National Lampoon's Christmas Vacation",
+  "year": 1989,
+  "rating": 1.5,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-09",
+  "tmdb": 5825,
+  "url": "https://letterboxd.com/georgecarmi/film/national-lampoons-christmas-vacation/",
+  "review": "unbearable to sit through. clark and eddie all time bad movie characters."
  }
 }
