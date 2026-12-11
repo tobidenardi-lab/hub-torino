@@ -2314,5 +2314,29 @@
   "tmdb": 5825,
   "url": "https://letterboxd.com/georgecarmi/film/national-lampoons-christmas-vacation/",
   "review": "unbearable to sit through. clark and eddie all time bad movie characters."
+ },
+ "letterboxd-review-1624829037": {
+  "guid": "letterboxd-review-1624829037",
+  "title": "X2",
+  "year": 2003,
+  "rating": 4.0,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-10",
+  "tmdb": 36658,
+  "url": "https://letterboxd.com/georgecarmi/film/x2/",
+  "review": "good good stuff."
+ },
+ "letterboxd-review-1624588627": {
+  "guid": "letterboxd-review-1624588627",
+  "title": "X-Men",
+  "year": 2000,
+  "rating": 3.5,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-10",
+  "tmdb": 36657,
+  "url": "https://letterboxd.com/georgecarmi/film/x-men/",
+  "review": "there’s something really cool about the corniness of this films aesthetic that i actually quite enjoyed. it’s very paul ws anderson meets tony scott with an arousing sprinkle of del toro."
  }
 }

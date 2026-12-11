@@ -1666,5 +1666,17 @@
   "tmdb": 101299,
   "url": "https://letterboxd.com/tobi_2117/film/the-hunger-games-catching-fire/",
   "review": ""
+ },
+ "letterboxd-watch-1625191491": {
+  "guid": "letterboxd-watch-1625191491",
+  "title": "28 Days Later",
+  "year": 2002,
+  "rating": 4.5,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-10",
+  "tmdb": 170,
+  "url": "https://letterboxd.com/tobi_2117/film/28-days-later/",
+  "review": ""
  }
 }

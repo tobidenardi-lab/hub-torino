@@ -100,30 +100,7 @@
    "note": ""
   },
   {
-   "date": "2026-12-10",
-   "times": [
-    "16:00",
-    "18:00"
-   ],
-   "title": "Il fuoco che ti porti dentro",
-   "director": "E. De Angelis",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-10",
-   "times": [
-    "20:30"
-   ],
-   "title": "Giulio Regeni – Tutto il male del mondo",
-   "director": "S. Manetti",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-10",
+   "date": "2026-12-16",
    "times": [
     "16:00",
     "18:00",
@@ -132,7 +109,7 @@
    "title": "Il fuoco che ti porti dentro",
    "director": "E. De Angelis",
    "year": 2026,
-   "room": null,
+   "room": "Sala 2",
    "note": ""
   },
   {
@@ -178,39 +155,6 @@
    "title": "Sottodiciotto Film Festival & Campus",
    "director": "",
    "year": null,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-10",
-   "times": [
-    "16:00"
-   ],
-   "title": "Le signorine di Wilko",
-   "director": "A. Wajda",
-   "year": 1979,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-10",
-   "times": [
-    "18:30"
-   ],
-   "title": "I dannati di Varsavia",
-   "director": "A. Wajda",
-   "year": 1957,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-10",
-   "times": [
-    "20:30"
-   ],
-   "title": "Cenere e diamanti",
-   "director": "A. Wajda",
-   "year": 1958,
    "room": null,
    "note": ""
   },

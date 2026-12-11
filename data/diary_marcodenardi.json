@@ -1467,5 +1467,17 @@
   "tmdb": 848700,
   "url": "https://letterboxd.com/marcodenardi/film/minotaur-2026/",
   "review": ""
+ },
+ "letterboxd-watch-1625090056": {
+  "guid": "letterboxd-watch-1625090056",
+  "title": "28 Days Later",
+  "year": 2002,
+  "rating": 5.0,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-11",
+  "tmdb": 170,
+  "url": "https://letterboxd.com/marcodenardi/film/28-days-later/",
+  "review": ""
  }
 }

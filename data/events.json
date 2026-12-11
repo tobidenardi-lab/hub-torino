@@ -90,13 +90,24 @@
  {
   "title": "Effetto VR!",
   "venue": "Il Cinema in Virtual Reality",
-  "start": "2026-12-12",
-  "end": "2026-12-12",
+  "start": "2026-12-13",
+  "end": "2026-12-13",
   "kind": "evento",
   "tag": "cinema",
   "desc": "",
   "url": "https://www.museocinema.it/it/attivita/glen-mcintosh-introduce-jurassic-world",
   "source": "Museo Nazionale del Cinema"
+ },
+ {
+  "title": "Inaugurazione Biblioteca Centrale Torino",
+  "venue": "Torino",
+  "start": "2026-12-11",
+  "end": "2026-12-13",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/inaugurazione-biblioteca-centrale-torino",
+  "source": "Turismo Torino"
  },
  {
   "title": "Mole Antonelliana illuminata per le Feste 2026",
@@ -211,8 +222,8 @@
  {
   "title": "Yayoi Kusama. Infinity Mirrored Room",
   "venue": "Torino",
-  "start": "2026-10-31",
-  "end": "2027-02-25",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
   "kind": "evento",
   "tag": "arte",
   "desc": "",
@@ -250,17 +261,6 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/di-padre-in-figlio-l-universo-grafico-di-giambattista-e-giandomenico-tiepolo",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Luci d'Artista",
-  "venue": "Torino",
-  "start": "2026-10-23",
-  "end": "2027-01-10",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/luci-dartista",
   "source": "Turismo Torino"
  },
  {
