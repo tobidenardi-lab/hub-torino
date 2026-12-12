@@ -1479,5 +1479,17 @@
   "tmdb": 170,
   "url": "https://letterboxd.com/marcodenardi/film/28-days-later/",
   "review": ""
+ },
+ "letterboxd-watch-1625928453": {
+  "guid": "letterboxd-watch-1625928453",
+  "title": "The Rivals of Amziah King",
+  "year": 2025,
+  "rating": 2.5,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-12",
+  "tmdb": 1124142,
+  "url": "https://letterboxd.com/marcodenardi/film/the-rivals-of-amziah-king/",
+  "review": ""
  }
 }
