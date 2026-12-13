@@ -1606,5 +1606,17 @@
   "tmdb": 1300968,
   "url": "https://letterboxd.com/helmy2005/film/the-hunger-games-sunrise-on-the-reaping/",
   "review": ""
+ },
+ "letterboxd-watch-1628244576": {
+  "guid": "letterboxd-watch-1628244576",
+  "title": "Wildwood",
+  "year": 2026,
+  "rating": 4.5,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-13",
+  "tmdb": 791523,
+  "url": "https://letterboxd.com/helmy2005/film/wildwood-2026/",
+  "review": ""
  }
 }

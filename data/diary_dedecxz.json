@@ -1702,5 +1702,17 @@
   "tmdb": 70160,
   "url": "https://letterboxd.com/dedecxz/film/the-hunger-games/1/",
   "review": ""
+ },
+ "letterboxd-watch-1627553153": {
+  "guid": "letterboxd-watch-1627553153",
+  "title": "The Social Reckoning",
+  "year": 2026,
+  "rating": 3.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-12",
+  "tmdb": 1281331,
+  "url": "https://letterboxd.com/dedecxz/film/the-social-reckoning/",
+  "review": ""
  }
 }

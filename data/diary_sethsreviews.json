@@ -1882,5 +1882,41 @@
   "tmdb": 693134,
   "url": "https://letterboxd.com/sethsreviews/film/dune-part-two/2/",
   "review": "I am ready."
+ },
+ "letterboxd-review-1628800909": {
+  "guid": "letterboxd-review-1628800909",
+  "title": "The Third Man",
+  "year": 1949,
+  "rating": 5.0,
+  "like": false,
+  "rewatch": true,
+  "watched": "2026-12-13",
+  "tmdb": 1092,
+  "url": "https://letterboxd.com/sethsreviews/film/the-third-man/1/",
+  "review": "towering silhouettes, shadows that feel like actual threats, and an abundance of dark ironic bits - the gold standard of film noir. The score is absolutely ridiculous, I love it. I love this stuff."
+ },
+ "letterboxd-review-1627525547": {
+  "guid": "letterboxd-review-1627525547",
+  "title": "Serpent's Path",
+  "year": 1998,
+  "rating": 4.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-12",
+  "tmdb": 103794,
+  "url": "https://letterboxd.com/sethsreviews/film/serpents-path/",
+  "review": "A vicious cycle of pure cruelty. The atmosphere feels so inescapable, perfectly using its low-budget. Holding continuous shots inside an industrial warehouse that feels as suffocating as its themes, offering no real relief. Everything’s so cold. Certainly\nKurosawa’s\ndarkest film (that I’ve seen). Real filmmaker."
+ },
+ "letterboxd-review-1627490830": {
+  "guid": "letterboxd-review-1627490830",
+  "title": "The Look of Silence",
+  "year": 2014,
+  "rating": null,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-11",
+  "tmdb": 267480,
+  "url": "https://letterboxd.com/sethsreviews/film/the-look-of-silence/",
+  "review": "that's how it is....Life on earth. Feel free to take a photo\n."
  }
 }
