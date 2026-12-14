@@ -90,24 +90,13 @@
  {
   "title": "Effetto VR!",
   "venue": "Il Cinema in Virtual Reality",
-  "start": "2026-12-15",
-  "end": "2026-12-15",
+  "start": "2026-12-16",
+  "end": "2026-12-16",
   "kind": "evento",
   "tag": "cinema",
   "desc": "",
-  "url": "https://www.museocinema.it/it/attivita/salita-piedi-della-cupola-visita-autonoma-accompagnata-0",
+  "url": "https://www.museocinema.it/it/attivita/salita-piedi-della-cupola-percorso-guidato-0",
   "source": "Museo Nazionale del Cinema"
- },
- {
-  "title": "Inaugurazione Biblioteca Centrale Torino",
-  "venue": "Torino",
-  "start": "2026-12-11",
-  "end": "2026-12-13",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/inaugurazione-biblioteca-centrale-torino",
-  "source": "Turismo Torino"
  },
  {
   "title": "Mole Antonelliana illuminata per le Feste 2026",
@@ -118,17 +107,6 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/mole-antonelliana-illuminata-per-le-feste",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Raduno dei Babbi Natale 2026",
-  "venue": "Torino",
-  "start": "2026-12-13",
-  "end": "2026-12-13",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/raduno-dei-babbi-natale-2026",
   "source": "Turismo Torino"
  },
  {
@@ -143,17 +121,6 @@
   "source": "Turismo Torino"
  },
  {
-  "title": "Giorgio De Chirico",
-  "venue": "Torino",
-  "start": "2026-11-14",
-  "end": "2026-12-20",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/giorgio-de-chirico",
-  "source": "Turismo Torino"
- },
- {
   "title": "Jingle Quartet. Concerto per l'accensione dell'albero di Natale",
   "venue": "Torino",
   "start": "2026-12-08",
@@ -162,17 +129,6 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/jingle-quartet-concerto-per-l-accensione-dell-albero-di-natale",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Gabriele Basilico: paesaggio industriale Olivetti",
-  "venue": "Torino",
-  "start": "2026-11-05",
-  "end": "2026-12-31",
-  "kind": "mostra",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/gabriele-basilico-paesaggio-industriale-olivetti",
   "source": "Turismo Torino"
  },
  {
@@ -187,17 +143,6 @@
   "source": "Turismo Torino"
  },
  {
-  "title": "Be Comics! Be Games! 2026/2027",
-  "venue": "Torino",
-  "start": "2026-12-12",
-  "end": "2026-12-13",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/be-comics-be-games-2026-2027",
-  "source": "Turismo Torino"
- },
- {
   "title": "Saetta McQueen al Museo",
   "venue": "Torino",
   "start": "2026-09-10",
@@ -206,17 +151,6 @@
   "tag": "cinema",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/saetta-mc-queen-al-museo",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Banksy. Street is the Museum",
-  "venue": "Torino",
-  "start": "2026-10-22",
-  "end": "2027-01-31",
-  "kind": "mostra",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/banksy-street-is-the-museum",
   "source": "Turismo Torino"
  },
  {
@@ -231,21 +165,10 @@
   "source": "Turismo Torino"
  },
  {
-  "title": "World Press Photo Exhibition 2026",
-  "venue": "Torino",
-  "start": "2026-09-18",
-  "end": "2026-12-13",
-  "kind": "mostra",
-  "tag": "fotografia",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/world-press-photo-exhibition-2026",
-  "source": "Turismo Torino"
- },
- {
   "title": "Yayoi Kusama. Infinity Mirrored Room",
   "venue": "Torino",
-  "start": "2026-10-31",
-  "end": "2027-02-25",
+  "start": "2026-12-14",
+  "end": "2026-12-16",
   "kind": "evento",
   "tag": "arte",
   "desc": "",
@@ -261,6 +184,83 @@
   "tag": "fotografia",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/still-image-fotografie-di-jessica-lange",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Teatro Colosseo Stagione 2026/2027",
+  "venue": "Torino",
+  "start": "2026-10-03",
+  "end": "2027-05-20",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/teatro-colosseo-stagione-2026-2027",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Di padre in figlio. L'universo grafico di Giambattista e Giandomenico Tiepolo",
+  "venue": "Torino",
+  "start": "2026-10-15",
+  "end": "2027-01-17",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/di-padre-in-figlio-l-universo-grafico-di-giambattista-e-giandomenico-tiepolo",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Luci d'Artista",
+  "venue": "Torino",
+  "start": "2026-10-23",
+  "end": "2027-01-10",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/luci-dartista",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Presepi dal mondo - Moncalieri 2026",
+  "venue": "Torino",
+  "start": "2026-12-12",
+  "end": "2027-01-06",
+  "kind": "mostra",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/presepi-dal-mondo-moncalieri-2026",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Il Presepe sotto la neve a Ciriè - 48ª edizione",
+  "venue": "Torino",
+  "start": "2026-12-06",
+  "end": "2027-01-10",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/il-presepe-sotto-la-neve-a-cirie-48-edizione",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "BardoMont- Come nel grande nord",
+  "venue": "Torino",
+  "start": "2026-12-05",
+  "end": "2026-12-30",
+  "kind": "mostra",
+  "tag": "fotografia",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/bardo-mont-come-nel-grande-nord",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Il Presepio animato 2026",
+  "venue": "Torino",
+  "start": "2026-12-08",
+  "end": "2027-01-10",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/il-presepio-animato-2026",
   "source": "Turismo Torino"
  },
  {

@@ -100,7 +100,45 @@
    "note": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
+   "times": [
+    "15:30",
+    "18:00",
+    "20:30"
+   ],
+   "title": "Nella gioia e nel dolore",
+   "director": "F. Ozpetek",
+   "year": 2026,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-18",
+   "times": [
+    "15:30",
+    "20:30"
+   ],
+   "title": "Nella gioia e nel dolore",
+   "director": "F. Ozpetek",
+   "year": 2026,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-18",
+   "times": [
+    "15:30",
+    "18:00",
+    "20:30"
+   ],
+   "title": "Nella gioia e nel dolore",
+   "director": "F. Ozpetek",
+   "year": 2026,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-14",
    "times": [
     "16:00",
     "18:00",
@@ -109,7 +147,7 @@
    "title": "Il fuoco che ti porti dentro",
    "director": "E. De Angelis",
    "year": 2026,
-   "room": "Sala 2",
+   "room": null,
    "note": ""
   },
   {
@@ -159,79 +197,25 @@
    "note": ""
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-16",
    "times": [
     "16:00"
    ],
-   "title": "L’uomo di marmo",
-   "director": "A. Wajda",
-   "year": 1977,
+   "title": "Un talento per il crimine",
+   "director": "A. Corbijn",
+   "year": 2026,
    "room": null,
    "note": ""
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-16",
    "times": [
+    "18:15",
     "20:30"
    ],
-   "title": "Lost Paradise",
-   "director": "P. Coulebeuf",
-   "year": 2002,
-   "room": null,
-   "note": "Al termine incontro con Pierre Coulebeuf e Bruno di Marino"
-  },
-  {
-   "date": "2026-12-12",
-   "times": [
-    "16:00"
-   ],
-   "title": "Danton",
-   "director": "A. Wajda",
-   "year": 1983,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-12",
-   "times": [
-    "18:30"
-   ],
-   "title": "Cadaveri eccellenti",
-   "director": "F Rosi",
-   "year": 1976,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-12",
-   "times": [
-    "21:00"
-   ],
-   "title": "Brutti, sporchi e cattivi",
-   "director": "E. Scola",
-   "year": 1976,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-13",
-   "times": [
-    "16:30"
-   ],
-   "title": "Novecento Atto I",
-   "director": "B. Bertolucci",
-   "year": 1976,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-13",
-   "times": [
-    "20:00"
-   ],
-   "title": "Novecento Atto II",
-   "director": "B. Bertolucci",
-   "year": 1976,
+   "title": "Un talento per il crimine",
+   "director": "A. Corbijn",
+   "year": 2026,
    "room": null,
    "note": ""
   },

@@ -2350,5 +2350,29 @@
   "tmdb": 1581,
   "url": "https://letterboxd.com/georgecarmi/film/the-holiday/2/",
   "review": "kate winslet might be the goat."
+ },
+ "letterboxd-review-1630654784": {
+  "guid": "letterboxd-review-1630654784",
+  "title": "The Producers",
+  "year": 1967,
+  "rating": 3.5,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-14",
+  "tmdb": 30197,
+  "url": "https://letterboxd.com/georgecarmi/film/the-producers/",
+  "review": "cute funny fun."
+ },
+ "letterboxd-review-1629719301": {
+  "guid": "letterboxd-review-1629719301",
+  "title": "Thunderbolts*",
+  "year": 2025,
+  "rating": 3.0,
+  "like": false,
+  "rewatch": true,
+  "watched": "2026-12-13",
+  "tmdb": 986056,
+  "url": "https://letterboxd.com/georgecarmi/film/thunderbolts/1/",
+  "review": "evil pillow!!!!!"
  }
 }
