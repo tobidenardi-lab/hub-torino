@@ -1618,5 +1618,17 @@
   "tmdb": 791523,
   "url": "https://letterboxd.com/helmy2005/film/wildwood-2026/",
   "review": ""
+ },
+ "letterboxd-watch-1633427275": {
+  "guid": "letterboxd-watch-1633427275",
+  "title": "Dune: Part Three",
+  "year": 2026,
+  "rating": 5.0,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-16",
+  "tmdb": 1170608,
+  "url": "https://letterboxd.com/helmy2005/film/dune-part-three/",
+  "review": ""
  }
 }

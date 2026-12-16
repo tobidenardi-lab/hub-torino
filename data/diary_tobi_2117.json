@@ -1678,5 +1678,17 @@
   "tmdb": 170,
   "url": "https://letterboxd.com/tobi_2117/film/28-days-later/",
   "review": ""
+ },
+ "letterboxd-watch-1633504477": {
+  "guid": "letterboxd-watch-1633504477",
+  "title": "Dune: Part Three",
+  "year": 2026,
+  "rating": 4.5,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-16",
+  "tmdb": 1170608,
+  "url": "https://letterboxd.com/tobi_2117/film/dune-part-three/",
+  "review": ""
  }
 }

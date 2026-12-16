@@ -81,10 +81,6 @@
     {
      "t": "21:00",
      "vo": false
-    },
-    {
-     "t": "21:01",
-     "vo": false
     }
    ],
    "cinema": "Due Giardini",
@@ -101,10 +97,6 @@
     },
     {
      "t": "18:30",
-     "vo": false
-    },
-    {
-     "t": "21:00",
      "vo": false
     },
     {
@@ -162,20 +154,16 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Wild Horse Nine",
+   "title": "Fjord",
    "year": 2026,
-   "slug": "wild-horse-nine",
+   "slug": "fjord",
    "times": [
     {
-     "t": "15:45",
+     "t": "18:00",
      "vo": false
     },
     {
-     "t": "18:45",
-     "vo": false
-    },
-    {
-     "t": "21:00",
+     "t": "20:45",
      "vo": false
     }
    ],
@@ -183,20 +171,12 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Fjord",
+   "title": "Wild Horse Nine",
    "year": 2026,
-   "slug": "fjord",
+   "slug": "wild-horse-nine",
    "times": [
     {
-     "t": "16:00",
-     "vo": false
-    },
-    {
-     "t": "18:00",
-     "vo": false
-    },
-    {
-     "t": "20:45",
+     "t": "15:45",
      "vo": false
     }
    ],
@@ -255,19 +235,7 @@
    "slug": "e-andata-cosi",
    "times": [
     {
-     "t": "15:45",
-     "vo": false
-    },
-    {
      "t": "16:00",
-     "vo": false
-    },
-    {
-     "t": "18:15",
-     "vo": false
-    },
-    {
-     "t": "21:00",
      "vo": false
     }
    ],
@@ -315,7 +283,7 @@
     },
     {
      "t": "18:30",
-     "vo": false
+     "vo": true
     },
     {
      "t": "21:15",
@@ -335,29 +303,8 @@
      "vo": false
     },
     {
-     "t": "17:30",
-     "vo": false
-    },
-    {
      "t": "19:30",
-     "vo": false
-    }
-   ],
-   "cinema": "Greenwich Village",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "year": 2026,
-   "slug": "wild-horse-nine",
-   "times": [
-    {
-     "t": "17:15",
-     "vo": false
-    },
-    {
-     "t": "21:30",
-     "vo": false
+     "vo": true
     }
    ],
    "cinema": "Greenwich Village",
@@ -374,7 +321,7 @@
     },
     {
      "t": "18:15",
-     "vo": false
+     "vo": true
     },
     {
      "t": "21:00",
@@ -390,12 +337,8 @@
    "slug": "fjord",
    "times": [
     {
-     "t": "15:30",
-     "vo": false
-    },
-    {
      "t": "18:15",
-     "vo": false
+     "vo": true
     },
     {
      "t": "21:00",
@@ -403,6 +346,257 @@
     }
    ],
    "cinema": "Greenwich Village",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "year": 2026,
+   "slug": "wild-horse-nine",
+   "times": [
+    {
+     "t": "17:15",
+     "vo": false
+    }
+   ],
+   "cinema": "Greenwich Village",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Avengers - Doomsday",
+   "year": 2026,
+   "slug": "avengers-doomsday",
+   "times": [
+    {
+     "t": "15:00",
+     "vo": false
+    },
+    {
+     "t": "15:30",
+     "vo": false
+    },
+    {
+     "t": "17:00",
+     "vo": false
+    },
+    {
+     "t": "18:05",
+     "vo": false
+    },
+    {
+     "t": "18:30",
+     "vo": false
+    },
+    {
+     "t": "20:10",
+     "vo": true
+    },
+    {
+     "t": "21:10",
+     "vo": false
+    },
+    {
+     "t": "21:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Ideal Cityplex",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Dune - Parte Tre",
+   "year": 2026,
+   "slug": "dune-parte-tre",
+   "times": [
+    {
+     "t": "15:30",
+     "vo": false
+    },
+    {
+     "t": "18:30",
+     "vo": false
+    },
+    {
+     "t": "21:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Ideal Cityplex",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Se Domani Non Torno",
+   "year": 2026,
+   "slug": "se-domani-non-torno",
+   "times": [
+    {
+     "t": "19:20",
+     "vo": false
+    }
+   ],
+   "cinema": "Ideal Cityplex",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Il Corsetto",
+   "year": 2026,
+   "slug": "il-corsetto",
+   "times": [
+    {
+     "t": "15:15",
+     "vo": false
+    }
+   ],
+   "cinema": "Ideal Cityplex",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Hexe - Il Regno Delle Streghe",
+   "year": 2026,
+   "slug": "hexe-il-regno-delle-streghe",
+   "times": [
+    {
+     "t": "15:00",
+     "vo": false
+    },
+    {
+     "t": "17:10",
+     "vo": false
+    }
+   ],
+   "cinema": "Ideal Cityplex",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Rocky",
+   "year": 1976,
+   "slug": "rocky",
+   "times": [
+    {
+     "t": "21:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Ideal Cityplex",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Avengers - Doomsday",
+   "year": 2026,
+   "slug": "avengers-doomsday",
+   "times": [
+    {
+     "t": "09:30",
+     "vo": false
+    },
+    {
+     "t": "10:30",
+     "vo": false
+    },
+    {
+     "t": "12:30",
+     "vo": false
+    },
+    {
+     "t": "13:30",
+     "vo": false
+    },
+    {
+     "t": "14:30",
+     "vo": false
+    },
+    {
+     "t": "15:30",
+     "vo": false
+    },
+    {
+     "t": "16:30",
+     "vo": false
+    },
+    {
+     "t": "18:30",
+     "vo": false
+    },
+    {
+     "t": "19:30",
+     "vo": false
+    },
+    {
+     "t": "20:15",
+     "vo": false
+    },
+    {
+     "t": "21:00",
+     "vo": false
+    },
+    {
+     "t": "21:30",
+     "vo": false
+    },
+    {
+     "t": "22:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Massaua Cityplex",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Dune - Parte Tre",
+   "year": 2026,
+   "slug": "dune-parte-tre",
+   "times": [
+    {
+     "t": "10:45",
+     "vo": false
+    },
+    {
+     "t": "15:30",
+     "vo": false
+    },
+    {
+     "t": "17:15",
+     "vo": false
+    },
+    {
+     "t": "18:25",
+     "vo": false
+    },
+    {
+     "t": "21:15",
+     "vo": false
+    }
+   ],
+   "cinema": "Massaua Cityplex",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "La Notte Delle Fragole",
+   "year": 2026,
+   "slug": "la-notte-delle-fragole",
+   "times": [
+    {
+     "t": "15:15",
+     "vo": false
+    },
+    {
+     "t": "19:15",
+     "vo": false
+    }
+   ],
+   "cinema": "Massaua Cityplex",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Hexe - Il Regno Delle Streghe",
+   "year": 2026,
+   "slug": "hexe-il-regno-delle-streghe",
+   "times": [
+    {
+     "t": "17:10",
+     "vo": false
+    }
+   ],
+   "cinema": "Massaua Cityplex",
    "date": "2026-12-16"
   },
   {
@@ -425,10 +619,6 @@
    "times": [
     {
      "t": "16:00",
-     "vo": false
-    },
-    {
-     "t": "18:00",
      "vo": false
     },
     {
@@ -460,10 +650,6 @@
     {
      "t": "18:00",
      "vo": true
-    },
-    {
-     "t": "20:30",
-     "vo": true
     }
    ],
    "cinema": "Massimo (MNC)",
@@ -493,6 +679,163 @@
     }
    ],
    "cinema": "Massimo (MNC)",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Avengers - Doomsday",
+   "year": 2026,
+   "slug": "avengers-doomsday",
+   "times": [
+    {
+     "t": "18:10",
+     "vo": false
+    },
+    {
+     "t": "21:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Movie Planet Lux",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Dune - Parte Tre",
+   "year": 2026,
+   "slug": "dune-parte-tre",
+   "times": [
+    {
+     "t": "18:00",
+     "vo": false
+    },
+    {
+     "t": "21:10",
+     "vo": false
+    }
+   ],
+   "cinema": "Movie Planet Lux",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "You Can See Everything",
+   "year": 2026,
+   "slug": "you-can-see-everything",
+   "times": [
+    {
+     "t": "18:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Movie Planet Lux",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Hunger Games - L'Alba Sulla Mietitura",
+   "year": 2026,
+   "slug": "hunger-games-lalba-sulla-mietitura",
+   "times": [
+    {
+     "t": "21:10",
+     "vo": false
+    }
+   ],
+   "cinema": "Movie Planet Lux",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Succederà Questa Notte",
+   "year": 2026,
+   "slug": "succedera-questa-notte",
+   "times": [
+    {
+     "t": "15:30",
+     "vo": false
+    },
+    {
+     "t": "17:30",
+     "vo": false
+    },
+    {
+     "t": "19:30",
+     "vo": false
+    },
+    {
+     "t": "21:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Nazionale",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Il Corsetto",
+   "year": 2026,
+   "slug": "il-corsetto",
+   "times": [
+    {
+     "t": "16:15",
+     "vo": false
+    }
+   ],
+   "cinema": "Nazionale",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Fjord",
+   "year": 2026,
+   "slug": "fjord",
+   "times": [
+    {
+     "t": "16:00",
+     "vo": false
+    },
+    {
+     "t": "18:00",
+     "vo": false
+    },
+    {
+     "t": "20:45",
+     "vo": false
+    }
+   ],
+   "cinema": "Nazionale",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "La Ballata Del Re Delle Api",
+   "year": 2025,
+   "slug": "la-ballata-del-re-delle-api",
+   "times": [
+    {
+     "t": "18:15",
+     "vo": false
+    },
+    {
+     "t": "20:45",
+     "vo": false
+    }
+   ],
+   "cinema": "Nazionale",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "year": 2026,
+   "slug": "wild-horse-nine",
+   "times": [
+    {
+     "t": "15:45",
+     "vo": false
+    },
+    {
+     "t": "18:45",
+     "vo": false
+    },
+    {
+     "t": "21:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Nazionale",
    "date": "2026-12-16"
   },
   {
@@ -559,40 +902,11 @@
      "vo": false
     },
     {
-     "t": "18:00",
-     "vo": false
-    },
-    {
      "t": "18:30",
      "vo": false
     },
     {
      "t": "21:30",
-     "vo": false
-    }
-   ],
-   "cinema": "Reposi",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Novembre 1963 - L'Assassinio Di J. F. Kennedy",
-   "year": 2026,
-   "slug": "novembre-1963",
-   "times": [
-    {
-     "t": "15:25",
-     "vo": false
-    },
-    {
-     "t": "15:30",
-     "vo": false
-    },
-    {
-     "t": "17:40",
-     "vo": false
-    },
-    {
-     "t": "19:50",
      "vo": false
     }
    ],
@@ -606,6 +920,19 @@
    "times": [
     {
      "t": "22:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Reposi",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Novembre 1963 - L'Assassinio Di J. F. Kennedy",
+   "year": 2026,
+   "slug": "novembre-1963",
+   "times": [
+    {
+     "t": "15:25",
      "vo": false
     }
    ],
@@ -668,19 +995,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Behemoth! Una Vita. Da Ricomporre.",
-   "year": 2026,
-   "slug": "behemoth",
-   "times": [
-    {
-     "t": "21:00",
-     "vo": false
-    }
-   ],
-   "cinema": "Romano",
-   "date": "2026-12-16"
-  },
-  {
    "title": "Storie Parallele",
    "year": 2026,
    "slug": "storie-parallele",
@@ -699,6 +1013,432 @@
     }
    ],
    "cinema": "Romano",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Behemoth! Una Vita. Da Ricomporre.",
+   "year": 2026,
+   "slug": "behemoth",
+   "times": [
+    {
+     "t": "21:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Romano",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Avengers - Doomsday",
+   "year": 2026,
+   "slug": "avengers-doomsday",
+   "times": [
+    {
+     "t": "11:00",
+     "vo": false
+    },
+    {
+     "t": "11:50",
+     "vo": false
+    },
+    {
+     "t": "12:40",
+     "vo": false
+    },
+    {
+     "t": "13:25",
+     "vo": false
+    },
+    {
+     "t": "13:40",
+     "vo": false
+    },
+    {
+     "t": "14:10",
+     "vo": false
+    },
+    {
+     "t": "14:40",
+     "vo": false
+    },
+    {
+     "t": "15:20",
+     "vo": false
+    },
+    {
+     "t": "15:45",
+     "vo": false
+    },
+    {
+     "t": "16:20",
+     "vo": false
+    },
+    {
+     "t": "16:55",
+     "vo": false
+    },
+    {
+     "t": "17:20",
+     "vo": false
+    },
+    {
+     "t": "17:50",
+     "vo": false
+    },
+    {
+     "t": "18:20",
+     "vo": false
+    },
+    {
+     "t": "19:00",
+     "vo": false
+    },
+    {
+     "t": "20:00",
+     "vo": false
+    },
+    {
+     "t": "20:30",
+     "vo": false
+    },
+    {
+     "t": "21:00",
+     "vo": false
+    },
+    {
+     "t": "21:30",
+     "vo": false
+    },
+    {
+     "t": "22:00",
+     "vo": false
+    },
+    {
+     "t": "22:40",
+     "vo": false
+    },
+    {
+     "t": "23:40",
+     "vo": false
+    }
+   ],
+   "cinema": "The Space Torino",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Dune - Parte Tre",
+   "year": 2026,
+   "slug": "dune-parte-tre",
+   "times": [
+    {
+     "t": "11:00",
+     "vo": false
+    },
+    {
+     "t": "14:15",
+     "vo": false
+    },
+    {
+     "t": "17:30",
+     "vo": false
+    },
+    {
+     "t": "20:45",
+     "vo": false
+    },
+    {
+     "t": "21:45",
+     "vo": false
+    }
+   ],
+   "cinema": "The Space Torino",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Succederà Questa Notte",
+   "year": 2026,
+   "slug": "succedera-questa-notte",
+   "times": [
+    {
+     "t": "19:10",
+     "vo": false
+    }
+   ],
+   "cinema": "The Space Torino",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Exit 8",
+   "year": 2025,
+   "slug": "exit-8",
+   "times": [
+    {
+     "t": "11:00",
+     "vo": false
+    }
+   ],
+   "cinema": "The Space Torino",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Puella Magi Madoka Magica The Movie - Il Risveglio Di Walpurgisnacht",
+   "year": 2026,
+   "slug": "puella-magi-madoka-magica-the-movie-il-risveglio-di-walpurgisnacht",
+   "times": [
+    {
+     "t": "11:05",
+     "vo": false
+    }
+   ],
+   "cinema": "The Space Torino",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Avengers - Doomsday",
+   "year": 2026,
+   "slug": "avengers-doomsday",
+   "times": [
+    {
+     "t": "10:40",
+     "vo": false
+    },
+    {
+     "t": "11:00",
+     "vo": true
+    },
+    {
+     "t": "11:40",
+     "vo": true
+    },
+    {
+     "t": "12:20",
+     "vo": false
+    },
+    {
+     "t": "13:00",
+     "vo": false
+    },
+    {
+     "t": "13:30",
+     "vo": false
+    },
+    {
+     "t": "14:30",
+     "vo": false
+    },
+    {
+     "t": "14:50",
+     "vo": true
+    },
+    {
+     "t": "15:30",
+     "vo": false
+    },
+    {
+     "t": "16:10",
+     "vo": false
+    },
+    {
+     "t": "16:50",
+     "vo": false
+    },
+    {
+     "t": "17:20",
+     "vo": false
+    },
+    {
+     "t": "17:40",
+     "vo": false
+    },
+    {
+     "t": "18:20",
+     "vo": false
+    },
+    {
+     "t": "18:40",
+     "vo": true
+    },
+    {
+     "t": "19:20",
+     "vo": false
+    },
+    {
+     "t": "20:00",
+     "vo": false
+    },
+    {
+     "t": "20:40",
+     "vo": false
+    },
+    {
+     "t": "21:20",
+     "vo": false
+    },
+    {
+     "t": "21:40",
+     "vo": false
+    },
+    {
+     "t": "22:00",
+     "vo": false
+    },
+    {
+     "t": "22:10",
+     "vo": false
+    },
+    {
+     "t": "22:20",
+     "vo": false
+    },
+    {
+     "t": "23:10",
+     "vo": false
+    },
+    {
+     "t": "23:50",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Dune - Parte Tre",
+   "year": 2026,
+   "slug": "dune-parte-tre",
+   "times": [
+    {
+     "t": "10:20",
+     "vo": false
+    },
+    {
+     "t": "11:20",
+     "vo": true
+    },
+    {
+     "t": "13:10",
+     "vo": false
+    },
+    {
+     "t": "14:00",
+     "vo": false
+    },
+    {
+     "t": "15:10",
+     "vo": false
+    },
+    {
+     "t": "16:30",
+     "vo": false
+    },
+    {
+     "t": "17:40",
+     "vo": false
+    },
+    {
+     "t": "18:30",
+     "vo": false
+    },
+    {
+     "t": "19:00",
+     "vo": false
+    },
+    {
+     "t": "20:20",
+     "vo": false
+    },
+    {
+     "t": "21:00",
+     "vo": false
+    },
+    {
+     "t": "22:30",
+     "vo": false
+    },
+    {
+     "t": "23:40",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "I Swear - È Più Forte Di Me",
+   "year": 2025,
+   "slug": "i-swear",
+   "times": [
+    {
+     "t": "10:30",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Il Corsetto",
+   "year": 2026,
+   "slug": "il-corsetto",
+   "times": [
+    {
+     "t": "10:10",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Succederà Questa Notte",
+   "year": 2026,
+   "slug": "succedera-questa-notte",
+   "times": [
+    {
+     "t": "14:10",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "L'Ultimo Tiziano",
+   "year": 2026,
+   "slug": "lultimo-tiziano",
+   "times": [
+    {
+     "t": "10:50",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Exit 8",
+   "year": 2025,
+   "slug": "exit-8",
+   "times": [
+    {
+     "t": "16:00",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Il Mio Nemico Immaginario",
+   "year": 2026,
+   "slug": "il-mio-nemico-immaginario",
+   "times": [
+    {
+     "t": "13:20",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
    "date": "2026-12-16"
   }
  ]

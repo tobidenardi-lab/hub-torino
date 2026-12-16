@@ -1,79 +1,79 @@
 {
  "mymovies_cinema": {
   "ok": true,
-  "count": 36,
+  "count": 68,
   "note": "",
-  "checked": "2026-12-16 00:38 UTC",
+  "checked": "2026-12-16 15:33 UTC",
   "last_ok": "2026-12-16"
  },
  "massimo_calendario": {
   "ok": true,
   "count": 55,
   "note": "",
-  "checked": "2026-12-16 00:38 UTC",
+  "checked": "2026-12-16 15:33 UTC",
   "last_ok": "2026-12-16"
  },
  "letterboxd_seguiti": {
   "ok": false,
   "count": 24,
   "note": "HTTP 403 su https://letterboxd.com/tobi_2117/following/",
-  "checked": "2026-12-16 00:38 UTC",
+  "checked": "2026-12-16 15:33 UTC",
   "last_ok": "2026-12-14"
  },
  "letterboxd_diari": {
   "ok": true,
   "count": 25,
   "note": "",
-  "checked": "2026-12-16 00:38 UTC",
+  "checked": "2026-12-16 15:34 UTC",
   "last_ok": "2026-12-16"
  },
  "letterboxd_watchlist": {
   "ok": true,
   "count": 169,
   "note": "",
-  "checked": "2026-12-16 00:39 UTC",
+  "checked": "2026-12-16 15:34 UTC",
   "last_ok": "2026-12-16"
  },
  "eventi: Museo Nazionale del Cinema": {
   "ok": true,
   "count": 7,
   "note": "",
-  "checked": "2026-12-16 00:39 UTC",
+  "checked": "2026-12-16 15:34 UTC",
   "last_ok": "2026-12-16"
  },
  "letterboxd_storico": {
   "ok": true,
   "count": 5,
   "note": "0 film importati oggi; completi 5/25; Letterboxd ha rifiutato richieste, riprovo domani",
-  "checked": "2026-12-16 00:38 UTC",
+  "checked": "2026-12-16 15:34 UTC",
   "last_ok": "2026-12-16"
  },
  "eventi: arte.it": {
   "ok": false,
   "count": 0,
-  "note": "nessun evento riconosciuto. 72384 byte; titolo: Mostre d'arte - Torino - Eventi d'arte - Esposizio; link totali: 103; link mostra/evento: 30",
-  "checked": "2026-12-16 00:39 UTC",
+  "note": "nessun evento riconosciuto. 72247 byte; titolo: Mostre d'arte - Torino - Eventi d'arte - Esposizio; link totali: 103; link mostra/evento: 30",
+  "checked": "2026-12-16 15:34 UTC",
   "last_ok": "2026-10-20"
  },
  "eventi: CAMERA - mostre": {
   "ok": true,
   "count": 3,
   "note": "",
-  "checked": "2026-12-16 00:39 UTC",
+  "checked": "2026-12-16 15:34 UTC",
   "last_ok": "2026-12-16"
  },
  "eventi: Turismo Torino": {
   "ok": true,
   "count": 15,
   "note": "",
-  "checked": "2026-12-16 00:39 UTC",
+  "checked": "2026-12-16 15:34 UTC",
   "last_ok": "2026-12-16"
  },
  "eventi: CAMERA - incontri": {
   "ok": true,
   "count": 4,
   "note": "",
-  "checked": "2026-12-16 00:39 UTC",
+  "checked": "2026-12-16 15:34 UTC",
   "last_ok": "2026-12-16"
  }
 }

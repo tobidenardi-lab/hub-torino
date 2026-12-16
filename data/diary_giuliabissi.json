@@ -1630,5 +1630,17 @@
   "tmdb": 1499546,
   "url": "https://letterboxd.com/giuliabissi/film/it-will-happen-tonight/",
   "review": ""
+ },
+ "letterboxd-watch-1633178824": {
+  "guid": "letterboxd-watch-1633178824",
+  "title": "Grave of the Fireflies",
+  "year": 1988,
+  "rating": 4.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-16",
+  "tmdb": 12477,
+  "url": "https://letterboxd.com/giuliabissi/film/grave-of-the-fireflies/",
+  "review": ""
  }
 }
