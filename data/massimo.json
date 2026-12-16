@@ -1,39 +1,6 @@
 {
  "shows": [
   {
-   "date": "2026-12-14",
-   "times": [
-    "15:30"
-   ],
-   "title": "I Swear",
-   "director": "K. Jones",
-   "year": 2025,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-14",
-   "times": [
-    "18:00"
-   ],
-   "title": "I Swear",
-   "director": "K. Jones",
-   "year": 2025,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-14",
-   "times": [
-    "20:30"
-   ],
-   "title": "L’incontro",
-   "director": "F. Galatea",
-   "year": 2026,
-   "room": null,
-   "note": "Al termine incontro con Fabrizio Galatea, Giorgio Bazzega, Guido Bertagna, Giuseppe Culicchia e Paolo Manera"
-  },
-  {
    "date": "2026-12-15",
    "times": [
     "15:30"
@@ -138,19 +105,6 @@
    "note": ""
   },
   {
-   "date": "2026-12-14",
-   "times": [
-    "16:00",
-    "18:00",
-    "20:30"
-   ],
-   "title": "Il fuoco che ti porti dentro",
-   "director": "E. De Angelis",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
    "date": "2026-12-15",
    "times": [
     "16:00",
@@ -216,39 +170,6 @@
    "title": "Un talento per il crimine",
    "director": "A. Corbijn",
    "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-14",
-   "times": [
-    "15:30"
-   ],
-   "title": "Marcia trionfale",
-   "director": "M. Bellocchio",
-   "year": 1976,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-14",
-   "times": [
-    "18:00"
-   ],
-   "title": "La battaglia di Algeri",
-   "director": "G. Pontecorvo",
-   "year": 1966,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-14",
-   "times": [
-    "20:30"
-   ],
-   "title": "L’innocente",
-   "director": "L. Visconti",
-   "year": 1976,
    "room": null,
    "note": ""
   },

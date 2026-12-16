@@ -2374,5 +2374,17 @@
   "tmdb": 986056,
   "url": "https://letterboxd.com/georgecarmi/film/thunderbolts/1/",
   "review": "evil pillow!!!!!"
+ },
+ "letterboxd-review-1631322247": {
+  "guid": "letterboxd-review-1631322247",
+  "title": "Dune: Part Three",
+  "year": 2026,
+  "rating": 5.0,
+  "like": true,
+  "rewatch": true,
+  "watched": "2026-12-14",
+  "tmdb": 1170608,
+  "url": "https://letterboxd.com/georgecarmi/film/dune-part-three/1/",
+  "review": "that main theme kicks in and my body starts ascending."
  }
 }

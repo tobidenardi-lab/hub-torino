@@ -61,6 +61,20 @@ mbre 2026</span>
 							Tutte le <span class="mostre-portal-big">Mostre</span> di Febbraio 2027 a Torino						</h2>
 						<ul class="event-list">
 							<li class="clearfix">
+	    <a href="/calendario-arte/torino/mostra-correnti-metropolitane-le-acque-di-torino-tra-arte-scienza-e-sostenibilità-105076" class="link_mostre_list">
+    	<span class="thumb"><img src="https://www.arte.it/foto/138x138/78/162165-gheTo.jpg"  alt="Correnti Metropolitane. Le acque di Torino tra arte, scienza e sostenibilità" /></span>
+        <span class="cont_txt">
+			<span class="data">Dal 15 Dicembre 2026 al 12 Gennaio 2027</span>             <span class="occhiello">
+            	<span class="citta">Torino</span>				 | 				Museo Regionale di Scienze Naturali di Torino            </span>
+            <span class="title">
+				<h2>Correnti Metropolitane. Le acque di Torino tra arte, scienza e sostenibilità</h2>
+			</span>            <span class="sommario">Si inaugura marted&igrave; 15 dicembre 2026, alle ore 18.00, al Museo Regionale di Scienze Naturali di Torino, la mostra "Correnti Metropolitane. Le a...</span>
+            <span class="l_tutto">&nbsp;</span>
+        </span>
+    </a>
+    
+</li>
+<li class="clearfix">
 	    <a href="/calendario-arte/torino/mostra-l-ultimo-leonardesco-figino-sacra-famiglia-104950" class="link_mostre_list">
     	<span class="thumb"><img src="https://www.arte.it/foto/138x138/38/161985-FIGINO_Sacra_Famiglia_con_sant_Agostino_LD.jpg"  alt="L'ultimo leonardesco. Figino. Sacra Famiglia" /></span>
         <span class="cont_txt">
@@ -118,17 +132,4 @@ mbre 2026</span>
 </li>
 <li class="clearfix">
 	    <a href="/calendario-arte/torino/mostra-declinazioni-contemporanee-4-residenze-d-artista-e-nuove-installazioni-site-specific-104637" class="link_mostre_list">
-    	<span class="thumb"><img src="https://www.arte.it/foto/138x138/e2/161552-14.jpg"  alt="DECLINAZIONI CONTEMPORANEE #4. Residenze d’artista e nuove installazioni site-specific" /></span>
-        <span class="cont_txt">
-			<span class="data">Dal 31 Ottobre 2026 al 31 Gennaio 2027</span>             <span class="occhiello">
-            	<span class="citta">Torino</span>				 | 				MAO – Museo d'Arte Orientale            </span>
-            <span class="title">
-				<h2>DECLINAZIONI CONTEMPORANEE #4. Residenze d’artista e nuove installazioni site-specific</h2>
-			</span>            <span class="sommario">Dal 31 ottobre 2026, in occasione di&nbsp;Artissima, il MAO Museo d&rsquo;Arte Orientale di Torino presenta la&nbsp;quarta edizione di&nbsp;Declinazio...</span>
-            <span class="l_tutto">&nbsp;</span>
-        </span>
-    </a>
-    
-</li>
-<li class="clearfix">
-	    <a href="/calendario-arte/torino/mostra-the-quantum-effect-yayoi-kusama-the-eternally-infinite-light-of-the-universe-illuminating-the-quest-for-truth-104219" class="link_mo
+    	<span class="thum

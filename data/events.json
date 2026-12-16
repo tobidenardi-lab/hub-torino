@@ -33,17 +33,6 @@
   "source": "CAMERA - mostre"
  },
  {
-  "title": "The Yokohama Project",
-  "venue": "CAMERA",
-  "start": "2026-12-14",
-  "end": "2026-12-14",
-  "kind": "conferenza",
-  "tag": "fotografia",
-  "desc": "",
-  "url": "https://camera.to/incontri/the-yokohama-project/",
-  "source": "CAMERA - incontri"
- },
- {
   "title": "The Shape of Our Eyes, Other Things I Wouldn’t Know",
   "venue": "CAMERA",
   "start": "2026-12-16",
@@ -90,8 +79,8 @@
  {
   "title": "Effetto VR!",
   "venue": "Il Cinema in Virtual Reality",
-  "start": "2026-12-16",
-  "end": "2026-12-16",
+  "start": "2026-12-17",
+  "end": "2026-12-17",
   "kind": "evento",
   "tag": "cinema",
   "desc": "",
@@ -121,6 +110,17 @@
   "source": "Turismo Torino"
  },
  {
+  "title": "Giorgio De Chirico",
+  "venue": "Torino",
+  "start": "2026-11-14",
+  "end": "2026-12-20",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/giorgio-de-chirico",
+  "source": "Turismo Torino"
+ },
+ {
   "title": "Jingle Quartet. Concerto per l'accensione dell'albero di Natale",
   "venue": "Torino",
   "start": "2026-12-08",
@@ -129,6 +129,17 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/jingle-quartet-concerto-per-l-accensione-dell-albero-di-natale",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Gabriele Basilico: paesaggio industriale Olivetti",
+  "venue": "Torino",
+  "start": "2026-11-05",
+  "end": "2026-12-31",
+  "kind": "mostra",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/gabriele-basilico-paesaggio-industriale-olivetti",
   "source": "Turismo Torino"
  },
  {
@@ -151,6 +162,17 @@
   "tag": "cinema",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/saetta-mc-queen-al-museo",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Banksy. Street is the Museum",
+  "venue": "Torino",
+  "start": "2026-10-22",
+  "end": "2027-01-31",
+  "kind": "mostra",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/banksy-street-is-the-museum",
   "source": "Turismo Torino"
  },
  {
@@ -228,39 +250,6 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/presepi-dal-mondo-moncalieri-2026",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Il Presepe sotto la neve a Ciriè - 48ª edizione",
-  "venue": "Torino",
-  "start": "2026-12-06",
-  "end": "2027-01-10",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/il-presepe-sotto-la-neve-a-cirie-48-edizione",
-  "source": "Turismo Torino"
- },
- {
-  "title": "BardoMont- Come nel grande nord",
-  "venue": "Torino",
-  "start": "2026-12-05",
-  "end": "2026-12-30",
-  "kind": "mostra",
-  "tag": "fotografia",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/bardo-mont-come-nel-grande-nord",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Il Presepio animato 2026",
-  "venue": "Torino",
-  "start": "2026-12-08",
-  "end": "2027-01-10",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/il-presepio-animato-2026",
   "source": "Turismo Torino"
  },
  {
