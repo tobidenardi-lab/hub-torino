@@ -1750,5 +1750,17 @@
   "tmdb": 1829270,
   "url": "https://letterboxd.com/pippega/film/chiara-ferragni-front-facing/",
   "review": ""
+ },
+ "letterboxd-watch-1634529393": {
+  "guid": "letterboxd-watch-1634529393",
+  "title": "Mary Forever",
+  "year": 1989,
+  "rating": 3.5,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-17",
+  "tmdb": 41585,
+  "url": "https://letterboxd.com/pippega/film/mary-forever/",
+  "review": ""
  }
 }

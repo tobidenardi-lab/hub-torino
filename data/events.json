@@ -44,17 +44,6 @@
   "source": "CAMERA - incontri"
  },
  {
-  "title": "The Shape of Our Eyes, Other Things I Wouldn’t Know",
-  "venue": "CAMERA",
-  "start": "2026-12-16",
-  "end": "2026-12-16",
-  "kind": "conferenza",
-  "tag": "fotografia",
-  "desc": "",
-  "url": "https://camera.to/incontri/the-shape-of-our-eyes-other-things-i-wouldnt-know/",
-  "source": "CAMERA - incontri"
- },
- {
   "title": "Letizia Battaglia. «Mi prendo il mondo ovunque sia»",
   "venue": "CAMERA",
   "start": "2027-01-21",
@@ -79,8 +68,8 @@
  {
   "title": "Effetto VR!",
   "venue": "Il Cinema in Virtual Reality",
-  "start": "2026-12-18",
-  "end": "2026-12-18",
+  "start": "2026-12-19",
+  "end": "2026-12-19",
   "kind": "evento",
   "tag": "cinema",
   "desc": "",
@@ -189,12 +178,23 @@
  {
   "title": "Yayoi Kusama. Infinity Mirrored Room",
   "venue": "Torino",
-  "start": "2026-12-14",
-  "end": "2026-12-16",
+  "start": "2026-10-31",
+  "end": "2027-02-25",
   "kind": "evento",
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/yayoi-kusama-infinity-mirrored-room",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Still image. Fotografie di Jessica Lange",
+  "venue": "Torino",
+  "start": "2026-10-07",
+  "end": "2027-02-07",
+  "kind": "evento",
+  "tag": "fotografia",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/still-image-fotografie-di-jessica-lange",
   "source": "Turismo Torino"
  },
  {
@@ -206,6 +206,17 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/teatro-colosseo-stagione-2026-2027",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Di padre in figlio. L'universo grafico di Giambattista e Giandomenico Tiepolo",
+  "venue": "Torino",
+  "start": "2026-10-15",
+  "end": "2027-01-17",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/di-padre-in-figlio-l-universo-grafico-di-giambattista-e-giandomenico-tiepolo",
   "source": "Turismo Torino"
  },
  {
@@ -228,28 +239,6 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/presepi-dal-mondo-moncalieri-2026",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Il Presepe sotto la neve a Ciriè - 48ª edizione",
-  "venue": "Torino",
-  "start": "2026-12-06",
-  "end": "2027-01-10",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/il-presepe-sotto-la-neve-a-cirie-48-edizione",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Natale a Susa - gli appuntamenti delle Feste",
-  "venue": "Torino",
-  "start": "2026-12-16",
-  "end": "2026-12-16",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/natale-a-susa-gli-appuntamenti-delle-feste-2026",
   "source": "Turismo Torino"
  },
  {
