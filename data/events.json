@@ -33,6 +33,17 @@
   "source": "CAMERA - mostre"
  },
  {
+  "title": "Paolo Roversi",
+  "venue": "CAMERA",
+  "start": "2027-02-18",
+  "end": "2027-06-06",
+  "kind": "mostra",
+  "tag": "fotografia",
+  "desc": "",
+  "url": "https://camera.to/mostre/paolo-roversi/",
+  "source": "CAMERA - mostre"
+ },
+ {
   "title": "Letizia Battaglia. Sempre in cerca di vita",
   "venue": "CAMERA",
   "start": "2027-01-14",
@@ -68,8 +79,8 @@
  {
   "title": "Effetto VR!",
   "venue": "Il Cinema in Virtual Reality",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
+  "start": "2026-12-20",
+  "end": "2026-12-20",
   "kind": "evento",
   "tag": "cinema",
   "desc": "",
@@ -178,8 +189,8 @@
  {
   "title": "Yayoi Kusama. Infinity Mirrored Room",
   "venue": "Torino",
-  "start": "2026-10-31",
-  "end": "2027-02-25",
+  "start": "2026-12-18",
+  "end": "2026-12-18",
   "kind": "evento",
   "tag": "arte",
   "desc": "",
@@ -228,17 +239,6 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/luci-dartista",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Presepi dal mondo - Moncalieri 2026",
-  "venue": "Torino",
-  "start": "2026-12-12",
-  "end": "2027-01-06",
-  "kind": "mostra",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/presepi-dal-mondo-moncalieri-2026",
   "source": "Turismo Torino"
  },
  {
