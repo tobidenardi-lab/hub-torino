@@ -2398,5 +2398,41 @@
   "tmdb": 1422,
   "url": "https://letterboxd.com/georgecarmi/film/the-departed/",
   "review": "mr. godfather of filmbro filmmaking pulling out his fat hog and slapping it on the table to remind us all why he’s one of the best to ever do this shit. fuck you."
+ },
+ "letterboxd-review-1638390862": {
+  "guid": "letterboxd-review-1638390862",
+  "title": "Die Hard",
+  "year": 1988,
+  "rating": 5.0,
+  "like": true,
+  "rewatch": true,
+  "watched": "2026-12-18",
+  "tmdb": 562,
+  "url": "https://letterboxd.com/georgecarmi/film/die-hard/4/",
+  "review": "mm mm gooooooooood."
+ },
+ "letterboxd-review-1637912339": {
+  "guid": "letterboxd-review-1637912339",
+  "title": "'N Sync: Live from Madison Square Garden",
+  "year": 2000,
+  "rating": null,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-18",
+  "tmdb": 116011,
+  "url": "https://letterboxd.com/georgecarmi/film/n-sync-live-from-madison-square-garden/",
+  "review": "chris kirkpatrick, you can get your ass kicked"
+ },
+ "letterboxd-review-1637359793": {
+  "guid": "letterboxd-review-1637359793",
+  "title": "Avengers: Doomsday",
+  "year": 2026,
+  "rating": 2.5,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-18",
+  "tmdb": 1003596,
+  "url": "https://letterboxd.com/georgecarmi/film/avengers-doomsday/",
+  "review": "lowkey\naura\n."
  }
 }

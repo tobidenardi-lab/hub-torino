@@ -1654,5 +1654,17 @@
   "tmdb": 1003596,
   "url": "https://letterboxd.com/helmy2005/film/avengers-doomsday/1/",
   "review": ""
+ },
+ "letterboxd-watch-1637212232": {
+  "guid": "letterboxd-watch-1637212232",
+  "title": "Dune: Part Three",
+  "year": 2026,
+  "rating": 5.0,
+  "like": true,
+  "rewatch": true,
+  "watched": "2026-12-18",
+  "tmdb": 1170608,
+  "url": "https://letterboxd.com/helmy2005/film/dune-part-three/1/",
+  "review": ""
  }
 }

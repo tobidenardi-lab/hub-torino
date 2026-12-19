@@ -1606,5 +1606,17 @@
   "tmdb": 1151244,
   "url": "https://letterboxd.com/aleraffellini/film/vermiglio/",
   "review": ""
+ },
+ "letterboxd-watch-1637586047": {
+  "guid": "letterboxd-watch-1637586047",
+  "title": "Stalker",
+  "year": 1979,
+  "rating": 4.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-18",
+  "tmdb": 1398,
+  "url": "https://letterboxd.com/aleraffellini/film/stalker/",
+  "review": ""
  }
 }

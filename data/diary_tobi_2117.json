@@ -1690,5 +1690,41 @@
   "tmdb": 1170608,
   "url": "https://letterboxd.com/tobi_2117/film/dune-part-three/",
   "review": ""
+ },
+ "letterboxd-watch-1638141459": {
+  "guid": "letterboxd-watch-1638141459",
+  "title": "Thunderbolts*",
+  "year": 2025,
+  "rating": 3.5,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-16",
+  "tmdb": 986056,
+  "url": "https://letterboxd.com/tobi_2117/film/thunderbolts/",
+  "review": ""
+ },
+ "letterboxd-watch-1638137175": {
+  "guid": "letterboxd-watch-1638137175",
+  "title": "The Fantastic 4: First Steps",
+  "year": 2025,
+  "rating": 3.0,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-16",
+  "tmdb": 617126,
+  "url": "https://letterboxd.com/tobi_2117/film/the-fantastic-4-first-steps/",
+  "review": ""
+ },
+ "letterboxd-watch-1638132351": {
+  "guid": "letterboxd-watch-1638132351",
+  "title": "Dune: Part Three",
+  "year": 2026,
+  "rating": 4.0,
+  "like": true,
+  "rewatch": true,
+  "watched": "2026-12-18",
+  "tmdb": 1170608,
+  "url": "https://letterboxd.com/tobi_2117/film/dune-part-three/1/",
+  "review": ""
  }
 }
