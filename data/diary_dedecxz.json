@@ -1714,5 +1714,29 @@
   "tmdb": 1281331,
   "url": "https://letterboxd.com/dedecxz/film/the-social-reckoning/",
   "review": ""
+ },
+ "letterboxd-watch-1640436507": {
+  "guid": "letterboxd-watch-1640436507",
+  "title": "Pawn Sacrifice",
+  "year": 2014,
+  "rating": 3.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-19",
+  "tmdb": 245698,
+  "url": "https://letterboxd.com/dedecxz/film/pawn-sacrifice/",
+  "review": ""
+ },
+ "letterboxd-watch-1640174876": {
+  "guid": "letterboxd-watch-1640174876",
+  "title": "Avengers: Doomsday",
+  "year": 2026,
+  "rating": 2.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-19",
+  "tmdb": 1003596,
+  "url": "https://letterboxd.com/dedecxz/film/avengers-doomsday/",
+  "review": ""
  }
 }

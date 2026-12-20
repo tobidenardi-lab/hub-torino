@@ -1618,5 +1618,29 @@
   "tmdb": 1398,
   "url": "https://letterboxd.com/aleraffellini/film/stalker/",
   "review": ""
+ },
+ "letterboxd-watch-1640333155": {
+  "guid": "letterboxd-watch-1640333155",
+  "title": "A Quiet Place",
+  "year": 2018,
+  "rating": 2.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-19",
+  "tmdb": 447332,
+  "url": "https://letterboxd.com/aleraffellini/film/a-quiet-place-2018/",
+  "review": ""
+ },
+ "letterboxd-watch-1640325939": {
+  "guid": "letterboxd-watch-1640325939",
+  "title": "The Lion King",
+  "year": 1994,
+  "rating": 4.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-19",
+  "tmdb": 8587,
+  "url": "https://letterboxd.com/aleraffellini/film/the-lion-king/",
+  "review": ""
  }
 }
