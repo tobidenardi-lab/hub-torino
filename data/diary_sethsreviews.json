@@ -1954,5 +1954,29 @@
   "tmdb": 1421903,
   "url": "https://letterboxd.com/sethsreviews/film/werwulf/",
   "review": ""
+ },
+ "letterboxd-review-1643875383": {
+  "guid": "letterboxd-review-1643875383",
+  "title": "Possible Love",
+  "year": 2026,
+  "rating": null,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-21",
+  "tmdb": 1483525,
+  "url": "https://letterboxd.com/sethsreviews/film/possible-love/",
+  "review": "So much thematic DNA shared with\nYou Can See Everything\n, as everyone else has mentioned before me: complications behind the lens and the ethics of ongoing observation. Despite the clear formal differences. The performances are excellent. Deeply ironic that it’s on the worlds largest streaming platform."
+ },
+ "letterboxd-review-1642008859": {
+  "guid": "letterboxd-review-1642008859",
+  "title": "Avengers: Age of Ultron",
+  "year": 2015,
+  "rating": 3.0,
+  "like": false,
+  "rewatch": true,
+  "watched": "2026-12-19",
+  "tmdb": 99861,
+  "url": "https://letterboxd.com/sethsreviews/film/avengers-age-of-ultron/",
+  "review": "I'll concede that my long-standing disdain for this one was unjustified; it's actually pretty good. Though maybe\nDoomsday\nis swaying my view slightly, not difficult for an avengers film to look good in comparison."
  }
 }

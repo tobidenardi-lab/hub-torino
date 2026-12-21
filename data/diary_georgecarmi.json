@@ -2434,5 +2434,41 @@
   "tmdb": 1003596,
   "url": "https://letterboxd.com/georgecarmi/film/avengers-doomsday/",
   "review": "lowkey\naura\n."
+ },
+ "letterboxd-review-1643305028": {
+  "guid": "letterboxd-review-1643305028",
+  "title": "The Godfather",
+  "year": 1972,
+  "rating": 5.0,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-20",
+  "tmdb": 238,
+  "url": "https://letterboxd.com/georgecarmi/film/the-godfather/",
+  "review": "right, so it’s actually\nthat\nfucking good. holy shit."
+ },
+ "letterboxd-review-1642868217": {
+  "guid": "letterboxd-review-1642868217",
+  "title": "A Very Jonas Christmas Movie",
+  "year": 2025,
+  "rating": null,
+  "like": false,
+  "rewatch": true,
+  "watched": "2026-12-20",
+  "tmdb": 1425122,
+  "url": "https://letterboxd.com/georgecarmi/film/a-very-jonas-christmas-movie/1/",
+  "review": "nice."
+ },
+ "letterboxd-review-1642316399": {
+  "guid": "letterboxd-review-1642316399",
+  "title": "Blade Runner 2049",
+  "year": 2017,
+  "rating": 5.0,
+  "like": true,
+  "rewatch": true,
+  "watched": "2026-12-19",
+  "tmdb": 335984,
+  "url": "https://letterboxd.com/georgecarmi/film/blade-runner-2049/",
+  "review": "pain in my heart carry burdens full of struggle."
  }
 }

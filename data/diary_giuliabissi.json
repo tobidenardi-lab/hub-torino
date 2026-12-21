@@ -1642,5 +1642,17 @@
   "tmdb": 12477,
   "url": "https://letterboxd.com/giuliabissi/film/grave-of-the-fireflies/",
   "review": ""
+ },
+ "letterboxd-watch-1641476715": {
+  "guid": "letterboxd-watch-1641476715",
+  "title": "Avengers: Doomsday",
+  "year": 2026,
+  "rating": 3.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-20",
+  "tmdb": 1003596,
+  "url": "https://letterboxd.com/giuliabissi/film/avengers-doomsday/",
+  "review": ""
  }
 }

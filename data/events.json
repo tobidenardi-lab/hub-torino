@@ -22,17 +22,6 @@
   "source": "CAMERA - mostre"
  },
  {
-  "title": "Foto album da Aurora e Barriera",
-  "venue": "Bagni Pubblici di via Agliè, CAMERA, Dorado",
-  "start": "2026-09-25",
-  "end": null,
-  "kind": "mostra",
-  "tag": "fotografia",
-  "desc": "",
-  "url": "https://camera.to/mostre/foto-album-da-aurora-e-barriera/",
-  "source": "CAMERA - mostre"
- },
- {
   "title": "Paolo Roversi",
   "venue": "CAMERA",
   "start": "2027-02-18",
@@ -41,6 +30,17 @@
   "tag": "fotografia",
   "desc": "",
   "url": "https://camera.to/mostre/paolo-roversi/",
+  "source": "CAMERA - mostre"
+ },
+ {
+  "title": "Foto album da Aurora e Barriera",
+  "venue": "Bagni Pubblici di via Agliè, CAMERA, Dorado",
+  "start": "2026-09-25",
+  "end": null,
+  "kind": "mostra",
+  "tag": "fotografia",
+  "desc": "",
+  "url": "https://camera.to/mostre/foto-album-da-aurora-e-barriera/",
   "source": "CAMERA - mostre"
  },
  {
@@ -79,12 +79,12 @@
  {
   "title": "Effetto VR!",
   "venue": "Il Cinema in Virtual Reality",
-  "start": "2026-12-22",
-  "end": "2026-12-22",
+  "start": "2026-12-23",
+  "end": "2026-12-23",
   "kind": "evento",
   "tag": "cinema",
   "desc": "",
-  "url": "https://www.museocinema.it/it/attivita/salita-piedi-della-cupola-visita-autonoma-accompagnata-0",
+  "url": "https://www.museocinema.it/it/attivita/laboratorio-di-effetti-speciali",
   "source": "Museo Nazionale del Cinema"
  },
  {
@@ -121,17 +121,6 @@
   "source": "Turismo Torino"
  },
  {
-  "title": "Giorgio De Chirico",
-  "venue": "Torino",
-  "start": "2026-11-14",
-  "end": "2026-12-20",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/giorgio-de-chirico",
-  "source": "Turismo Torino"
- },
- {
   "title": "Cesana Torinese ospita \"Clean Alp, l'archeologia che non ti aspetti\"",
   "venue": "Torino",
   "start": "2026-12-19",
@@ -154,17 +143,6 @@
   "source": "Turismo Torino"
  },
  {
-  "title": "Gabriele Basilico: paesaggio industriale Olivetti",
-  "venue": "Torino",
-  "start": "2026-11-05",
-  "end": "2026-12-31",
-  "kind": "mostra",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/gabriele-basilico-paesaggio-industriale-olivetti",
-  "source": "Turismo Torino"
- },
- {
   "title": "Sotto18+ Film Festival 2026",
   "venue": "Torino",
   "start": "2026-11-16",
@@ -176,6 +154,17 @@
   "source": "Turismo Torino"
  },
  {
+  "title": "Irama in Concerto 2026",
+  "venue": "Torino",
+  "start": "2026-12-21",
+  "end": "2026-12-21",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/irama-in-concerto-2026",
+  "source": "Turismo Torino"
+ },
+ {
   "title": "Saetta McQueen al Museo",
   "venue": "Torino",
   "start": "2026-09-10",
@@ -184,17 +173,6 @@
   "tag": "cinema",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/saetta-mc-queen-al-museo",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Banksy. Street is the Museum",
-  "venue": "Torino",
-  "start": "2026-10-22",
-  "end": "2027-01-31",
-  "kind": "mostra",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/banksy-street-is-the-museum",
   "source": "Turismo Torino"
  },
  {
@@ -250,6 +228,28 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/di-padre-in-figlio-l-universo-grafico-di-giambattista-e-giandomenico-tiepolo",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Luci d'Artista",
+  "venue": "Torino",
+  "start": "2026-10-23",
+  "end": "2027-01-10",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/luci-dartista",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Cabinet d’artiste Cipriano Cei",
+  "venue": "Torino",
+  "start": "2026-12-12",
+  "end": "2027-04-04",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/cabinet-d-artiste-cipriano-cei",
   "source": "Turismo Torino"
  },
  {

@@ -1738,5 +1738,17 @@
   "tmdb": 1003596,
   "url": "https://letterboxd.com/dedecxz/film/avengers-doomsday/",
   "review": ""
+ },
+ "letterboxd-watch-1642893113": {
+  "guid": "letterboxd-watch-1642893113",
+  "title": "Project Hail Mary",
+  "year": 2026,
+  "rating": 4.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-20",
+  "tmdb": 687163,
+  "url": "https://letterboxd.com/dedecxz/film/project-hail-mary/",
+  "review": ""
  }
 }
