@@ -1786,5 +1786,17 @@
   "tmdb": 41630,
   "url": "https://letterboxd.com/ceciliabsqdr/film/no-strings-attached/",
   "review": ""
+ },
+ "letterboxd-watch-1644221185": {
+  "guid": "letterboxd-watch-1644221185",
+  "title": "Point Break",
+  "year": 1991,
+  "rating": 4.0,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-20",
+  "tmdb": 1089,
+  "url": "https://letterboxd.com/ceciliabsqdr/film/point-break/",
+  "review": ""
  }
 }

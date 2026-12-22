@@ -44,17 +44,6 @@
   "source": "CAMERA - mostre"
  },
  {
-  "title": "Letizia Battaglia. Sempre in cerca di vita",
-  "venue": "CAMERA",
-  "start": "2027-01-14",
-  "end": "2027-01-14",
-  "kind": "conferenza",
-  "tag": "fotografia",
-  "desc": "",
-  "url": "https://camera.to/incontri/letizia-battaglia-sempre-in-cerca-di-vita/",
-  "source": "CAMERA - incontri"
- },
- {
   "title": "Letizia Battaglia. «Mi prendo il mondo ovunque sia»",
   "venue": "CAMERA",
   "start": "2027-01-21",
@@ -79,8 +68,8 @@
  {
   "title": "Effetto VR!",
   "venue": "Il Cinema in Virtual Reality",
-  "start": "2026-12-23",
-  "end": "2026-12-23",
+  "start": "2026-12-24",
+  "end": "2026-12-24",
   "kind": "evento",
   "tag": "cinema",
   "desc": "",
@@ -143,25 +132,14 @@
   "source": "Turismo Torino"
  },
  {
-  "title": "Sotto18+ Film Festival 2026",
+  "title": "Gabriele Basilico: paesaggio industriale Olivetti",
   "venue": "Torino",
-  "start": "2026-11-16",
-  "end": "2026-12-21",
-  "kind": "evento",
-  "tag": "cinema",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/sotto18-film-festival-2026",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Irama in Concerto 2026",
-  "venue": "Torino",
-  "start": "2026-12-21",
-  "end": "2026-12-21",
-  "kind": "evento",
+  "start": "2026-11-05",
+  "end": "2026-12-31",
+  "kind": "mostra",
   "tag": "arte",
   "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/irama-in-concerto-2026",
+  "url": "https://turismotorino.org/it/visita/eventi/gabriele-basilico-paesaggio-industriale-olivetti",
   "source": "Turismo Torino"
  },
  {
@@ -176,6 +154,17 @@
   "source": "Turismo Torino"
  },
  {
+  "title": "Banksy. Street is the Museum",
+  "venue": "Torino",
+  "start": "2026-10-22",
+  "end": "2027-01-31",
+  "kind": "mostra",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/banksy-street-is-the-museum",
+  "source": "Turismo Torino"
+ },
+ {
   "title": "La nuova stagione del Teatro Sociale 2026-2027",
   "venue": "Torino",
   "start": "2026-11-21",
@@ -184,17 +173,6 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/la-nuova-stagione-del-teatro-sociale-2026-2027",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Yayoi Kusama. Infinity Mirrored Room",
-  "venue": "Torino",
-  "start": "2026-10-31",
-  "end": "2027-02-25",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/yayoi-kusama-infinity-mirrored-room",
   "source": "Turismo Torino"
  },
  {
@@ -250,6 +228,17 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/cabinet-d-artiste-cipriano-cei",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Narrazioni urbane. Il suono di Torino e dintorni",
+  "venue": "Torino",
+  "start": "2026-12-22",
+  "end": "2026-12-22",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/narrazioni-urbane-il-suono-di-torino-e-dintorni",
   "source": "Turismo Torino"
  },
  {

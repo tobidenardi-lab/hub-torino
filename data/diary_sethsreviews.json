@@ -1962,7 +1962,7 @@
   "rating": null,
   "like": true,
   "rewatch": false,
-  "watched": "2026-12-21",
+  "watched": "2026-12-20",
   "tmdb": 1483525,
   "url": "https://letterboxd.com/sethsreviews/film/possible-love/",
   "review": "So much thematic DNA shared with\nYou Can See Everything\n, as everyone else has mentioned before me: complications behind the lens and the ethics of ongoing observation. Despite the clear formal differences. The performances are excellent. Deeply ironic that it’s on the worlds largest streaming platform."
@@ -1978,5 +1978,29 @@
   "tmdb": 99861,
   "url": "https://letterboxd.com/sethsreviews/film/avengers-age-of-ultron/",
   "review": "I'll concede that my long-standing disdain for this one was unjustified; it's actually pretty good. Though maybe\nDoomsday\nis swaying my view slightly, not difficult for an avengers film to look good in comparison."
+ },
+ "letterboxd-review-1644089227": {
+  "guid": "letterboxd-review-1644089227",
+  "title": "Your Mother Your Mother Your Mother",
+  "year": 2026,
+  "rating": 4.5,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-21",
+  "tmdb": 1437396,
+  "url": "https://letterboxd.com/sethsreviews/film/your-mother-your-mother-your-mother/",
+  "review": "Far more restrained than I imagined coming in - best in its quieter moments when Mahershala Ali’s character is given time to sit and reflect, impossible not to feel something during every one of his vulnerable close-ups. a magnetic performance, one of the best this year. In many respects, it's obviously a spiritual companion to Jarmusch's\nGhostdog\n(I think Tariq himself has actually said that too), with its emphasis on rules and rituals in the face of violent conflict. I love how it plays with the price of revenge, operating with the code of an eye for an eye when so committed to faith and family. Navigates each moment so well, and the result is something truly poetic rather than one stuffed with simply zippy action beats. Loved it."
+ },
+ "letterboxd-review-1643965277": {
+  "guid": "letterboxd-review-1643965277",
+  "title": "Thunderbolts*",
+  "year": 2025,
+  "rating": 3.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-21",
+  "tmdb": 986056,
+  "url": "https://letterboxd.com/sethsreviews/film/thunderbolts/",
+  "review": "Heroes who directly save civilians."
  }
 }
