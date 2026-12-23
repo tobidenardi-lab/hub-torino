@@ -1750,5 +1750,17 @@
   "tmdb": 687163,
   "url": "https://letterboxd.com/dedecxz/film/project-hail-mary/",
   "review": ""
+ },
+ "letterboxd-watch-1647285259": {
+  "guid": "letterboxd-watch-1647285259",
+  "title": "Dune: Part Three",
+  "year": 2026,
+  "rating": 4.5,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-22",
+  "tmdb": 1170608,
+  "url": "https://letterboxd.com/dedecxz/film/dune-part-three/",
+  "review": ""
  }
 }

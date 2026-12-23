@@ -2470,5 +2470,29 @@
   "tmdb": 335984,
   "url": "https://letterboxd.com/georgecarmi/film/blade-runner-2049/",
   "review": "pain in my heart carry burdens full of struggle."
+ },
+ "letterboxd-review-1647824897": {
+  "guid": "letterboxd-review-1647824897",
+  "title": "TIMBERLAKE",
+  "year": 2026,
+  "rating": null,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-22",
+  "tmdb": null,
+  "url": "https://letterboxd.com/georgecarmi/film/timberlake/",
+  "review": "alright, man. this was not it."
+ },
+ "letterboxd-review-1647716768": {
+  "guid": "letterboxd-review-1647716768",
+  "title": "Avengers: Doomsday",
+  "year": 2026,
+  "rating": 1.5,
+  "like": false,
+  "rewatch": true,
+  "watched": "2026-12-22",
+  "tmdb": 1003596,
+  "url": "https://letterboxd.com/georgecarmi/film/avengers-doomsday/1/",
+  "review": "we need to nuke this franchise (complimentary)."
  }
 }

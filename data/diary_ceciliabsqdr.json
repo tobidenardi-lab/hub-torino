@@ -1767,7 +1767,7 @@
   "guid": "letterboxd-watch-1632244640",
   "title": "Don't Say Good Luck",
   "year": 2026,
-  "rating": 2.5,
+  "rating": 1.5,
   "like": false,
   "rewatch": false,
   "watched": "2026-12-14",
@@ -1798,5 +1798,17 @@
   "tmdb": 1089,
   "url": "https://letterboxd.com/ceciliabsqdr/film/point-break/",
   "review": ""
+ },
+ "letterboxd-review-1648089564": {
+  "guid": "letterboxd-review-1648089564",
+  "title": "Avengers: Doomsday",
+  "year": 2026,
+  "rating": 3.5,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-22",
+  "tmdb": 1003596,
+  "url": "https://letterboxd.com/ceciliabsqdr/film/avengers-doomsday/",
+  "review": "This review may contain spoilers.\n\nHo iniziato a vedere i film della Marvel nel 2019, e sapete chi ho scelto come mio preferito x sempre? Thor…ORA CHIEDETEMI COME STO?!? Come faccio ora senza di lui non lo so😭💔\n\nComunque film pieno di plot twists di cui non mi aspettavo minimamente (TIPO IL FINALE?? WTH); a me sinceramente è piaciuto e mi era mancato vedere tutti (o quasi) gli Avengers insieme."
  }
 }

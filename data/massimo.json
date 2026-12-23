@@ -1,73 +1,7 @@
 {
  "shows": [
   {
-   "date": "2026-12-15",
-   "times": [
-    "15:30"
-   ],
-   "title": "I Swear",
-   "director": "K. Jones",
-   "year": 2025,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-15",
-   "times": [
-    "18:00"
-   ],
-   "title": "Dio non guarda l’orologio",
-   "director": "L. Cantore",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-15",
-   "times": [
-    "20:30"
-   ],
-   "title": "Jurassic World",
-   "director": "C. Trevorrow",
-   "year": 2015,
-   "room": null,
-   "note": "Il film è introdotto da Glen McIntosh"
-  },
-  {
-   "date": "2026-12-16",
-   "times": [
-    "15:30"
-   ],
-   "title": "I Swear",
-   "director": "K. Jones",
-   "year": 2025,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-16",
-   "times": [
-    "18:00"
-   ],
-   "title": "Blade Runner",
-   "director": "R. Scott",
-   "year": 1982,
-   "room": null,
-   "note": "Il film è introdotto da Giaime Alonge, Silvio Alovisio, Giovanna Maina, Sabrina Negri, Bruno Surace, Paola Valentini"
-  },
-  {
-   "date": "2026-12-16",
-   "times": [
-    "20:30"
-   ],
-   "title": "Sottodiciotto Film Festival & Campus",
-   "director": "",
-   "year": null,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-17",
+   "date": "2026-12-23",
    "times": [
     "15:30",
     "18:00",
@@ -80,19 +14,7 @@
    "note": ""
   },
   {
-   "date": "2026-12-18",
-   "times": [
-    "15:30",
-    "20:30"
-   ],
-   "title": "Nella gioia e nel dolore",
-   "director": "F. Ozpetek",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-18",
+   "date": "2026-12-23",
    "times": [
     "15:30",
     "18:00",
@@ -105,53 +27,7 @@
    "note": ""
   },
   {
-   "date": "2026-12-15",
-   "times": [
-    "16:00",
-    "18:00"
-   ],
-   "title": "Il fuoco che ti porti dentro",
-   "director": "E. De Angelis",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-15",
-   "times": [
-    "20:30"
-   ],
-   "title": "Controvento",
-   "director": "F. Conti e M. Bosco",
-   "year": 2026,
-   "room": null,
-   "note": "Al termine incontro coi registi e Sea Watch Italia"
-  },
-  {
-   "date": "2026-12-16",
-   "times": [
-    "16:00",
-    "20:30"
-   ],
-   "title": "Il fuoco che ti porti dentro",
-   "director": "E. De Angelis",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-16",
-   "times": [
-    "18:00"
-   ],
-   "title": "Sottodiciotto Film Festival & Campus",
-   "director": "",
-   "year": null,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "times": [
     "16:00"
    ],
@@ -162,7 +38,7 @@
    "note": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "times": [
     "18:15",
     "20:30"
@@ -174,101 +50,25 @@
    "note": ""
   },
   {
-   "date": "2026-12-15",
-   "times": [
-    "15:00"
-   ],
-   "title": "Il Casanova di federico Fellini",
-   "director": "F. Fellini",
-   "year": 1976,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-15",
-   "times": [
-    "18:00"
-   ],
-   "title": "L’Agnese va a morire",
-   "director": "G. Montaldo",
-   "year": 1976,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-15",
-   "times": [
-    "20:30"
-   ],
-   "title": "Il postino suona sempre due volte",
-   "director": "B. Rafelson",
-   "year": 1981,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "times": [
     "15:30"
    ],
-   "title": "Todo modo",
-   "director": "E. Petri",
-   "year": 1976,
+   "title": "I Swear",
+   "director": "K. Jones",
+   "year": 2025,
    "room": null,
    "note": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "times": [
-    "18:00"
-   ],
-   "title": "Il postino suona sempre due volte",
-   "director": "B. Rafelson",
-   "year": 1981,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-16",
-   "times": [
-    "21:00"
-   ],
-   "title": "Cha fine ha fatto Baby Jane?",
-   "director": "R. Aldrich",
-   "year": 1962,
-   "room": null,
-   "note": "Il film è introdotto da Stefania Pandolfo"
-  },
-  {
-   "date": "2026-12-22",
-   "times": [
-    "16:00"
-   ],
-   "title": "Pesciolino",
-   "director": "J. Hamman e S. Scrimgeour",
-   "year": 2024,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-22",
-   "times": [
-    "18:00"
-   ],
-   "title": "Susanna!",
-   "director": "H. Hawks",
-   "year": 1938,
-   "room": null,
-   "note": "Il film è introdotto da Giaime Alonge"
-  },
-  {
-   "date": "2026-12-22",
-   "times": [
+    "18:00",
     "20:30"
    ],
-   "title": "Sul sentiero dei mostri",
-   "director": "H. Roach",
-   "year": 1940,
+   "title": "I Swear",
+   "director": "K. Jones",
+   "year": 2025,
    "room": null,
    "note": ""
   },
@@ -308,13 +108,13 @@
   {
    "date": "2026-12-24",
    "times": [
-    "16:00",
+    "15:15",
     "18:00",
     "20:30"
    ],
-   "title": "Prima visione",
-   "director": "",
-   "year": null,
+   "title": "Minotaur",
+   "director": "A. Zvjagincev",
+   "year": 2026,
    "room": null,
    "note": ""
   },
@@ -335,9 +135,9 @@
     "18:00",
     "20:30"
    ],
-   "title": "Prima visione",
-   "director": "",
-   "year": null,
+   "title": "Minotaur",
+   "director": "A. Zvjagincev",
+   "year": 2026,
    "room": null,
    "note": ""
   },
@@ -355,12 +155,12 @@
   {
    "date": "2026-12-26",
    "times": [
-    "18:00",
-    "20:30"
+    "18:15",
+    "20:45"
    ],
-   "title": "Prima visione",
-   "director": "",
-   "year": null,
+   "title": "Minotaur",
+   "director": "A. Zvjagincev",
+   "year": 2026,
    "room": null,
    "note": ""
   },
@@ -381,9 +181,9 @@
     "18:00",
     "20:30"
    ],
-   "title": "Prima visione",
-   "director": "",
-   "year": null,
+   "title": "Minotaur",
+   "director": "A. Zvjagincev",
+   "year": 2026,
    "room": null,
    "note": ""
   },
@@ -404,9 +204,9 @@
     "18:00",
     "20:30"
    ],
-   "title": "Prima visione",
-   "director": "",
-   "year": null,
+   "title": "Minotaur",
+   "director": "A. Zvjagincev",
+   "year": 2026,
    "room": null,
    "note": ""
   },
@@ -424,12 +224,12 @@
   {
    "date": "2026-12-29",
    "times": [
-    "18:30",
-    "20:30"
+    "18:15",
+    "20:45"
    ],
-   "title": "Prima visione",
-   "director": "",
-   "year": null,
+   "title": "Minotaur",
+   "director": "A. Zvjagincev",
+   "year": 2026,
    "room": null,
    "note": ""
   },

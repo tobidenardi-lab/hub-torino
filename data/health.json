@@ -1,79 +1,79 @@
 {
  "mymovies_cinema": {
   "ok": true,
-  "count": 63,
+  "count": 64,
   "note": "",
-  "checked": "2026-12-22 11:57 UTC",
-  "last_ok": "2026-12-22"
+  "checked": "2026-12-23 11:44 UTC",
+  "last_ok": "2026-12-23"
  },
  "massimo_calendario": {
   "ok": true,
-  "count": 55,
+  "count": 37,
   "note": "",
-  "checked": "2026-12-22 11:57 UTC",
-  "last_ok": "2026-12-22"
+  "checked": "2026-12-23 11:44 UTC",
+  "last_ok": "2026-12-23"
  },
  "letterboxd_seguiti": {
   "ok": false,
   "count": 24,
   "note": "HTTP 403 su https://letterboxd.com/tobi_2117/following/",
-  "checked": "2026-12-22 11:57 UTC",
+  "checked": "2026-12-23 11:44 UTC",
   "last_ok": "2026-12-14"
  },
  "letterboxd_diari": {
   "ok": true,
   "count": 25,
   "note": "",
-  "checked": "2026-12-22 11:58 UTC",
-  "last_ok": "2026-12-22"
+  "checked": "2026-12-23 11:45 UTC",
+  "last_ok": "2026-12-23"
  },
  "letterboxd_watchlist": {
   "ok": true,
-  "count": 169,
+  "count": 171,
   "note": "",
-  "checked": "2026-12-22 11:58 UTC",
-  "last_ok": "2026-12-22"
+  "checked": "2026-12-23 11:45 UTC",
+  "last_ok": "2026-12-23"
  },
  "eventi: Museo Nazionale del Cinema": {
   "ok": true,
-  "count": 7,
+  "count": 8,
   "note": "",
-  "checked": "2026-12-22 11:58 UTC",
-  "last_ok": "2026-12-22"
+  "checked": "2026-12-23 11:45 UTC",
+  "last_ok": "2026-12-23"
  },
  "letterboxd_storico": {
   "ok": true,
   "count": 5,
   "note": "0 film importati oggi; completi 5/25; Letterboxd ha rifiutato richieste, riprovo domani",
-  "checked": "2026-12-22 11:58 UTC",
-  "last_ok": "2026-12-22"
+  "checked": "2026-12-23 11:45 UTC",
+  "last_ok": "2026-12-23"
  },
  "eventi: arte.it": {
   "ok": false,
   "count": 0,
-  "note": "nessun evento riconosciuto. 72635 byte; titolo: Mostre d'arte - Torino - Eventi d'arte - Esposizio; link totali: 103; link mostra/evento: 30",
-  "checked": "2026-12-22 11:58 UTC",
+  "note": "nessun evento riconosciuto. 72239 byte; titolo: Mostre d'arte - Torino - Eventi d'arte - Esposizio; link totali: 103; link mostra/evento: 30",
+  "checked": "2026-12-23 11:45 UTC",
   "last_ok": "2026-10-20"
  },
  "eventi: CAMERA - mostre": {
   "ok": true,
   "count": 4,
   "note": "",
-  "checked": "2026-12-22 11:58 UTC",
-  "last_ok": "2026-12-22"
+  "checked": "2026-12-23 11:45 UTC",
+  "last_ok": "2026-12-23"
  },
  "eventi: Turismo Torino": {
   "ok": true,
   "count": 15,
   "note": "",
-  "checked": "2026-12-22 11:58 UTC",
-  "last_ok": "2026-12-22"
+  "checked": "2026-12-23 11:45 UTC",
+  "last_ok": "2026-12-23"
  },
  "eventi: CAMERA - incontri": {
   "ok": true,
   "count": 2,
   "note": "",
-  "checked": "2026-12-22 11:58 UTC",
-  "last_ok": "2026-12-22"
+  "checked": "2026-12-23 11:45 UTC",
+  "last_ok": "2026-12-23"
  }
 }
