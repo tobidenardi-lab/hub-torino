@@ -1630,5 +1630,17 @@
   "tmdb": 13223,
   "url": "https://letterboxd.com/camillocueto/film/gran-torino/",
   "review": ""
+ },
+ "letterboxd-watch-1650505590": {
+  "guid": "letterboxd-watch-1650505590",
+  "title": "Avengers: Doomsday",
+  "year": 2026,
+  "rating": 4.0,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-23",
+  "tmdb": 1003596,
+  "url": "https://letterboxd.com/camillocueto/film/avengers-doomsday/",
+  "review": ""
  }
 }

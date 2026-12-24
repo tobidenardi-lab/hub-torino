@@ -2494,5 +2494,17 @@
   "tmdb": 1003596,
   "url": "https://letterboxd.com/georgecarmi/film/avengers-doomsday/1/",
   "review": "we need to nuke this franchise (complimentary)."
+ },
+ "letterboxd-review-1650187120": {
+  "guid": "letterboxd-review-1650187120",
+  "title": "The Godfather Part II",
+  "year": 1974,
+  "rating": 5.0,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-23",
+  "tmdb": 240,
+  "url": "https://letterboxd.com/georgecarmi/film/the-godfather-part-ii/",
+  "review": "lord, have mercy."
  }
 }

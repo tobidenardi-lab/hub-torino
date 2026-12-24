@@ -66,10 +66,10 @@
   "source": "CAMERA - incontri"
  },
  {
-  "title": "Effetto VR!",
-  "venue": "Il Cinema in Virtual Reality",
-  "start": "2026-12-25",
-  "end": "2026-12-25",
+  "title": "I segreti della Mole",
+  "venue": "Visita piccoli gruppi",
+  "start": "2026-12-26",
+  "end": "2026-12-26",
   "kind": "evento",
   "tag": "cinema",
   "desc": "",
@@ -101,8 +101,8 @@
  {
   "title": "Il villaggio di Natale a Torino 2026/2027",
   "venue": "Torino",
-  "start": "2026-12-04",
-  "end": "2027-01-06",
+  "start": "2026-12-24",
+  "end": "2026-12-24",
   "kind": "evento",
   "tag": "arte",
   "desc": "",
@@ -118,17 +118,6 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/mostra-clean-alp-l-archeologia-che-non-ti-aspetti",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Jingle Quartet. Concerto per l'accensione dell'albero di Natale",
-  "venue": "Torino",
-  "start": "2026-12-08",
-  "end": "2026-12-30",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/jingle-quartet-concerto-per-l-accensione-dell-albero-di-natale",
   "source": "Turismo Torino"
  },
  {
@@ -187,6 +176,17 @@
   "source": "Turismo Torino"
  },
  {
+  "title": "Still image. Fotografie di Jessica Lange",
+  "venue": "Torino",
+  "start": "2026-12-24",
+  "end": "2026-12-24",
+  "kind": "evento",
+  "tag": "fotografia",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/still-image-fotografie-di-jessica-lange",
+  "source": "Turismo Torino"
+ },
+ {
   "title": "Teatro Colosseo Stagione 2026/2027",
   "venue": "Torino",
   "start": "2026-10-03",
@@ -200,8 +200,8 @@
  {
   "title": "Di padre in figlio. L'universo grafico di Giambattista e Giandomenico Tiepolo",
   "venue": "Torino",
-  "start": "2026-12-23",
-  "end": "2026-12-23",
+  "start": "2026-12-24",
+  "end": "2026-12-24",
   "kind": "evento",
   "tag": "arte",
   "desc": "",
