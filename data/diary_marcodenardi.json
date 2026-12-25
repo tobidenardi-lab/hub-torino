@@ -1503,5 +1503,17 @@
   "tmdb": 833408,
   "url": "https://letterboxd.com/marcodenardi/film/the-tale-of-king-crab/",
   "review": ""
+ },
+ "letterboxd-watch-1651186722": {
+  "guid": "letterboxd-watch-1651186722",
+  "title": "The Dog Stars",
+  "year": 2026,
+  "rating": 4.0,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-24",
+  "tmdb": 1384216,
+  "url": "https://letterboxd.com/marcodenardi/film/the-dog-stars/",
+  "review": ""
  }
 }

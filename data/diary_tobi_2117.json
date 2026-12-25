@@ -1750,5 +1750,41 @@
   "tmdb": 1170608,
   "url": "https://letterboxd.com/tobi_2117/film/dune-part-three/2/",
   "review": ""
+ },
+ "letterboxd-watch-1651031031": {
+  "guid": "letterboxd-watch-1651031031",
+  "title": "Arrival",
+  "year": 2016,
+  "rating": 4.5,
+  "like": true,
+  "rewatch": true,
+  "watched": "2026-12-24",
+  "tmdb": 329865,
+  "url": "https://letterboxd.com/tobi_2117/film/arrival-2016/",
+  "review": ""
+ },
+ "letterboxd-watch-1651030629": {
+  "guid": "letterboxd-watch-1651030629",
+  "title": "Dune: Part Two",
+  "year": 2024,
+  "rating": 5.0,
+  "like": true,
+  "rewatch": true,
+  "watched": "2026-12-24",
+  "tmdb": 693134,
+  "url": "https://letterboxd.com/tobi_2117/film/dune-part-two/",
+  "review": ""
+ },
+ "letterboxd-watch-1651030081": {
+  "guid": "letterboxd-watch-1651030081",
+  "title": "Sinners",
+  "year": 2025,
+  "rating": 4.0,
+  "like": true,
+  "rewatch": true,
+  "watched": "2026-12-24",
+  "tmdb": 1233413,
+  "url": "https://letterboxd.com/tobi_2117/film/sinners-2025/1/",
+  "review": ""
  }
 }

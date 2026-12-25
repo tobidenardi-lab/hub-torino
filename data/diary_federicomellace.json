@@ -1215,12 +1215,24 @@
   "guid": "letterboxd-watch-1649507475",
   "title": "The Further Mis-Adventures of Cliff Booth",
   "year": 2026,
-  "rating": 3.0,
+  "rating": 3.5,
   "like": false,
   "rewatch": false,
   "watched": "2026-12-23",
   "tmdb": 1457866,
   "url": "https://letterboxd.com/federicomellace/film/the-further-mis-adventures-of-cliff-booth/",
+  "review": ""
+ },
+ "letterboxd-watch-1650747815": {
+  "guid": "letterboxd-watch-1650747815",
+  "title": "Heart of the Beast",
+  "year": 2026,
+  "rating": 3.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-24",
+  "tmdb": 1263337,
+  "url": "https://letterboxd.com/federicomellace/film/heart-of-the-beast-2026/",
   "review": ""
  }
 }

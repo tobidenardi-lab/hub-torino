@@ -68,12 +68,12 @@
  {
   "title": "I segreti della Mole",
   "venue": "Visita piccoli gruppi",
-  "start": "2026-12-26",
-  "end": "2026-12-26",
+  "start": "2026-12-27",
+  "end": "2026-12-27",
   "kind": "evento",
   "tag": "cinema",
   "desc": "",
-  "url": "https://www.museocinema.it/it/attivita/winter-magic-laboratorio-effetti-speciali",
+  "url": "https://www.museocinema.it/it/attivita/trex-vs-trex-da-fossili-icone-del-cinema",
   "source": "Museo Nazionale del Cinema"
  },
  {
@@ -101,8 +101,8 @@
  {
   "title": "Il villaggio di Natale a Torino 2026/2027",
   "venue": "Torino",
-  "start": "2026-12-24",
-  "end": "2026-12-24",
+  "start": "2026-12-25",
+  "end": "2026-12-25",
   "kind": "evento",
   "tag": "arte",
   "desc": "",
@@ -167,8 +167,8 @@
  {
   "title": "Yayoi Kusama. Infinity Mirrored Room",
   "venue": "Torino",
-  "start": "2026-10-31",
-  "end": "2027-02-25",
+  "start": "2026-12-25",
+  "end": "2026-12-25",
   "kind": "evento",
   "tag": "arte",
   "desc": "",
@@ -178,8 +178,8 @@
  {
   "title": "Still image. Fotografie di Jessica Lange",
   "venue": "Torino",
-  "start": "2026-12-24",
-  "end": "2026-12-24",
+  "start": "2026-12-25",
+  "end": "2026-12-25",
   "kind": "evento",
   "tag": "fotografia",
   "desc": "",
@@ -200,8 +200,8 @@
  {
   "title": "Di padre in figlio. L'universo grafico di Giambattista e Giandomenico Tiepolo",
   "venue": "Torino",
-  "start": "2026-12-24",
-  "end": "2026-12-24",
+  "start": "2026-12-25",
+  "end": "2026-12-25",
   "kind": "evento",
   "tag": "arte",
   "desc": "",
@@ -231,14 +231,14 @@
   "source": "Turismo Torino"
  },
  {
-  "title": "Straordinaria mostra di Presepi a Prarostino",
+  "title": "Ulisse, da Claudio Monteverdi",
   "venue": "Torino",
-  "start": "2026-12-08",
-  "end": "2027-01-06",
-  "kind": "mostra",
+  "start": "2026-12-25",
+  "end": "2026-12-25",
+  "kind": "evento",
   "tag": "arte",
   "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/straordinaria-mostra-di-presepi-a-prarostino",
+  "url": "https://turismotorino.org/it/visita/eventi/ulisse-da-claudio-monteverdi",
   "source": "Turismo Torino"
  },
  {
