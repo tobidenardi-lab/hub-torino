@@ -1,13 +1,52 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "showings": [
+  {
+   "title": "Il Fuoco Che Ti Porti Dentro",
+   "year": 2026,
+   "slug": "il-fuoco-che-ti-porti-dentro",
+   "times": [
+    {
+     "t": "18:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Baretti",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "year": 2026,
+   "slug": "wild-horse-nine",
+   "times": [
+    {
+     "t": "21:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Baretti",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Il Gatto Col Cappello",
+   "year": 2026,
+   "slug": "il-gatto-col-cappello",
+   "times": [
+    {
+     "t": "15:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Baretti",
+   "date": "2026-12-26"
+  },
   {
    "title": "Dune - Parte Tre",
    "year": 2026,
    "slug": "dune-parte-tre",
    "times": [
     {
-     "t": "17:30",
+     "t": "15:30",
      "vo": true
     },
     {
@@ -16,7 +55,50 @@
     }
    ],
    "cinema": "Centrale",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
+  },
+  {
+   "title": "I Swear - È Più Forte Di Me",
+   "year": 2025,
+   "slug": "i-swear",
+   "times": [
+    {
+     "t": "18:20",
+     "vo": true
+    }
+   ],
+   "cinema": "Centrale",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Dio Ride",
+   "year": 2026,
+   "slug": "dio-ride",
+   "times": [
+    {
+     "t": "18:00",
+     "vo": false
+    },
+    {
+     "t": "21:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Agnelli",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Il Gatto Col Cappello",
+   "year": 2026,
+   "slug": "il-gatto-col-cappello",
+   "times": [
+    {
+     "t": "15:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Agnelli",
+   "date": "2026-12-26"
   },
   {
    "title": "La Venere Elettrica",
@@ -24,20 +106,29 @@
    "slug": "la-venere-elettrica",
    "times": [
     {
-     "t": "15:45",
+     "t": "15:30",
      "vo": false
     },
     {
-     "t": "18:15",
-     "vo": false
-    },
-    {
-     "t": "20:45",
+     "t": "18:00",
      "vo": false
     }
    ],
    "cinema": "Classico",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
+  },
+  {
+   "title": "La Bola Negra",
+   "year": 2026,
+   "slug": "la-bola-negra",
+   "times": [
+    {
+     "t": "21:00",
+     "vo": true
+    }
+   ],
+   "cinema": "Classico",
+   "date": "2026-12-26"
   },
   {
    "title": "Salute!",
@@ -62,7 +153,7 @@
     }
    ],
    "cinema": "Due Giardini",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Dune - Parte Tre",
@@ -83,7 +174,7 @@
     }
    ],
    "cinema": "Due Giardini",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Avengers - Doomsday",
@@ -104,32 +195,7 @@
     }
    ],
    "cinema": "Eliseo",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Succederà Questa Notte",
-   "year": 2026,
-   "slug": "succedera-questa-notte",
-   "times": [
-    {
-     "t": "15:30",
-     "vo": false
-    },
-    {
-     "t": "17:30",
-     "vo": false
-    },
-    {
-     "t": "19:30",
-     "vo": false
-    },
-    {
-     "t": "21:30",
-     "vo": false
-    }
-   ],
-   "cinema": "Eliseo",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
@@ -150,7 +216,45 @@
     }
    ],
    "cinema": "Eliseo",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Succederà Questa Notte",
+   "year": 2026,
+   "slug": "succedera-questa-notte",
+   "times": [
+    {
+     "t": "15:30",
+     "vo": false
+    },
+    {
+     "t": "17:30",
+     "vo": false
+    },
+    {
+     "t": "19:30",
+     "vo": false
+    },
+    {
+     "t": "21:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Eliseo",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "È Andata Così",
+   "year": 2026,
+   "slug": "e-andata-cosi",
+   "times": [
+    {
+     "t": "18:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Esedra",
+   "date": "2026-12-26"
   },
   {
    "title": "Wild Horse Nine",
@@ -163,7 +267,7 @@
     }
    ],
    "cinema": "Esedra",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Dio Ride",
@@ -171,12 +275,12 @@
    "slug": "dio-ride",
    "times": [
     {
-     "t": "18:00",
+     "t": "16:00",
      "vo": false
     }
    ],
    "cinema": "Esedra",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Dune - Parte Tre",
@@ -197,7 +301,28 @@
     }
    ],
    "cinema": "Fratelli Marx",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Nella Gioia E Nel Dolore",
+   "year": 2026,
+   "slug": "nella-gioia-e-nel-dolore",
+   "times": [
+    {
+     "t": "16:00",
+     "vo": false
+    },
+    {
+     "t": "18:40",
+     "vo": false
+    },
+    {
+     "t": "21:15",
+     "vo": false
+    }
+   ],
+   "cinema": "Fratelli Marx",
+   "date": "2026-12-26"
   },
   {
    "title": "Succederà Questa Notte",
@@ -222,28 +347,7 @@
     }
    ],
    "cinema": "Fratelli Marx",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Nella Gioia E Nel Dolore",
-   "year": 2026,
-   "slug": "nella-gioia-e-nel-dolore",
-   "times": [
-    {
-     "t": "16:00",
-     "vo": false
-    },
-    {
-     "t": "18:40",
-     "vo": false
-    },
-    {
-     "t": "21:15",
-     "vo": false
-    }
-   ],
-   "cinema": "Fratelli Marx",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Dune - Parte Tre",
@@ -260,7 +364,7 @@
     }
    ],
    "cinema": "Greenwich Village",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Club Kid",
@@ -270,14 +374,10 @@
     {
      "t": "18:30",
      "vo": false
-    },
-    {
-     "t": "21:30",
-     "vo": true
     }
    ],
    "cinema": "Greenwich Village",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Il Corsetto",
@@ -294,7 +394,7 @@
     }
    ],
    "cinema": "Greenwich Village",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "L'Essere Amato",
@@ -315,7 +415,7 @@
     }
    ],
    "cinema": "Greenwich Village",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Fjord",
@@ -328,7 +428,20 @@
     }
    ],
    "cinema": "Greenwich Village",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
+  },
+  {
+   "title": "La Bola Negra",
+   "year": 2026,
+   "slug": "la-bola-negra",
+   "times": [
+    {
+     "t": "21:15",
+     "vo": true
+    }
+   ],
+   "cinema": "Greenwich Village",
+   "date": "2026-12-26"
   },
   {
    "title": "Wild Horse Nine",
@@ -340,12 +453,12 @@
      "vo": false
     },
     {
-     "t": "21:00",
+     "t": "21:30",
      "vo": false
     }
    ],
    "cinema": "Greenwich Village",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Calle Malaga",
@@ -358,7 +471,7 @@
     }
    ],
    "cinema": "Greenwich Village",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Salute!",
@@ -383,7 +496,7 @@
     }
    ],
    "cinema": "Ideal Cityplex",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Jumanji - Open World",
@@ -404,7 +517,7 @@
     }
    ],
    "cinema": "Ideal Cityplex",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Dune - Parte Tre",
@@ -425,7 +538,7 @@
     }
    ],
    "cinema": "Ideal Cityplex",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Avengers - Doomsday",
@@ -446,7 +559,7 @@
     }
    ],
    "cinema": "Ideal Cityplex",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
@@ -467,7 +580,7 @@
     }
    ],
    "cinema": "Ideal Cityplex",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Salute!",
@@ -475,86 +588,40 @@
    "slug": "salute",
    "times": [
     {
-     "t": "14:10",
+     "t": "15:40",
      "vo": false
     },
     {
-     "t": "16:30",
+     "t": "19:30",
      "vo": false
     },
     {
-     "t": "20:50",
+     "t": "22:30",
      "vo": false
     }
    ],
    "cinema": "Massaua Cityplex",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
-   "title": "Jumanji - Open World",
+   "title": "Bentornati Al Sud",
    "year": 2026,
-   "slug": "jumanji-open-world",
+   "slug": "bentornati-al-sud",
    "times": [
     {
-     "t": "14:15",
+     "t": "10:45",
      "vo": false
     },
     {
-     "t": "17:10",
+     "t": "14:00",
      "vo": false
     },
     {
-     "t": "19:45",
+     "t": "17:30",
      "vo": false
     },
     {
-     "t": "22:35",
-     "vo": false
-    }
-   ],
-   "cinema": "Massaua Cityplex",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Dune - Parte Tre",
-   "year": 2026,
-   "slug": "dune-parte-tre",
-   "times": [
-    {
-     "t": "14:25",
-     "vo": false
-    },
-    {
-     "t": "17:10",
-     "vo": false
-    },
-    {
-     "t": "21:40",
-     "vo": false
-    }
-   ],
-   "cinema": "Massaua Cityplex",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Avengers - Doomsday",
-   "year": 2026,
-   "slug": "avengers-doomsday",
-   "times": [
-    {
-     "t": "14:20",
-     "vo": false
-    },
-    {
-     "t": "16:00",
-     "vo": false
-    },
-    {
-     "t": "18:25",
-     "vo": false
-    },
-    {
-     "t": "21:15",
+     "t": "20:30",
      "vo": false
     },
     {
@@ -563,7 +630,86 @@
     }
    ],
    "cinema": "Massaua Cityplex",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Jumanji - Open World",
+   "year": 2026,
+   "slug": "jumanji-open-world",
+   "times": [
+    {
+     "t": "10:45",
+     "vo": false
+    },
+    {
+     "t": "15:40",
+     "vo": false
+    },
+    {
+     "t": "17:40",
+     "vo": false
+    },
+    {
+     "t": "20:05",
+     "vo": false
+    },
+    {
+     "t": "22:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Massaua Cityplex",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Dune - Parte Tre",
+   "year": 2026,
+   "slug": "dune-parte-tre",
+   "times": [
+    {
+     "t": "10:30",
+     "vo": false
+    },
+    {
+     "t": "14:50",
+     "vo": false
+    },
+    {
+     "t": "16:50",
+     "vo": false
+    },
+    {
+     "t": "21:40",
+     "vo": false
+    }
+   ],
+   "cinema": "Massaua Cityplex",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Avengers - Doomsday",
+   "year": 2026,
+   "slug": "avengers-doomsday",
+   "times": [
+    {
+     "t": "10:30",
+     "vo": false
+    },
+    {
+     "t": "16:00",
+     "vo": false
+    },
+    {
+     "t": "18:50",
+     "vo": false
+    },
+    {
+     "t": "21:20",
+     "vo": false
+    }
+   ],
+   "cinema": "Massaua Cityplex",
+   "date": "2026-12-26"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
@@ -571,20 +717,20 @@
    "slug": "nella-gioia-e-nel-dolore",
    "times": [
     {
-     "t": "14:00",
+     "t": "14:20",
      "vo": false
     },
     {
-     "t": "18:20",
+     "t": "18:05",
      "vo": false
     },
     {
-     "t": "20:00",
+     "t": "19:40",
      "vo": false
     }
    ],
    "cinema": "Massaua Cityplex",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "La Notte Delle Fragole",
@@ -597,7 +743,24 @@
     }
    ],
    "cinema": "Massaua Cityplex",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Hexe - Il Regno Delle Streghe",
+   "year": 2026,
+   "slug": "hexe-il-regno-delle-streghe",
+   "times": [
+    {
+     "t": "10:45",
+     "vo": false
+    },
+    {
+     "t": "13:40",
+     "vo": false
+    }
+   ],
+   "cinema": "Massaua Cityplex",
+   "date": "2026-12-26"
   },
   {
    "title": "I Swear - È Più Forte Di Me",
@@ -618,7 +781,7 @@
     }
    ],
    "cinema": "Massimo (MNC)",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
@@ -639,20 +802,7 @@
     }
    ],
    "cinema": "Massimo (MNC)",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Il Viaggio Di Arlo",
-   "year": 2015,
-   "slug": "thegooddinosaur",
-   "times": [
-    {
-     "t": "16:00",
-     "vo": false
-    }
-   ],
-   "cinema": "Massimo (MNC)",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Minotaur",
@@ -660,22 +810,39 @@
    "slug": "minotaur",
    "times": [
     {
-     "t": "18:00",
+     "t": "18:15",
      "vo": true
     },
     {
-     "t": "20:30",
+     "t": "20:45",
      "vo": true
     }
    ],
    "cinema": "Massimo (MNC)",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Doraemon The Movie: Nobita's New Dinosaur",
+   "year": 2020,
+   "slug": "doraemon-the-movie-nobitas-new-dinosaur",
+   "times": [
+    {
+     "t": "16:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Massimo (MNC)",
+   "date": "2026-12-26"
   },
   {
    "title": "Dune - Parte Tre",
    "year": 2026,
    "slug": "dune-parte-tre",
    "times": [
+    {
+     "t": "15:15",
+     "vo": false
+    },
     {
      "t": "18:30",
      "vo": false
@@ -686,13 +853,17 @@
     }
    ],
    "cinema": "Movie Planet Lux",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Avengers - Doomsday",
    "year": 2026,
    "slug": "avengers-doomsday",
    "times": [
+    {
+     "t": "14:45",
+     "vo": false
+    },
     {
      "t": "18:00",
      "vo": false
@@ -703,7 +874,7 @@
     }
    ],
    "cinema": "Movie Planet Lux",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
@@ -724,7 +895,7 @@
     }
    ],
    "cinema": "Movie Planet Lux",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "I Swear - È Più Forte Di Me",
@@ -745,32 +916,7 @@
     }
    ],
    "cinema": "Nazionale",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Succederà Questa Notte",
-   "year": 2026,
-   "slug": "succedera-questa-notte",
-   "times": [
-    {
-     "t": "15:30",
-     "vo": false
-    },
-    {
-     "t": "17:30",
-     "vo": false
-    },
-    {
-     "t": "19:30",
-     "vo": false
-    },
-    {
-     "t": "21:30",
-     "vo": false
-    }
-   ],
-   "cinema": "Nazionale",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
@@ -795,7 +941,32 @@
     }
    ],
    "cinema": "Nazionale",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Succederà Questa Notte",
+   "year": 2026,
+   "slug": "succedera-questa-notte",
+   "times": [
+    {
+     "t": "15:30",
+     "vo": false
+    },
+    {
+     "t": "17:30",
+     "vo": false
+    },
+    {
+     "t": "19:30",
+     "vo": false
+    },
+    {
+     "t": "21:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Nazionale",
+   "date": "2026-12-26"
   },
   {
    "title": "Wild Horse Nine",
@@ -812,7 +983,7 @@
     }
    ],
    "cinema": "Nazionale",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Salute!",
@@ -820,6 +991,10 @@
    "slug": "salute",
    "times": [
     {
+     "t": "15:30",
+     "vo": false
+    },
+    {
      "t": "17:40",
      "vo": false
     },
@@ -833,7 +1008,7 @@
     }
    ],
    "cinema": "Reposi",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Bentornati Al Sud",
@@ -841,6 +1016,10 @@
    "slug": "bentornati-al-sud",
    "times": [
     {
+     "t": "15:30",
+     "vo": false
+    },
+    {
      "t": "17:40",
      "vo": false
     },
@@ -854,13 +1033,17 @@
     }
    ],
    "cinema": "Reposi",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Jumanji - Open World",
    "year": 2026,
    "slug": "jumanji-open-world",
    "times": [
+    {
+     "t": "15:25",
+     "vo": false
+    },
     {
      "t": "19:45",
      "vo": false
@@ -871,13 +1054,17 @@
     }
    ],
    "cinema": "Reposi",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Avengers - Doomsday",
    "year": 2026,
    "slug": "avengers-doomsday",
    "times": [
+    {
+     "t": "15:30",
+     "vo": false
+    },
     {
      "t": "18:30",
      "vo": false
@@ -888,13 +1075,17 @@
     }
    ],
    "cinema": "Reposi",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
    "year": 2026,
    "slug": "nella-gioia-e-nel-dolore",
    "times": [
+    {
+     "t": "15:30",
+     "vo": false
+    },
     {
      "t": "18:15",
      "vo": false
@@ -905,7 +1096,7 @@
     }
    ],
    "cinema": "Reposi",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Hexe - Il Regno Delle Streghe",
@@ -918,7 +1109,7 @@
     }
    ],
    "cinema": "Reposi",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Salute!",
@@ -943,7 +1134,7 @@
     }
    ],
    "cinema": "Romano",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Il Caso Marie-Claire",
@@ -960,7 +1151,7 @@
     }
    ],
    "cinema": "Romano",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Un Talento Per Il Crimine",
@@ -981,7 +1172,7 @@
     }
    ],
    "cinema": "Romano",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Fjord",
@@ -998,7 +1189,20 @@
     }
    ],
    "cinema": "Romano",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Dio Ride",
+   "year": 2026,
+   "slug": "dio-ride",
+   "times": [
+    {
+     "t": "21:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Teatro Monterosa",
+   "date": "2026-12-26"
   },
   {
    "title": "Salute!",
@@ -1019,7 +1223,7 @@
     }
    ],
    "cinema": "The Space Torino",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Bentornati Al Sud",
@@ -1027,7 +1231,7 @@
    "slug": "bentornati-al-sud",
    "times": [
     {
-     "t": "11:00",
+     "t": "12:20",
      "vo": false
     },
     {
@@ -1044,10 +1248,6 @@
     },
     {
      "t": "18:00",
-     "vo": false
-    },
-    {
-     "t": "18:30",
      "vo": false
     },
     {
@@ -1068,7 +1268,7 @@
     }
    ],
    "cinema": "The Space Torino",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Jumanji - Open World",
@@ -1076,7 +1276,7 @@
    "slug": "jumanji-open-world",
    "times": [
     {
-     "t": "11:00",
+     "t": "10:45",
      "vo": false
     },
     {
@@ -1101,7 +1301,7 @@
     }
    ],
    "cinema": "The Space Torino",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Dune - Parte Tre",
@@ -1109,11 +1309,11 @@
    "slug": "dune-parte-tre",
    "times": [
     {
-     "t": "11:30",
+     "t": "11:55",
      "vo": false
     },
     {
-     "t": "17:40",
+     "t": "17:45",
      "vo": false
     },
     {
@@ -1122,7 +1322,7 @@
     }
    ],
    "cinema": "The Space Torino",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Avengers - Doomsday",
@@ -1130,11 +1330,11 @@
    "slug": "avengers-doomsday",
    "times": [
     {
-     "t": "11:00",
+     "t": "10:15",
      "vo": false
     },
     {
-     "t": "11:50",
+     "t": "11:00",
      "vo": false
     },
     {
@@ -1154,6 +1354,10 @@
      "vo": false
     },
     {
+     "t": "18:25",
+     "vo": false
+    },
+    {
      "t": "21:00",
      "vo": false
     },
@@ -1167,7 +1371,7 @@
     }
    ],
    "cinema": "The Space Torino",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
@@ -1188,7 +1392,7 @@
     }
    ],
    "cinema": "The Space Torino",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Hexe - Il Regno Delle Streghe",
@@ -1196,12 +1400,12 @@
    "slug": "hexe-il-regno-delle-streghe",
    "times": [
     {
-     "t": "11:00",
+     "t": "10:40",
      "vo": false
     }
    ],
    "cinema": "The Space Torino",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Il Re Dei Re - La Più Grande Storia Mai Raccontata",
@@ -1209,12 +1413,12 @@
    "slug": "il-re-dei-re-la-piu-grande-storia-mai-raccontata",
    "times": [
     {
-     "t": "11:00",
+     "t": "10:25",
      "vo": false
     }
    ],
    "cinema": "The Space Torino",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Salute!",
@@ -1222,7 +1426,15 @@
    "slug": "salute",
    "times": [
     {
-     "t": "14:50",
+     "t": "10:15",
+     "vo": false
+    },
+    {
+     "t": "14:05",
+     "vo": false
+    },
+    {
+     "t": "16:50",
      "vo": false
     },
     {
@@ -1235,7 +1447,7 @@
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Bentornati Al Sud",
@@ -1243,7 +1455,15 @@
    "slug": "bentornati-al-sud",
    "times": [
     {
-     "t": "14:30",
+     "t": "10:30",
+     "vo": false
+    },
+    {
+     "t": "13:20",
+     "vo": false
+    },
+    {
+     "t": "14:20",
      "vo": false
     },
     {
@@ -1251,7 +1471,7 @@
      "vo": false
     },
     {
-     "t": "17:30",
+     "t": "17:00",
      "vo": false
     },
     {
@@ -1259,15 +1479,11 @@
      "vo": false
     },
     {
-     "t": "19:30",
-     "vo": false
-    },
-    {
      "t": "20:00",
      "vo": false
     },
     {
-     "t": "21:40",
+     "t": "21:30",
      "vo": false
     },
     {
@@ -1280,7 +1496,7 @@
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Jumanji - Open World",
@@ -1288,15 +1504,15 @@
    "slug": "jumanji-open-world",
    "times": [
     {
-     "t": "13:30",
+     "t": "10:50",
+     "vo": false
+    },
+    {
+     "t": "11:15",
      "vo": true
     },
     {
      "t": "14:00",
-     "vo": false
-    },
-    {
-     "t": "16:00",
      "vo": false
     },
     {
@@ -1317,7 +1533,7 @@
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Dune - Parte Tre",
@@ -1325,24 +1541,32 @@
    "slug": "dune-parte-tre",
    "times": [
     {
-     "t": "14:10",
+     "t": "10:10",
      "vo": true
+    },
+    {
+     "t": "11:00",
+     "vo": false
+    },
+    {
+     "t": "14:40",
+     "vo": false
     },
     {
      "t": "15:20",
      "vo": false
     },
     {
-     "t": "18:40",
+     "t": "18:20",
      "vo": false
     },
     {
-     "t": "22:30",
+     "t": "21:50",
      "vo": false
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Avengers - Doomsday",
@@ -1350,19 +1574,43 @@
    "slug": "avengers-doomsday",
    "times": [
     {
-     "t": "14:15",
+     "t": "09:40",
      "vo": false
     },
     {
-     "t": "15:10",
+     "t": "10:20",
      "vo": true
+    },
+    {
+     "t": "11:30",
+     "vo": false
+    },
+    {
+     "t": "13:30",
+     "vo": false
+    },
+    {
+     "t": "14:10",
+     "vo": false
+    },
+    {
+     "t": "15:00",
+     "vo": false
+    },
+    {
+     "t": "16:00",
+     "vo": false
     },
     {
      "t": "17:20",
      "vo": false
     },
     {
-     "t": "18:00",
+     "t": "18:30",
+     "vo": false
+    },
+    {
+     "t": "19:30",
      "vo": false
     },
     {
@@ -1376,10 +1624,14 @@
     {
      "t": "22:20",
      "vo": false
+    },
+    {
+     "t": "22:50",
+     "vo": false
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
@@ -1387,7 +1639,11 @@
    "slug": "nella-gioia-e-nel-dolore",
    "times": [
     {
-     "t": "14:20",
+     "t": "10:40",
+     "vo": false
+    },
+    {
+     "t": "14:30",
      "vo": false
     },
     {
@@ -1395,12 +1651,12 @@
      "vo": false
     },
     {
-     "t": "21:30",
+     "t": "20:50",
      "vo": false
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   {
    "title": "Hexe - Il Regno Delle Streghe",
@@ -1408,12 +1664,25 @@
    "slug": "hexe-il-regno-delle-streghe",
    "times": [
     {
-     "t": "16:40",
+     "t": "13:10",
      "vo": false
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
+  },
+  {
+   "title": "King",
+   "year": 2026,
+   "slug": "king",
+   "times": [
+    {
+     "t": "10:00",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
+   "date": "2026-12-26"
   }
  ]
 }
