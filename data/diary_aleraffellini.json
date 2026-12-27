@@ -1642,5 +1642,17 @@
   "tmdb": 8587,
   "url": "https://letterboxd.com/aleraffellini/film/the-lion-king/",
   "review": ""
+ },
+ "letterboxd-watch-1655876021": {
+  "guid": "letterboxd-watch-1655876021",
+  "title": "Dune: Part Three",
+  "year": 2026,
+  "rating": 4.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-26",
+  "tmdb": 1170608,
+  "url": "https://letterboxd.com/aleraffellini/film/dune-part-three/",
+  "review": ""
  }
 }

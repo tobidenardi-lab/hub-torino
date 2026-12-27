@@ -2038,5 +2038,17 @@
   "tmdb": 10437,
   "url": "https://letterboxd.com/sethsreviews/film/the-muppet-christmas-carol/1/",
   "review": "Michael Caine. That is all."
+ },
+ "letterboxd-watch-1655868156": {
+  "guid": "letterboxd-watch-1655868156",
+  "title": "Home Alone 2: Lost in New York",
+  "year": 1992,
+  "rating": null,
+  "like": true,
+  "rewatch": true,
+  "watched": "2026-12-25",
+  "tmdb": 772,
+  "url": "https://letterboxd.com/sethsreviews/film/home-alone-2-lost-in-new-york/2/",
+  "review": ""
  }
 }

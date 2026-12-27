@@ -1834,5 +1834,17 @@
   "tmdb": 76338,
   "url": "https://letterboxd.com/ceciliabsqdr/film/thor-the-dark-world/",
   "review": "Thor mi manchi"
+ },
+ "letterboxd-review-1655863542": {
+  "guid": "letterboxd-review-1655863542",
+  "title": "The Avengers",
+  "year": 2012,
+  "rating": null,
+  "like": true,
+  "rewatch": true,
+  "watched": "2026-12-25",
+  "tmdb": 24428,
+  "url": "https://letterboxd.com/ceciliabsqdr/film/the-avengers-2012/",
+  "review": "Mi mancate"
  }
 }

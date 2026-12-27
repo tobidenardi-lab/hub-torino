@@ -2506,5 +2506,17 @@
   "tmdb": 240,
   "url": "https://letterboxd.com/georgecarmi/film/the-godfather-part-ii/",
   "review": "lord, have mercy."
+ },
+ "letterboxd-review-1657654530": {
+  "guid": "letterboxd-review-1657654530",
+  "title": "The Private Life of Sherlock Holmes",
+  "year": 1970,
+  "rating": 3.5,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-26",
+  "tmdb": 5185,
+  "url": "https://letterboxd.com/georgecarmi/film/the-private-life-of-sherlock-holmes/",
+  "review": "chopped editing. charming, though."
  }
 }
