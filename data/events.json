@@ -68,8 +68,8 @@
  {
   "title": "Effetto VR!",
   "venue": "Il Cinema in Virtual Reality",
-  "start": "2026-12-29",
-  "end": "2026-12-29",
+  "start": "2026-12-30",
+  "end": "2026-12-30",
   "kind": "evento",
   "tag": "cinema",
   "desc": "",
@@ -77,14 +77,14 @@
   "source": "Museo Nazionale del Cinema"
  },
  {
-  "title": "\"Un anno in Piemonte\" - Beppe Gandolfo a Cesana T.se 2026",
+  "title": "Amaci. Porte aperte al contemporaneo",
   "venue": "Torino",
-  "start": "2026-12-27",
-  "end": "2026-12-27",
+  "start": "2026-12-28",
+  "end": "2026-12-31",
   "kind": "evento",
   "tag": "arte",
   "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/un-anno-in-piemonte-beppe-gandolfo-a-cesana-t-se-2026",
+  "url": "https://turismotorino.org/it/visita/eventi/amaci-porte-aperte-al-contemporaneo",
   "source": "Turismo Torino"
  },
  {
@@ -134,12 +134,23 @@
  {
   "title": "Sere di Natale alla Reggia 2026",
   "venue": "Torino",
-  "start": "2026-12-26",
-  "end": "2026-12-27",
+  "start": "2026-12-28",
+  "end": "2026-12-30",
   "kind": "evento",
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/sere-di-natale-alla-reggia-2026",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "A Cesana Torinese, Mario Soldati e la Valle di Susa",
+  "venue": "Torino",
+  "start": "2026-12-28",
+  "end": "2026-12-28",
+  "kind": "evento",
+  "tag": "cinema",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/a-cesana-torinese-mario-soldati-e-la-valle-di-susa",
   "source": "Turismo Torino"
  },
  {
@@ -151,17 +162,6 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/mostra-clean-alp-l-archeologia-che-non-ti-aspetti",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Gabriele Basilico: paesaggio industriale Olivetti",
-  "venue": "Torino",
-  "start": "2026-11-05",
-  "end": "2027-04-04",
-  "kind": "mostra",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/gabriele-basilico-paesaggio-industriale-olivetti",
   "source": "Turismo Torino"
  },
  {
@@ -178,9 +178,9 @@
  {
   "title": "Banksy. Street is the Museum",
   "venue": "Torino",
-  "start": "2026-10-22",
-  "end": "2027-01-31",
-  "kind": "mostra",
+  "start": "2026-12-28",
+  "end": "2026-12-28",
+  "kind": "evento",
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/banksy-street-is-the-museum",

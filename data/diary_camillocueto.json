@@ -1642,5 +1642,17 @@
   "tmdb": 1003596,
   "url": "https://letterboxd.com/camillocueto/film/avengers-doomsday/",
   "review": ""
+ },
+ "letterboxd-watch-1659833407": {
+  "guid": "letterboxd-watch-1659833407",
+  "title": "Species",
+  "year": 2026,
+  "rating": 4.5,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-27",
+  "tmdb": 1468846,
+  "url": "https://letterboxd.com/camillocueto/film/species-2026/",
+  "review": ""
  }
 }

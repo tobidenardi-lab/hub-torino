@@ -2518,5 +2518,41 @@
   "tmdb": 5185,
   "url": "https://letterboxd.com/georgecarmi/film/the-private-life-of-sherlock-holmes/",
   "review": "chopped editing. charming, though."
+ },
+ "letterboxd-review-1660605620": {
+  "guid": "letterboxd-review-1660605620",
+  "title": "The Princess Diaries",
+  "year": 2001,
+  "rating": null,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-27",
+  "tmdb": 9880,
+  "url": "https://letterboxd.com/georgecarmi/film/the-princess-diaries/",
+  "review": "julie andrews, my goat."
+ },
+ "letterboxd-review-1660289411": {
+  "guid": "letterboxd-review-1660289411",
+  "title": "Double Indemnity",
+  "year": 1944,
+  "rating": 4.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-27",
+  "tmdb": 996,
+  "url": "https://letterboxd.com/georgecarmi/film/double-indemnity/",
+  "review": "literally met a week ago btw."
+ },
+ "letterboxd-review-1659747102": {
+  "guid": "letterboxd-review-1659747102",
+  "title": "Mary Poppins",
+  "year": 1964,
+  "rating": null,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-27",
+  "tmdb": 433,
+  "url": "https://letterboxd.com/georgecarmi/film/mary-poppins/",
+  "review": "julie andrews, you have charmed me greatly."
  }
 }
