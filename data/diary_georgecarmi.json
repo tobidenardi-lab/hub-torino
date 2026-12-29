@@ -2554,5 +2554,29 @@
   "tmdb": 433,
   "url": "https://letterboxd.com/georgecarmi/film/mary-poppins/",
   "review": "julie andrews, you have charmed me greatly."
+ },
+ "letterboxd-review-1663075104": {
+  "guid": "letterboxd-review-1663075104",
+  "title": "Prisoners",
+  "year": 2013,
+  "rating": 5.0,
+  "like": true,
+  "rewatch": true,
+  "watched": "2026-12-28",
+  "tmdb": 146233,
+  "url": "https://letterboxd.com/georgecarmi/film/prisoners/1/",
+  "review": "all time stuff."
+ },
+ "letterboxd-review-1661936428": {
+  "guid": "letterboxd-review-1661936428",
+  "title": "Vertigo",
+  "year": 1958,
+  "rating": 4.0,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-28",
+  "tmdb": 426,
+  "url": "https://letterboxd.com/georgecarmi/film/vertigo/",
+  "review": "judy sat in her apartment cloaked in that beautiful green lighting might be the best shot in film."
  }
 }

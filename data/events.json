@@ -66,14 +66,14 @@
   "source": "CAMERA - incontri"
  },
  {
-  "title": "Effetto VR!",
-  "venue": "Il Cinema in Virtual Reality",
-  "start": "2026-12-30",
-  "end": "2026-12-30",
+  "title": "I segreti della Mole",
+  "venue": "Visita piccoli gruppi",
+  "start": "2026-12-31",
+  "end": "2026-12-31",
   "kind": "evento",
   "tag": "cinema",
   "desc": "",
-  "url": "https://www.museocinema.it/it/attivita/trex-vs-trex-da-fossili-icone-del-cinema",
+  "url": "https://www.museocinema.it/it/attivita/scopri-il-museo",
   "source": "Museo Nazionale del Cinema"
  },
  {
@@ -143,17 +143,6 @@
   "source": "Turismo Torino"
  },
  {
-  "title": "A Cesana Torinese, Mario Soldati e la Valle di Susa",
-  "venue": "Torino",
-  "start": "2026-12-28",
-  "end": "2026-12-28",
-  "kind": "evento",
-  "tag": "cinema",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/a-cesana-torinese-mario-soldati-e-la-valle-di-susa",
-  "source": "Turismo Torino"
- },
- {
   "title": "Mostra \"Clean Alp, l'archeologia che non ti aspetti\"",
   "venue": "Torino",
   "start": "2026-12-19",
@@ -162,6 +151,17 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/mostra-clean-alp-l-archeologia-che-non-ti-aspetti",
+  "source": "Turismo Torino"
+ },
+ {
+  "title": "Gabriele Basilico: paesaggio industriale Olivetti",
+  "venue": "Torino",
+  "start": "2026-11-05",
+  "end": "2027-04-04",
+  "kind": "mostra",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/gabriele-basilico-paesaggio-industriale-olivetti",
   "source": "Turismo Torino"
  },
  {
@@ -178,9 +178,9 @@
  {
   "title": "Banksy. Street is the Museum",
   "venue": "Torino",
-  "start": "2026-12-28",
-  "end": "2026-12-28",
-  "kind": "evento",
+  "start": "2026-10-22",
+  "end": "2027-01-31",
+  "kind": "mostra",
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/banksy-street-is-the-museum",
@@ -195,17 +195,6 @@
   "tag": "arte",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/la-nuova-stagione-del-teatro-sociale-2026-2027",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Yayoi Kusama. Infinity Mirrored Room",
-  "venue": "Torino",
-  "start": "2026-10-31",
-  "end": "2027-02-25",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/yayoi-kusama-infinity-mirrored-room",
   "source": "Turismo Torino"
  },
  {

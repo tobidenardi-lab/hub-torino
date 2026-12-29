@@ -1654,5 +1654,17 @@
   "tmdb": 1468846,
   "url": "https://letterboxd.com/camillocueto/film/species-2026/",
   "review": ""
+ },
+ "letterboxd-watch-1661615662": {
+  "guid": "letterboxd-watch-1661615662",
+  "title": "Dune: Part Two",
+  "year": 2024,
+  "rating": 4.0,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-28",
+  "tmdb": 693134,
+  "url": "https://letterboxd.com/camillocueto/film/dune-part-two/",
+  "review": ""
  }
 }

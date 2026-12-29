@@ -1,35 +1,24 @@
-mbre 2026</span>
-
-		</div>
-	</div>
-	<div class="menu-wrapper clearfix">
-		<div class="menu-inner-wrapper">
-			<ul class="main-menu">
-				<li class="">
-					<a class="lato-bold" href="/?force_home"><span class="menu-icon-home">&nbsp;</span>Home</a>
-				</li>
-				<li class="">
-					<a class="lato-bold" href="/notizie/" id="link-menu-notizie"><span class="menu-icon-notizie"></span>Notizie</a>
-				</li>
-				<li class="">
-					<a class="lato-bold" href="/guida-arte/" id="link-menu-guide"><span class="menu-icon-guide"></span>Guide</a>
-				</li>
-				<li class="mostre-bg">
-					<a class="lato-bold" href="/calendario-arte/" id="link-menu-mostre"><span class="menu-icon-mostre"></span>Mostre</a>
-				</li>
-				<li class="">
-					<a class="lato-bold" href="/multimedia/"><span class="menu-icon-foto"></span>Foto</a>
-				</li>
-				<li class="">
-					<a class="lato-bold" href="/video/"><span class="menu-icon-video"></span>Video</a>
-				</li>
-				<li class="">
-					<a class="lato-bold" href="/raffaello/"><span class="menu-icon-speciali"></span>Speciali</a>
-				</li>
-				<li class=" no_margin_right">
-					<a class="lato-bold" href="/cerca/"><span class="menu-icon-archivio"></span>Archivio</a>
-				</li>
-			</ul>
+search" name="q" placeholder="Cerca" aria-label="Cerca" autocomplete="off" required />
+					<button type="submit" aria-label="Cerca"></button>
+				</form>
+				<a class="near-link" href="/mostre-vicino-a-me#cerca">Mostre vicino a me</a>
+			</div>
+			<script>
+				(function () {
+					var h = document.querySelector('.header'), b = h.querySelector('.m-btn'), p = document.getElementById('m-panel');
+					var l = h.querySelector('ul.main-menu').cloneNode(true);
+					l.className = 'm-list';
+					l.querySelectorAll('[id]').forEach(function (e) { e.removeAttribute('id'); });
+					p.appendChild(l);
+					h.classList.add('m-js');
+					function set(o) { h.classList.toggle('m-open', o); b.setAttribute('aria-expanded', o); }
+					b.addEventListener('click', function () { set(!h.classList.contains('m-open')); });
+					document.addEventListener('click', function (e) { if (!p.contains(e.target) && !b.contains(e.target)) set(false); });
+					document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && h.classList.contains('m-open')) { set(false); b.focus(); } });
+					window.addEventListener('pageshow', function () { set(false); });	// "back" must not find it open
+				})();
+			</script>
+			<!-- /fresh look -->
 			<div class="right-menu">
 								<div class="cont_src_header">
 					<form name="search_engine" action="/ricerca.php" method="get" id="headsrcform">
@@ -58,7 +47,7 @@ mbre 2026</span>
 								<div class="primary-column mostre">
 					
 											<h2 class="francois-one portal-title">
-							Tutte le <span class="mostre-portal-big">Mostre</span> di Febbraio 2027 a Torino						</h2>
+							Tutte le <span class="mostre-portal-big">Mostre</span> di Marzo 2027 a Torino						</h2>
 						<ul class="event-list">
 							<li class="clearfix">
 	    <a href="/calendario-arte/torino/mostra-correnti-metropolitane-le-acque-di-torino-tra-arte-scienza-e-sostenibilità-105076" class="link_mostre_list">

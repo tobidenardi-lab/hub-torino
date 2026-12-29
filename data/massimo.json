@@ -1,7 +1,19 @@
 {
  "shows": [
   {
-   "date": "2026-12-23",
+   "date": "2026-12-31",
+   "times": [
+    "15:30",
+    "18:00"
+   ],
+   "title": "Nella gioia e nel dolore",
+   "director": "F. Ozpetek",
+   "year": 2026,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-31",
    "times": [
     "15:30",
     "18:00",
@@ -14,43 +26,30 @@
    "note": ""
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-31",
    "times": [
-    "15:30",
+    "15:30"
+   ],
+   "title": "I Swear",
+   "director": "K. Jones",
+   "year": 2025,
+   "room": "Sala 2",
+   "note": ""
+  },
+  {
+   "date": "2026-12-31",
+   "times": [
     "18:00",
     "20:30"
    ],
-   "title": "Nella gioia e nel dolore",
-   "director": "F. Ozpetek",
-   "year": 2026,
-   "room": null,
+   "title": "I Swear",
+   "director": "K. Jones",
+   "year": 2025,
+   "room": "Sala 2",
    "note": ""
   },
   {
-   "date": "2026-12-23",
-   "times": [
-    "16:00"
-   ],
-   "title": "Un talento per il crimine",
-   "director": "A. Corbijn",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-23",
-   "times": [
-    "18:15",
-    "20:30"
-   ],
-   "title": "Un talento per il crimine",
-   "director": "A. Corbijn",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-23",
+   "date": "2026-12-31",
    "times": [
     "15:30"
    ],
@@ -61,7 +60,29 @@
    "note": ""
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-31",
+   "times": [
+    "18:00"
+   ],
+   "title": "I Swear",
+   "director": "K. Jones",
+   "year": 2025,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-31",
+   "times": [
+    "15:30"
+   ],
+   "title": "I Swear",
+   "director": "K. Jones",
+   "year": 2025,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-31",
    "times": [
     "18:00",
     "20:30"
@@ -73,140 +94,58 @@
    "note": ""
   },
   {
-   "date": "2026-12-23",
+   "date": "2027-01-04",
    "times": [
-    "16:00"
+    "15:30"
    ],
-   "title": "Pesciolino",
-   "director": "J. Hamman e S. Scrimgeour",
-   "year": 2024,
+   "title": "I Swear",
+   "director": "K. Jones",
+   "year": 2025,
    "room": null,
    "note": ""
   },
   {
-   "date": "2026-12-23",
+   "date": "2027-01-04",
    "times": [
     "18:00"
    ],
-   "title": "La fine di Oak Street",
-   "director": "D. R. Mitchell",
+   "title": "I Swear",
+   "director": "K. Jones",
+   "year": 2025,
+   "room": null,
+   "note": ""
+  },
+  {
+   "date": "2027-01-04",
+   "times": [
+    "20:30"
+   ],
+   "title": "Cambiare l’acqua ai fiori",
+   "director": "J-P. Jeunet",
    "year": 2026,
    "room": null,
    "note": ""
   },
   {
-   "date": "2026-12-23",
+   "date": "2027-01-04",
    "times": [
-    "20:30"
+    "15:30"
    ],
-   "title": "Un milione",
-   "director": "anni fa D. Chaffey",
-   "year": 1966,
+   "title": "I Swear",
+   "director": "K. Jones",
+   "year": 2025,
    "room": null,
    "note": ""
   },
   {
-   "date": "2026-12-24",
-   "times": [
-    "15:15",
-    "18:00",
-    "20:30"
-   ],
-   "title": "Minotaur",
-   "director": "A. Zvjagincev",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-25",
-   "times": [
-    "16:00"
-   ],
-   "title": "Il viaggio di Arlo",
-   "director": "P. Sohn",
-   "year": 1988,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-25",
+   "date": "2027-01-04",
    "times": [
     "18:00",
     "20:30"
    ],
-   "title": "Minotaur",
-   "director": "A. Zvjagincev",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-26",
-   "times": [
-    "16:00"
-   ],
-   "title": "Doraemon - Il film: Nobita e il nuovo dinosauro",
-   "director": "K. Imai",
-   "year": 2020,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-26",
-   "times": [
-    "18:15",
-    "20:45"
-   ],
-   "title": "Minotaur",
-   "director": "A. Zvjagincev",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-27",
-   "times": [
-    "16:00"
-   ],
-   "title": "Scooby Doo e la leggenda del Fantosauro",
-   "director": "E. Spaulding",
-   "year": 2011,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-27",
-   "times": [
-    "18:00",
-    "20:30"
-   ],
-   "title": "Minotaur",
-   "director": "A. Zvjagincev",
-   "year": 2026,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-28",
-   "times": [
-    "16:00"
-   ],
-   "title": "Toy Story – Il mondo dei giocattoli",
-   "director": "J. Lasseter",
-   "year": 1995,
-   "room": null,
-   "note": ""
-  },
-  {
-   "date": "2026-12-28",
-   "times": [
-    "18:00",
-    "20:30"
-   ],
-   "title": "Minotaur",
-   "director": "A. Zvjagincev",
-   "year": 2026,
+   "title": "I Swear",
+   "director": "K. Jones",
+   "year": 2025,
    "room": null,
    "note": ""
   },
@@ -236,12 +175,12 @@
   {
    "date": "2026-12-30",
    "times": [
-    "18:30",
-    "20:30"
+    "15:15",
+    "18:00"
    ],
-   "title": "Prima visione",
-   "director": "",
-   "year": null,
+   "title": "Minotaur",
+   "director": "A. Zvjagincev",
+   "year": 2026,
    "room": null,
    "note": ""
   },
@@ -272,9 +211,9 @@
    "times": [
     "18:00"
    ],
-   "title": "Prima visione",
-   "director": "",
-   "year": null,
+   "title": "Minotaur",
+   "director": "A. Zvjagincev",
+   "year": 2026,
    "room": null,
    "note": ""
   },
@@ -295,9 +234,9 @@
     "18:00",
     "20:30"
    ],
-   "title": "Prima visione",
-   "director": "",
-   "year": null,
+   "title": "Minotaur",
+   "director": "A. Zvjagincev",
+   "year": 2026,
    "room": null,
    "note": ""
   },
@@ -318,9 +257,9 @@
     "18:00",
     "20:30"
    ],
-   "title": "Prima visione",
-   "director": "",
-   "year": null,
+   "title": "Minotaur",
+   "director": "A. Zvjagincev",
+   "year": 2026,
    "room": null,
    "note": ""
   },
@@ -341,9 +280,9 @@
     "18:00",
     "20:30"
    ],
-   "title": "Prima visione",
-   "director": "",
-   "year": null,
+   "title": "Minotaur",
+   "director": "A. Zvjagincev",
+   "year": 2026,
    "room": null,
    "note": ""
   },
@@ -394,12 +333,12 @@
   {
    "date": "2027-01-05",
    "times": [
-    "18:30",
+    "18:00",
     "20:30"
    ],
-   "title": "Prima visione",
-   "director": "",
-   "year": null,
+   "title": "Minotaur",
+   "director": "A. Zvjagincev",
+   "year": 2026,
    "room": null,
    "note": ""
   },
@@ -417,12 +356,12 @@
   {
    "date": "2027-01-06",
    "times": [
-    "18:30",
+    "18:00",
     "20:30"
    ],
-   "title": "Prima visione",
-   "director": "",
-   "year": null,
+   "title": "Minotaur",
+   "director": "A. Zvjagincev",
+   "year": 2026,
    "room": null,
    "note": ""
   }
