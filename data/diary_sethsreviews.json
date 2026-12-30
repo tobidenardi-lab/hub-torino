@@ -2050,5 +2050,17 @@
   "tmdb": 772,
   "url": "https://letterboxd.com/sethsreviews/film/home-alone-2-lost-in-new-york/2/",
   "review": ""
+ },
+ "letterboxd-review-1664518744": {
+  "guid": "letterboxd-review-1664518744",
+  "title": "Willy Wonka & the Chocolate Factory",
+  "year": 1971,
+  "rating": 5.0,
+  "like": false,
+  "rewatch": true,
+  "watched": "2026-12-27",
+  "tmdb": 252,
+  "url": "https://letterboxd.com/sethsreviews/film/willy-wonka-the-chocolate-factory/4/",
+  "review": "The greatest Christmas film ever made."
  }
 }

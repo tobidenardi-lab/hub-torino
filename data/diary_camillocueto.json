@@ -1666,5 +1666,17 @@
   "tmdb": 693134,
   "url": "https://letterboxd.com/camillocueto/film/dune-part-two/",
   "review": ""
+ },
+ "letterboxd-watch-1664455844": {
+  "guid": "letterboxd-watch-1664455844",
+  "title": "Dune: Part Three",
+  "year": 2026,
+  "rating": 4.5,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-28",
+  "tmdb": 1170608,
+  "url": "https://letterboxd.com/camillocueto/film/dune-part-three/",
+  "review": ""
  }
 }

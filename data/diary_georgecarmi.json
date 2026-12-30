@@ -2578,5 +2578,29 @@
   "tmdb": 426,
   "url": "https://letterboxd.com/georgecarmi/film/vertigo/",
   "review": "judy sat in her apartment cloaked in that beautiful green lighting might be the best shot in film."
+ },
+ "letterboxd-review-1665840066": {
+  "guid": "letterboxd-review-1665840066",
+  "title": "The Cycle",
+  "year": 2026,
+  "rating": 3.5,
+  "like": true,
+  "rewatch": false,
+  "watched": "2026-12-29",
+  "tmdb": 1290418,
+  "url": "https://letterboxd.com/georgecarmi/film/the-cycle-2026-2/",
+  "review": "2000s horror is alive and well."
+ },
+ "letterboxd-review-1664850983": {
+  "guid": "letterboxd-review-1664850983",
+  "title": "The Godfather Part II",
+  "year": 1974,
+  "rating": 5.0,
+  "like": true,
+  "rewatch": true,
+  "watched": "2026-12-29",
+  "tmdb": 240,
+  "url": "https://letterboxd.com/georgecarmi/film/the-godfather-part-ii/1/",
+  "review": "a LOT of hiccups in the long history of the academy awards, but pacino losing that gold statue to art carney for\nharry and tonto\nmight be atop that list of biggest blunders."
  }
 }

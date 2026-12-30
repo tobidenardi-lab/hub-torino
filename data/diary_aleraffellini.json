@@ -1654,5 +1654,17 @@
   "tmdb": 1170608,
   "url": "https://letterboxd.com/aleraffellini/film/dune-part-three/",
   "review": ""
+ },
+ "letterboxd-watch-1665228249": {
+  "guid": "letterboxd-watch-1665228249",
+  "title": "Fjord",
+  "year": 2026,
+  "rating": 4.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2026-12-29",
+  "tmdb": 1401459,
+  "url": "https://letterboxd.com/aleraffellini/film/fjord-2026/",
+  "review": ""
  }
 }
