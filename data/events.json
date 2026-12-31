@@ -66,10 +66,10 @@
   "source": "CAMERA - incontri"
  },
  {
-  "title": "I segreti della Mole",
-  "venue": "Visita piccoli gruppi",
-  "start": "2027-01-01",
-  "end": "2027-01-01",
+  "title": "Effetto VR!",
+  "venue": "Il Cinema in Virtual Reality",
+  "start": "2027-01-02",
+  "end": "2027-01-02",
   "kind": "evento",
   "tag": "cinema",
   "desc": "",
@@ -77,14 +77,14 @@
   "source": "Museo Nazionale del Cinema"
  },
  {
-  "title": "Sauze d'Oulx on fire 2026",
+  "title": "Capodanno a Torino - La prima notte del ’27",
   "venue": "Torino",
-  "start": "2026-12-30",
-  "end": "2026-12-30",
+  "start": "2026-12-31",
+  "end": "2026-12-31",
   "kind": "evento",
   "tag": "arte",
   "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/sauze-d-oulx-on-fire-2026",
+  "url": "https://turismotorino.org/it/visita/eventi/capodanno-a-torino-la-prima-notte-del-27",
   "source": "Turismo Torino"
  },
  {
@@ -121,6 +121,17 @@
   "source": "Turismo Torino"
  },
  {
+  "title": "Grande Capodanno 2027 al Palasport",
+  "venue": "Torino",
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "kind": "evento",
+  "tag": "arte",
+  "desc": "",
+  "url": "https://turismotorino.org/it/visita/eventi/grande-capodanno-2027-al-palasport",
+  "source": "Turismo Torino"
+ },
+ {
   "title": "Mole Antonelliana illuminata per le Feste 2026",
   "venue": "Torino",
   "start": "2026-12-04",
@@ -134,8 +145,8 @@
  {
   "title": "Il villaggio di Natale a Torino 2026/2027",
   "venue": "Torino",
-  "start": "2026-12-04",
-  "end": "2027-01-06",
+  "start": "2026-12-31",
+  "end": "2026-12-31",
   "kind": "evento",
   "tag": "arte",
   "desc": "",
@@ -145,8 +156,8 @@
  {
   "title": "Sere di Natale alla Reggia 2026",
   "venue": "Torino",
-  "start": "2026-12-28",
-  "end": "2026-12-30",
+  "start": "2026-12-31",
+  "end": "2026-12-31",
   "kind": "evento",
   "tag": "arte",
   "desc": "",
@@ -222,23 +233,12 @@
  {
   "title": "Still image. Fotografie di Jessica Lange",
   "venue": "Torino",
-  "start": "2026-12-30",
-  "end": "2026-12-30",
+  "start": "2026-12-31",
+  "end": "2026-12-31",
   "kind": "evento",
   "tag": "fotografia",
   "desc": "",
   "url": "https://turismotorino.org/it/visita/eventi/still-image-fotografie-di-jessica-lange",
-  "source": "Turismo Torino"
- },
- {
-  "title": "Teatro Colosseo Stagione 2026/2027",
-  "venue": "Torino",
-  "start": "2026-10-03",
-  "end": "2027-05-20",
-  "kind": "evento",
-  "tag": "arte",
-  "desc": "",
-  "url": "https://turismotorino.org/it/visita/eventi/teatro-colosseo-stagione-2026-2027",
   "source": "Turismo Torino"
  },
  {
