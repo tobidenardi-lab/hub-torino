@@ -1,6 +1,6 @@
 {
- "generated": "01/01/2027 13:06 UTC",
- "today": "2027-01-01",
+ "generated": "02/01/2027 11:42 UTC",
+ "today": "2027-01-02",
  "title": "Torino Culturale",
  "me": "tobi_2117",
  "friends": [
@@ -183,7 +183,7 @@
    "showings": [
     {
      "cinema": "Ideal Cityplex",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:00",
@@ -198,7 +198,7 @@
     },
     {
      "cinema": "Massaua Cityplex",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "14:30",
@@ -213,7 +213,7 @@
     },
     {
      "cinema": "Reposi",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "17:40",
@@ -224,18 +224,18 @@
     },
     {
      "cinema": "The Space Torino",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
-       "t": "11:10",
+       "t": "11:00",
        "vo": false
       },
       {
-       "t": "13:35",
+       "t": "14:30",
        "vo": false
       },
       {
-       "t": "16:05",
+       "t": "17:00",
        "vo": false
       }
      ],
@@ -243,8 +243,12 @@
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
+      {
+       "t": "10:10",
+       "vo": false
+      },
       {
        "t": "14:00",
        "vo": false
@@ -276,7 +280,7 @@
    "showings": [
     {
      "cinema": "Ideal Cityplex",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:15",
@@ -295,7 +299,7 @@
     },
     {
      "cinema": "Massaua Cityplex",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:00",
@@ -314,7 +318,7 @@
     },
     {
      "cinema": "Movie Planet Lux",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "17:00",
@@ -325,7 +329,7 @@
     },
     {
      "cinema": "Reposi",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:30",
@@ -344,10 +348,14 @@
     },
     {
      "cinema": "The Space Torino",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "11:05",
+       "vo": false
+      },
+      {
+       "t": "13:00",
        "vo": false
       },
       {
@@ -367,8 +375,20 @@
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
+      {
+       "t": "10:50",
+       "vo": false
+      },
+      {
+       "t": "11:30",
+       "vo": true
+      },
+      {
+       "t": "13:00",
+       "vo": false
+      },
       {
        "t": "14:20",
        "vo": false
@@ -378,11 +398,15 @@
        "vo": false
       },
       {
+       "t": "18:30",
+       "vo": false
+      },
+      {
        "t": "20:10",
        "vo": false
       },
       {
-       "t": "21:20",
+       "t": "21:30",
        "vo": false
       },
       {
@@ -515,7 +539,7 @@
    "showings": [
     {
      "cinema": "Due Giardini",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:20",
@@ -538,7 +562,7 @@
     },
     {
      "cinema": "Massaua Cityplex",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "16:15",
@@ -561,7 +585,7 @@
     },
     {
      "cinema": "Reposi",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:30",
@@ -584,14 +608,14 @@
     },
     {
      "cinema": "The Space Torino",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
-       "t": "11:00",
+       "t": "11:50",
        "vo": false
       },
       {
-       "t": "13:40",
+       "t": "13:30",
        "vo": false
       },
       {
@@ -599,7 +623,7 @@
        "vo": false
       },
       {
-       "t": "16:20",
+       "t": "16:30",
        "vo": false
       },
       {
@@ -617,16 +641,28 @@
       {
        "t": "21:40",
        "vo": false
+      },
+      {
+       "t": "22:30",
+       "vo": false
       }
      ],
      "room": null
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
-       "t": "13:50",
+       "t": "10:30",
+       "vo": false
+      },
+      {
+       "t": "11:40",
+       "vo": false
+      },
+      {
+       "t": "13:20",
        "vo": false
       },
       {
@@ -669,46 +705,6 @@
    "lb_url": "https://letterboxd.com/tmdb/1493004/"
   },
   {
-   "title": "Cambiare L'Acqua Ai Fiori",
-   "year": 2026,
-   "slug": "cambiare-lacqua-ai-fiori",
-   "director": "",
-   "showings": [
-    {
-     "cinema": "The Space Torino",
-     "date": "2027-01-01",
-     "times": [
-      {
-       "t": "12:40",
-       "vo": false
-      },
-      {
-       "t": "18:40",
-       "vo": false
-      }
-     ],
-     "room": null
-    },
-    {
-     "cinema": "UCI Lingotto",
-     "date": "2027-01-01",
-     "times": [
-      {
-       "t": "18:30",
-       "vo": false
-      }
-     ],
-     "room": null
-    }
-   ],
-   "notes": [],
-   "tmdb": 1421967,
-   "seen_by": [],
-   "watchlist": false,
-   "i_seen": false,
-   "lb_url": "https://letterboxd.com/tmdb/1421967/"
-  },
-  {
    "title": "Cambiare l’acqua ai fiori",
    "year": 2026,
    "slug": null,
@@ -741,7 +737,7 @@
    "showings": [
     {
      "cinema": "Greenwich Village",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "21:30",
@@ -785,7 +781,7 @@
    "showings": [
     {
      "cinema": "Greenwich Village",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:30",
@@ -824,14 +820,10 @@
    "showings": [
     {
      "cinema": "Centrale",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
-       "t": "18:45",
-       "vo": true
-      },
-      {
-       "t": "21:00",
+       "t": "18:30",
        "vo": true
       }
      ],
@@ -839,7 +831,7 @@
     },
     {
      "cinema": "Classico",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "16:00",
@@ -858,7 +850,7 @@
     },
     {
      "cinema": "Nazionale",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "16:30",
@@ -877,7 +869,7 @@
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "14:15",
@@ -950,10 +942,10 @@
    "showings": [
     {
      "cinema": "Centrale",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
-       "t": "16:00",
+       "t": "20:30",
        "vo": true
       }
      ],
@@ -961,7 +953,7 @@
     },
     {
      "cinema": "Fratelli Marx",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:15",
@@ -980,7 +972,7 @@
     },
     {
      "cinema": "Greenwich Village",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "20:30",
@@ -991,7 +983,7 @@
     },
     {
      "cinema": "Ideal Cityplex",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "18:30",
@@ -1006,7 +998,7 @@
     },
     {
      "cinema": "Massaua Cityplex",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "18:45",
@@ -1017,7 +1009,7 @@
     },
     {
      "cinema": "Movie Planet Lux",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:15",
@@ -1036,10 +1028,10 @@
     },
     {
      "cinema": "The Space Torino",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
-       "t": "12:20",
+       "t": "12:30",
        "vo": false
       },
       {
@@ -1051,10 +1043,14 @@
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
-       "t": "14:30",
+       "t": "10:40",
+       "vo": true
+      },
+      {
+       "t": "14:40",
        "vo": false
       },
       {
@@ -1146,6 +1142,53 @@
    "lb_url": "https://letterboxd.com/tmdb/1170608/"
   },
   {
+   "title": "È Andata Così",
+   "year": 2026,
+   "slug": "e-andata-cosi",
+   "director": "",
+   "showings": [
+    {
+     "cinema": "Baretti",
+     "date": "2027-01-02",
+     "times": [
+      {
+       "t": "15:30",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "Esedra",
+     "date": "2027-01-02",
+     "times": [
+      {
+       "t": "21:15",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "Teatro Monterosa",
+     "date": "2027-01-02",
+     "times": [
+      {
+       "t": "21:00",
+       "vo": false
+      }
+     ],
+     "room": null
+    }
+   ],
+   "notes": [],
+   "tmdb": 1329664,
+   "seen_by": [],
+   "watchlist": false,
+   "i_seen": false,
+   "lb_url": "https://letterboxd.com/tmdb/1329664/"
+  },
+  {
    "title": "L'Essere Amato",
    "year": 2026,
    "slug": "lessere-amato",
@@ -1153,7 +1196,7 @@
    "showings": [
     {
      "cinema": "Greenwich Village",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:45",
@@ -1192,7 +1235,7 @@
    "showings": [
     {
      "cinema": "Romano",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:45",
@@ -1226,6 +1269,42 @@
    "watchlist": false,
    "i_seen": false,
    "lb_url": "https://letterboxd.com/tmdb/1401459/"
+  },
+  {
+   "title": "Il Fuoco Che Ti Porti Dentro",
+   "year": 2026,
+   "slug": "il-fuoco-che-ti-porti-dentro",
+   "director": "",
+   "showings": [
+    {
+     "cinema": "Baretti",
+     "date": "2027-01-02",
+     "times": [
+      {
+       "t": "18:00",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "Esedra",
+     "date": "2027-01-02",
+     "times": [
+      {
+       "t": "16:00",
+       "vo": false
+      }
+     ],
+     "room": null
+    }
+   ],
+   "notes": [],
+   "tmdb": 1632188,
+   "seen_by": [],
+   "watchlist": false,
+   "i_seen": false,
+   "lb_url": "https://letterboxd.com/tmdb/1632188/"
   },
   {
    "title": "Gojira",
@@ -1278,6 +1357,35 @@
    "lb_url": "https://letterboxd.com/tmdb/1679/"
   },
   {
+   "title": "Hexe - Il Regno Delle Streghe",
+   "year": 2026,
+   "slug": "hexe-il-regno-delle-streghe",
+   "director": "",
+   "showings": [
+    {
+     "cinema": "UCI Lingotto",
+     "date": "2027-01-02",
+     "times": [
+      {
+       "t": "10:20",
+       "vo": false
+      },
+      {
+       "t": "13:50",
+       "vo": false
+      }
+     ],
+     "room": null
+    }
+   ],
+   "notes": [],
+   "tmdb": 1538497,
+   "seen_by": [],
+   "watchlist": false,
+   "i_seen": false,
+   "lb_url": "https://letterboxd.com/tmdb/1538497/"
+  },
+  {
    "title": "Jumanji - Open World",
    "year": 2026,
    "slug": "jumanji-open-world",
@@ -1285,14 +1393,14 @@
    "showings": [
     {
      "cinema": "Ideal Cityplex",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:40",
        "vo": false
       },
       {
-       "t": "21:30",
+       "t": "21:40",
        "vo": false
       }
      ],
@@ -1300,7 +1408,7 @@
     },
     {
      "cinema": "Massaua Cityplex",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "16:35",
@@ -1319,7 +1427,7 @@
     },
     {
      "cinema": "Reposi",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:25",
@@ -1334,14 +1442,10 @@
     },
     {
      "cinema": "The Space Torino",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "11:25",
-       "vo": false
-      },
-      {
-       "t": "12:35",
        "vo": false
       },
       {
@@ -1349,11 +1453,11 @@
        "vo": false
       },
       {
-       "t": "18:20",
+       "t": "18:15",
        "vo": false
       },
       {
-       "t": "21:15",
+       "t": "21:10",
        "vo": false
       }
      ],
@@ -1361,10 +1465,10 @@
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
-       "t": "13:40",
+       "t": "11:10",
        "vo": false
       },
       {
@@ -1544,7 +1648,7 @@
    "showings": [
     {
      "cinema": "Eliseo",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "16:00",
@@ -1563,7 +1667,7 @@
     },
     {
      "cinema": "Fratelli Marx",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "16:00",
@@ -1582,7 +1686,7 @@
     },
     {
      "cinema": "Ideal Cityplex",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "14:50",
@@ -1597,7 +1701,7 @@
     },
     {
      "cinema": "Massaua Cityplex",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "14:15",
@@ -1608,7 +1712,7 @@
     },
     {
      "cinema": "Movie Planet Lux",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "16:30",
@@ -1627,7 +1731,7 @@
     },
     {
      "cinema": "Nazionale",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:45",
@@ -1646,7 +1750,7 @@
     },
     {
      "cinema": "Reposi",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "18:15",
@@ -1661,7 +1765,7 @@
     },
     {
      "cinema": "The Space Torino",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "18:50",
@@ -1672,10 +1776,14 @@
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:00",
+       "vo": false
+      },
+      {
+       "t": "20:30",
        "vo": false
       }
      ],
@@ -1798,11 +1906,11 @@
    "director": "",
    "showings": [
     {
-     "cinema": "Agnelli",
-     "date": "2027-01-01",
+     "cinema": "Teatro Monterosa",
+     "date": "2027-01-02",
      "times": [
       {
-       "t": "15:30",
+       "t": "16:00",
        "vo": false
       }
      ],
@@ -1824,7 +1932,7 @@
    "showings": [
     {
      "cinema": "Greenwich Village",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:30",
@@ -1843,14 +1951,14 @@
     },
     {
      "cinema": "Ideal Cityplex",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:00",
        "vo": false
       },
       {
-       "t": "19:00",
+       "t": "19:15",
        "vo": false
       }
      ],
@@ -1858,7 +1966,7 @@
     },
     {
      "cinema": "Massaua Cityplex",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:30",
@@ -1877,7 +1985,7 @@
     },
     {
      "cinema": "Movie Planet Lux",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "14:30",
@@ -1896,7 +2004,7 @@
     },
     {
      "cinema": "Reposi",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:30",
@@ -1915,7 +2023,7 @@
     },
     {
      "cinema": "The Space Torino",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "14:20",
@@ -1926,11 +2034,11 @@
        "vo": false
       },
       {
-       "t": "21:00",
+       "t": "19:30",
        "vo": false
       },
       {
-       "t": "22:00",
+       "t": "21:00",
        "vo": false
       }
      ],
@@ -1938,8 +2046,12 @@
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
+      {
+       "t": "10:00",
+       "vo": false
+      },
       {
        "t": "16:20",
        "vo": false
@@ -1971,7 +2083,7 @@
    "showings": [
     {
      "cinema": "Due Giardini",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:30",
@@ -1994,7 +2106,7 @@
     },
     {
      "cinema": "Eliseo",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:30",
@@ -2017,7 +2129,7 @@
     },
     {
      "cinema": "Ideal Cityplex",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "17:00",
@@ -2036,7 +2148,7 @@
     },
     {
      "cinema": "Massaua Cityplex",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "14:20",
@@ -2055,7 +2167,7 @@
     },
     {
      "cinema": "Reposi",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:35",
@@ -2074,7 +2186,7 @@
     },
     {
      "cinema": "Romano",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:30",
@@ -2097,14 +2209,14 @@
     },
     {
      "cinema": "The Space Torino",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
-       "t": "13:50",
+       "t": "13:15",
        "vo": false
       },
       {
-       "t": "15:50",
+       "t": "15:45",
        "vo": false
       }
      ],
@@ -2112,14 +2224,14 @@
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
-       "t": "17:00",
+       "t": "11:20",
        "vo": false
       },
       {
-       "t": "20:30",
+       "t": "17:00",
        "vo": false
       }
      ],
@@ -2140,15 +2252,11 @@
    "director": "",
    "showings": [
     {
-     "cinema": "Agnelli",
-     "date": "2027-01-01",
+     "cinema": "Teatro Monterosa",
+     "date": "2027-01-02",
      "times": [
       {
-       "t": "18:00",
-       "vo": false
-      },
-      {
-       "t": "21:00",
+       "t": "18:30",
        "vo": false
       }
      ],
@@ -2195,7 +2303,7 @@
    "showings": [
     {
      "cinema": "Eliseo",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:30",
@@ -2218,7 +2326,7 @@
     },
     {
      "cinema": "Fratelli Marx",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:30",
@@ -2241,7 +2349,7 @@
     },
     {
      "cinema": "Nazionale",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:30",
@@ -2386,8 +2494,19 @@
    "director": "",
    "showings": [
     {
+     "cinema": "Centrale",
+     "date": "2027-01-02",
+     "times": [
+      {
+       "t": "16:00",
+       "vo": true
+      }
+     ],
+     "room": null
+    },
+    {
      "cinema": "Nazionale",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "16:00",
@@ -2439,7 +2558,7 @@
    "showings": [
     {
      "cinema": "Romano",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:15",
@@ -2468,7 +2587,7 @@
    "showings": [
     {
      "cinema": "Greenwich Village",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "15:30",
@@ -2501,7 +2620,7 @@
    "showings": [
     {
      "cinema": "Ideal Cityplex",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "19:15",
@@ -2516,7 +2635,7 @@
     },
     {
      "cinema": "Massaua Cityplex",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "19:50",
@@ -2531,14 +2650,14 @@
     },
     {
      "cinema": "The Space Torino",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
-       "t": "11:00",
+       "t": "12:40",
        "vo": false
       },
       {
-       "t": "16:20",
+       "t": "16:10",
        "vo": false
       },
       {
@@ -2558,10 +2677,10 @@
     },
     {
      "cinema": "UCI Lingotto",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
-       "t": "13:30",
+       "t": "11:00",
        "vo": true
       },
       {
@@ -2581,7 +2700,7 @@
        "vo": false
       },
       {
-       "t": "23:20",
+       "t": "23:40",
        "vo": false
       }
      ],
@@ -2621,8 +2740,45 @@
    "director": "",
    "showings": [
     {
+     "cinema": "Agnelli",
+     "date": "2027-01-02",
+     "times": [
+      {
+       "t": "18:00",
+       "vo": false
+      },
+      {
+       "t": "21:00",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "Baretti",
+     "date": "2027-01-02",
+     "times": [
+      {
+       "t": "21:00",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
+     "cinema": "Esedra",
+     "date": "2027-01-02",
+     "times": [
+      {
+       "t": "18:15",
+       "vo": false
+      }
+     ],
+     "room": null
+    },
+    {
      "cinema": "Greenwich Village",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "21:00",
@@ -2633,7 +2789,7 @@
     },
     {
      "cinema": "Romano",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "times": [
       {
        "t": "17:20",
@@ -2807,24 +2963,13 @@
   {
    "title": "I segreti della Mole",
    "venue": "Visita piccoli gruppi",
-   "start": "2027-01-03",
-   "end": "2027-01-03",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
    "kind": "evento",
    "tag": "cinema",
    "desc": "",
    "url": "https://www.museocinema.it/it/attivita/trex-vs-trex-da-fossili-icone-del-cinema",
    "source": "Museo Nazionale del Cinema"
-  },
-  {
-   "title": "Pechino – Parigi – Torino, 120 anni di storia, velocità e innovazione",
-   "venue": "Torino",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "kind": "evento",
-   "tag": "arte",
-   "desc": "",
-   "url": "https://turismotorino.org/it/visita/eventi/pechino-parigi-torino-120-anni-di-storia-velocita-e-innovazione",
-   "source": "Turismo Torino"
   },
   {
    "title": "Tre sguardi – Una sola montagna: storie, incontri e visioni d'alta quota a Sansicario",
@@ -2846,6 +2991,17 @@
    "tag": "arte",
    "desc": "",
    "url": "https://turismotorino.org/it/visita/eventi/pattinaggio-libero-al-pala-ghiaccio-tazzoli",
+   "source": "Turismo Torino"
+  },
+  {
+   "title": "Shen Yun 2027",
+   "venue": "Torino",
+   "start": "2027-01-02",
+   "end": "2027-01-10",
+   "kind": "evento",
+   "tag": "arte",
+   "desc": "",
+   "url": "https://turismotorino.org/it/visita/eventi/shen-yun-2027",
    "source": "Turismo Torino"
   },
   {
@@ -2873,8 +3029,8 @@
   {
    "title": "Sere di Natale alla Reggia 2026",
    "venue": "Torino",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
    "kind": "evento",
    "tag": "arte",
    "desc": "",
@@ -2950,8 +3106,8 @@
   {
    "title": "Still image. Fotografie di Jessica Lange",
    "venue": "Torino",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
+   "start": "2026-10-07",
+   "end": "2027-02-07",
    "kind": "evento",
    "tag": "fotografia",
    "desc": "",
@@ -2972,8 +3128,8 @@
   {
    "title": "Di padre in figlio. L'universo grafico di Giambattista e Giandomenico Tiepolo",
    "venue": "Torino",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
+   "start": "2026-10-15",
+   "end": "2027-01-17",
    "kind": "evento",
    "tag": "arte",
    "desc": "",
@@ -3017,80 +3173,80 @@
  "health": {
   "mymovies_cinema": {
    "ok": true,
-   "count": 81,
+   "count": 89,
    "note": "",
-   "checked": "2027-01-01 13:04 UTC",
-   "last_ok": "2027-01-01"
+   "checked": "2027-01-02 11:41 UTC",
+   "last_ok": "2027-01-02"
   },
   "massimo_calendario": {
    "ok": true,
    "count": 32,
    "note": "",
-   "checked": "2027-01-01 13:04 UTC",
-   "last_ok": "2027-01-01"
+   "checked": "2027-01-02 11:41 UTC",
+   "last_ok": "2027-01-02"
   },
   "letterboxd_seguiti": {
    "ok": false,
    "count": 24,
    "note": "HTTP 403 su https://letterboxd.com/tobi_2117/following/",
-   "checked": "2027-01-01 13:05 UTC",
+   "checked": "2027-01-02 11:41 UTC",
    "last_ok": "2026-12-14"
   },
   "letterboxd_diari": {
    "ok": true,
    "count": 25,
    "note": "",
-   "checked": "2027-01-01 13:05 UTC",
-   "last_ok": "2027-01-01"
+   "checked": "2027-01-02 11:42 UTC",
+   "last_ok": "2027-01-02"
   },
   "letterboxd_watchlist": {
    "ok": true,
    "count": 171,
    "note": "",
-   "checked": "2027-01-01 13:05 UTC",
-   "last_ok": "2027-01-01"
+   "checked": "2027-01-02 11:42 UTC",
+   "last_ok": "2027-01-02"
   },
   "eventi: Museo Nazionale del Cinema": {
    "ok": true,
    "count": 7,
    "note": "",
-   "checked": "2027-01-01 13:06 UTC",
-   "last_ok": "2027-01-01"
+   "checked": "2027-01-02 11:42 UTC",
+   "last_ok": "2027-01-02"
   },
   "letterboxd_storico": {
    "ok": true,
    "count": 5,
    "note": "0 film importati oggi; completi 5/25; Letterboxd ha rifiutato richieste, riprovo domani",
-   "checked": "2027-01-01 13:05 UTC",
-   "last_ok": "2027-01-01"
+   "checked": "2027-01-02 11:42 UTC",
+   "last_ok": "2027-01-02"
   },
   "eventi: arte.it": {
    "ok": false,
    "count": 0,
-   "note": "nessun evento riconosciuto. 73077 byte; titolo: Mostre d'arte - Torino - Eventi d'arte - Esposizio; link totali: 110; link mostra/evento: 29",
-   "checked": "2027-01-01 13:06 UTC",
+   "note": "nessun evento riconosciuto. 73468 byte; titolo: Mostre d'arte - Torino - Eventi d'arte - Esposizio; link totali: 110; link mostra/evento: 29",
+   "checked": "2027-01-02 11:42 UTC",
    "last_ok": "2026-10-20"
   },
   "eventi: CAMERA - mostre": {
    "ok": true,
    "count": 4,
    "note": "",
-   "checked": "2027-01-01 13:06 UTC",
-   "last_ok": "2027-01-01"
+   "checked": "2027-01-02 11:42 UTC",
+   "last_ok": "2027-01-02"
   },
   "eventi: Turismo Torino": {
    "ok": true,
    "count": 15,
    "note": "",
-   "checked": "2027-01-01 13:06 UTC",
-   "last_ok": "2027-01-01"
+   "checked": "2027-01-02 11:42 UTC",
+   "last_ok": "2027-01-02"
   },
   "eventi: CAMERA - incontri": {
    "ok": true,
    "count": 2,
    "note": "",
-   "checked": "2027-01-01 13:06 UTC",
-   "last_ok": "2027-01-01"
+   "checked": "2027-01-02 11:42 UTC",
+   "last_ok": "2027-01-02"
   }
  }
 }

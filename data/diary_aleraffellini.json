@@ -1678,5 +1678,17 @@
   "tmdb": 9919,
   "url": "https://letterboxd.com/aleraffellini/film/how-to-lose-a-guy-in-10-days/",
   "review": ""
+ },
+ "letterboxd-watch-1674100613": {
+  "guid": "letterboxd-watch-1674100613",
+  "title": "Spider-Man: Brand New Day",
+  "year": 2026,
+  "rating": 4.0,
+  "like": false,
+  "rewatch": false,
+  "watched": "2027-01-02",
+  "tmdb": 969681,
+  "url": "https://letterboxd.com/aleraffellini/film/spider-man-brand-new-day/",
+  "review": ""
  }
 }

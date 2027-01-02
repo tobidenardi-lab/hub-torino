@@ -1,22 +1,57 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "showings": [
+  {
+   "title": "È Andata Così",
+   "year": 2026,
+   "slug": "e-andata-cosi",
+   "times": [
+    {
+     "t": "15:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Baretti",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Il Fuoco Che Ti Porti Dentro",
+   "year": 2026,
+   "slug": "il-fuoco-che-ti-porti-dentro",
+   "times": [
+    {
+     "t": "18:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Baretti",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "year": 2026,
+   "slug": "wild-horse-nine",
+   "times": [
+    {
+     "t": "21:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Baretti",
+   "date": "2027-01-02"
+  },
   {
    "title": "The Debut - La Grande Occasione",
    "year": 2026,
    "slug": "the-debut",
    "times": [
     {
-     "t": "18:45",
-     "vo": true
-    },
-    {
-     "t": "21:00",
+     "t": "18:30",
      "vo": true
     }
    ],
    "cinema": "Centrale",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Dune - Parte Tre",
@@ -24,17 +59,30 @@
    "slug": "dune-parte-tre",
    "times": [
     {
+     "t": "20:30",
+     "vo": true
+    }
+   ],
+   "cinema": "Centrale",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "I Swear - È Più Forte Di Me",
+   "year": 2025,
+   "slug": "i-swear",
+   "times": [
+    {
      "t": "16:00",
      "vo": true
     }
    ],
    "cinema": "Centrale",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Se Domani Non Torno",
+   "title": "Wild Horse Nine",
    "year": 2026,
-   "slug": "se-domani-non-torno",
+   "slug": "wild-horse-nine",
    "times": [
     {
      "t": "18:00",
@@ -46,20 +94,7 @@
     }
    ],
    "cinema": "Agnelli",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Il Re Dei Re - La Più Grande Storia Mai Raccontata",
-   "year": 2025,
-   "slug": "il-re-dei-re-la-piu-grande-storia-mai-raccontata",
-   "times": [
-    {
-     "t": "15:30",
-     "vo": false
-    }
-   ],
-   "cinema": "Agnelli",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "The Debut - La Grande Occasione",
@@ -80,7 +115,7 @@
     }
    ],
    "cinema": "Classico",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Salute!",
@@ -105,7 +140,7 @@
     }
    ],
    "cinema": "Due Giardini",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Bentornati Al Sud",
@@ -130,7 +165,7 @@
     }
    ],
    "cinema": "Due Giardini",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Salute!",
@@ -155,7 +190,7 @@
     }
    ],
    "cinema": "Eliseo",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
@@ -176,7 +211,7 @@
     }
    ],
    "cinema": "Eliseo",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Succederà Questa Notte",
@@ -201,7 +236,46 @@
     }
    ],
    "cinema": "Eliseo",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "È Andata Così",
+   "year": 2026,
+   "slug": "e-andata-cosi",
+   "times": [
+    {
+     "t": "21:15",
+     "vo": false
+    }
+   ],
+   "cinema": "Esedra",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Il Fuoco Che Ti Porti Dentro",
+   "year": 2026,
+   "slug": "il-fuoco-che-ti-porti-dentro",
+   "times": [
+    {
+     "t": "16:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Esedra",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "year": 2026,
+   "slug": "wild-horse-nine",
+   "times": [
+    {
+     "t": "18:15",
+     "vo": false
+    }
+   ],
+   "cinema": "Esedra",
+   "date": "2027-01-02"
   },
   {
    "title": "Dune - Parte Tre",
@@ -222,7 +296,7 @@
     }
    ],
    "cinema": "Fratelli Marx",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
@@ -243,7 +317,7 @@
     }
    ],
    "cinema": "Fratelli Marx",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Succederà Questa Notte",
@@ -268,7 +342,7 @@
     }
    ],
    "cinema": "Fratelli Marx",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Rocky Sono Io",
@@ -289,7 +363,7 @@
     }
    ],
    "cinema": "Greenwich Village",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "La Venere Elettrica",
@@ -310,7 +384,7 @@
     }
    ],
    "cinema": "Greenwich Village",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Dune - Parte Tre",
@@ -323,7 +397,7 @@
     }
    ],
    "cinema": "Greenwich Village",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Club Kid",
@@ -336,7 +410,7 @@
     }
    ],
    "cinema": "Greenwich Village",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Il Corsetto",
@@ -353,7 +427,7 @@
     }
    ],
    "cinema": "Greenwich Village",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "L'Essere Amato",
@@ -370,7 +444,7 @@
     }
    ],
    "cinema": "Greenwich Village",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Wild Horse Nine",
@@ -383,7 +457,7 @@
     }
    ],
    "cinema": "Greenwich Village",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Salute!",
@@ -404,24 +478,7 @@
     }
    ],
    "cinema": "Ideal Cityplex",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Rocky Sono Io",
-   "year": 2026,
-   "slug": "rocky-sono-io",
-   "times": [
-    {
-     "t": "15:00",
-     "vo": false
-    },
-    {
-     "t": "19:00",
-     "vo": false
-    }
-   ],
-   "cinema": "Ideal Cityplex",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Werwulf",
@@ -438,7 +495,24 @@
     }
    ],
    "cinema": "Ideal Cityplex",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Rocky Sono Io",
+   "year": 2026,
+   "slug": "rocky-sono-io",
+   "times": [
+    {
+     "t": "15:00",
+     "vo": false
+    },
+    {
+     "t": "19:15",
+     "vo": false
+    }
+   ],
+   "cinema": "Ideal Cityplex",
+   "date": "2027-01-02"
   },
   {
    "title": "Angry Birds 3 - Terremoto In Famiglia",
@@ -455,7 +529,7 @@
     }
    ],
    "cinema": "Ideal Cityplex",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Jumanji - Open World",
@@ -467,12 +541,12 @@
      "vo": false
     },
     {
-     "t": "21:30",
+     "t": "21:40",
      "vo": false
     }
    ],
    "cinema": "Ideal Cityplex",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Dune - Parte Tre",
@@ -489,7 +563,7 @@
     }
    ],
    "cinema": "Ideal Cityplex",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Avengers - Doomsday",
@@ -510,7 +584,7 @@
     }
    ],
    "cinema": "Ideal Cityplex",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
@@ -527,7 +601,7 @@
     }
    ],
    "cinema": "Ideal Cityplex",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Salute!",
@@ -548,7 +622,24 @@
     }
    ],
    "cinema": "Massaua Cityplex",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Werwulf",
+   "year": 2026,
+   "slug": "werwulf",
+   "times": [
+    {
+     "t": "19:50",
+     "vo": false
+    },
+    {
+     "t": "22:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Massaua Cityplex",
+   "date": "2027-01-02"
   },
   {
    "title": "Rocky Sono Io",
@@ -569,24 +660,7 @@
     }
    ],
    "cinema": "Massaua Cityplex",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Werwulf",
-   "year": 2026,
-   "slug": "werwulf",
-   "times": [
-    {
-     "t": "19:50",
-     "vo": false
-    },
-    {
-     "t": "22:30",
-     "vo": false
-    }
-   ],
-   "cinema": "Massaua Cityplex",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Angry Birds 3 - Terremoto In Famiglia",
@@ -603,7 +677,7 @@
     }
    ],
    "cinema": "Massaua Cityplex",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Bentornati Al Sud",
@@ -628,7 +702,7 @@
     }
    ],
    "cinema": "Massaua Cityplex",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Jumanji - Open World",
@@ -649,7 +723,7 @@
     }
    ],
    "cinema": "Massaua Cityplex",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Dune - Parte Tre",
@@ -662,7 +736,7 @@
     }
    ],
    "cinema": "Massaua Cityplex",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Avengers - Doomsday",
@@ -683,7 +757,7 @@
     }
    ],
    "cinema": "Massaua Cityplex",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
@@ -696,7 +770,7 @@
     }
    ],
    "cinema": "Massaua Cityplex",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "I Swear - È Più Forte Di Me",
@@ -717,7 +791,7 @@
     }
    ],
    "cinema": "Massimo (MNC)",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
@@ -738,7 +812,7 @@
     }
    ],
    "cinema": "Massimo (MNC)",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Minotaur",
@@ -755,12 +829,12 @@
     }
    ],
    "cinema": "Massimo (MNC)",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Dinosauri",
-   "year": 1991,
-   "slug": "dinosauri",
+   "title": "Baby - Il Segreto Della Leggenda Perduta",
+   "year": 1985,
+   "slug": "baby-il-segreto-della-leggenda-perduta",
    "times": [
     {
      "t": "16:00",
@@ -768,7 +842,7 @@
     }
    ],
    "cinema": "Massimo (MNC)",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Rocky Sono Io",
@@ -789,7 +863,7 @@
     }
    ],
    "cinema": "Movie Planet Lux",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Dune - Parte Tre",
@@ -810,7 +884,7 @@
     }
    ],
    "cinema": "Movie Planet Lux",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Avengers - Doomsday",
@@ -823,7 +897,7 @@
     }
    ],
    "cinema": "Movie Planet Lux",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
@@ -844,7 +918,7 @@
     }
    ],
    "cinema": "Movie Planet Lux",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "The Debut - La Grande Occasione",
@@ -865,7 +939,7 @@
     }
    ],
    "cinema": "Nazionale",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "I Swear - È Più Forte Di Me",
@@ -886,7 +960,7 @@
     }
    ],
    "cinema": "Nazionale",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
@@ -907,7 +981,7 @@
     }
    ],
    "cinema": "Nazionale",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Succederà Questa Notte",
@@ -932,7 +1006,7 @@
     }
    ],
    "cinema": "Nazionale",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Salute!",
@@ -953,7 +1027,7 @@
     }
    ],
    "cinema": "Reposi",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Rocky Sono Io",
@@ -974,7 +1048,7 @@
     }
    ],
    "cinema": "Reposi",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Angry Birds 3 - Terremoto In Famiglia",
@@ -987,7 +1061,7 @@
     }
    ],
    "cinema": "Reposi",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Bentornati Al Sud",
@@ -1012,7 +1086,7 @@
     }
    ],
    "cinema": "Reposi",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Jumanji - Open World",
@@ -1029,7 +1103,7 @@
     }
    ],
    "cinema": "Reposi",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Avengers - Doomsday",
@@ -1050,7 +1124,7 @@
     }
    ],
    "cinema": "Reposi",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
@@ -1067,7 +1141,7 @@
     }
    ],
    "cinema": "Reposi",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Salute!",
@@ -1092,7 +1166,7 @@
     }
    ],
    "cinema": "Romano",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Un Talento Per Il Crimine",
@@ -1109,7 +1183,7 @@
     }
    ],
    "cinema": "Romano",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Fjord",
@@ -1130,7 +1204,7 @@
     }
    ],
    "cinema": "Romano",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Wild Horse Nine",
@@ -1147,7 +1221,46 @@
     }
    ],
    "cinema": "Romano",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "È Andata Così",
+   "year": 2026,
+   "slug": "e-andata-cosi",
+   "times": [
+    {
+     "t": "21:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Teatro Monterosa",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Se Domani Non Torno",
+   "year": 2026,
+   "slug": "se-domani-non-torno",
+   "times": [
+    {
+     "t": "18:30",
+     "vo": false
+    }
+   ],
+   "cinema": "Teatro Monterosa",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Il Re Dei Re - La Più Grande Storia Mai Raccontata",
+   "year": 2025,
+   "slug": "il-re-dei-re-la-piu-grande-storia-mai-raccontata",
+   "times": [
+    {
+     "t": "16:00",
+     "vo": false
+    }
+   ],
+   "cinema": "Teatro Monterosa",
+   "date": "2027-01-02"
   },
   {
    "title": "Salute!",
@@ -1155,41 +1268,16 @@
    "slug": "salute",
    "times": [
     {
-     "t": "13:50",
+     "t": "13:15",
      "vo": false
     },
     {
-     "t": "15:50",
+     "t": "15:45",
      "vo": false
     }
    ],
    "cinema": "The Space Torino",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Rocky Sono Io",
-   "year": 2026,
-   "slug": "rocky-sono-io",
-   "times": [
-    {
-     "t": "14:20",
-     "vo": false
-    },
-    {
-     "t": "17:20",
-     "vo": false
-    },
-    {
-     "t": "21:00",
-     "vo": false
-    },
-    {
-     "t": "22:00",
-     "vo": false
-    }
-   ],
-   "cinema": "The Space Torino",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Werwulf",
@@ -1197,11 +1285,11 @@
    "slug": "werwulf",
    "times": [
     {
-     "t": "11:00",
+     "t": "12:40",
      "vo": false
     },
     {
-     "t": "16:20",
+     "t": "16:10",
      "vo": false
     },
     {
@@ -1218,7 +1306,32 @@
     }
    ],
    "cinema": "The Space Torino",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Rocky Sono Io",
+   "year": 2026,
+   "slug": "rocky-sono-io",
+   "times": [
+    {
+     "t": "14:20",
+     "vo": false
+    },
+    {
+     "t": "17:20",
+     "vo": false
+    },
+    {
+     "t": "19:30",
+     "vo": false
+    },
+    {
+     "t": "21:00",
+     "vo": false
+    }
+   ],
+   "cinema": "The Space Torino",
+   "date": "2027-01-02"
   },
   {
    "title": "Angry Birds 3 - Terremoto In Famiglia",
@@ -1226,20 +1339,20 @@
    "slug": "angry-birds-3-terremoto-in-famiglia",
    "times": [
     {
-     "t": "11:10",
+     "t": "11:00",
      "vo": false
     },
     {
-     "t": "13:35",
+     "t": "14:30",
      "vo": false
     },
     {
-     "t": "16:05",
+     "t": "17:00",
      "vo": false
     }
    ],
    "cinema": "The Space Torino",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Bentornati Al Sud",
@@ -1247,11 +1360,11 @@
    "slug": "bentornati-al-sud",
    "times": [
     {
-     "t": "11:00",
+     "t": "11:50",
      "vo": false
     },
     {
-     "t": "13:40",
+     "t": "13:30",
      "vo": false
     },
     {
@@ -1259,7 +1372,7 @@
      "vo": false
     },
     {
-     "t": "16:20",
+     "t": "16:30",
      "vo": false
     },
     {
@@ -1277,10 +1390,14 @@
     {
      "t": "21:40",
      "vo": false
+    },
+    {
+     "t": "22:30",
+     "vo": false
     }
    ],
    "cinema": "The Space Torino",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Jumanji - Open World",
@@ -1292,24 +1409,20 @@
      "vo": false
     },
     {
-     "t": "12:35",
-     "vo": false
-    },
-    {
      "t": "15:55",
      "vo": false
     },
     {
-     "t": "18:20",
+     "t": "18:15",
      "vo": false
     },
     {
-     "t": "21:15",
+     "t": "21:10",
      "vo": false
     }
    ],
    "cinema": "The Space Torino",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Dune - Parte Tre",
@@ -1317,7 +1430,7 @@
    "slug": "dune-parte-tre",
    "times": [
     {
-     "t": "12:20",
+     "t": "12:30",
      "vo": false
     },
     {
@@ -1326,7 +1439,7 @@
     }
    ],
    "cinema": "The Space Torino",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Avengers - Doomsday",
@@ -1335,6 +1448,10 @@
    "times": [
     {
      "t": "11:05",
+     "vo": false
+    },
+    {
+     "t": "13:00",
      "vo": false
     },
     {
@@ -1351,7 +1468,7 @@
     }
    ],
    "cinema": "The Space Torino",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
@@ -1364,24 +1481,7 @@
     }
    ],
    "cinema": "The Space Torino",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Cambiare L'Acqua Ai Fiori",
-   "year": 2026,
-   "slug": "cambiare-lacqua-ai-fiori",
-   "times": [
-    {
-     "t": "12:40",
-     "vo": false
-    },
-    {
-     "t": "18:40",
-     "vo": false
-    }
-   ],
-   "cinema": "The Space Torino",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "The Debut - La Grande Occasione",
@@ -1398,7 +1498,7 @@
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Salute!",
@@ -1406,37 +1506,16 @@
    "slug": "salute",
    "times": [
     {
+     "t": "11:20",
+     "vo": false
+    },
+    {
      "t": "17:00",
      "vo": false
-    },
-    {
-     "t": "20:30",
-     "vo": false
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Rocky Sono Io",
-   "year": 2026,
-   "slug": "rocky-sono-io",
-   "times": [
-    {
-     "t": "16:20",
-     "vo": false
-    },
-    {
-     "t": "19:20",
-     "vo": false
-    },
-    {
-     "t": "22:30",
-     "vo": false
-    }
-   ],
-   "cinema": "UCI Lingotto",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Werwulf",
@@ -1444,7 +1523,7 @@
    "slug": "werwulf",
    "times": [
     {
-     "t": "13:30",
+     "t": "11:00",
      "vo": true
     },
     {
@@ -1464,18 +1543,47 @@
      "vo": false
     },
     {
-     "t": "23:20",
+     "t": "23:40",
      "vo": false
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Rocky Sono Io",
+   "year": 2026,
+   "slug": "rocky-sono-io",
+   "times": [
+    {
+     "t": "10:00",
+     "vo": false
+    },
+    {
+     "t": "16:20",
+     "vo": false
+    },
+    {
+     "t": "19:20",
+     "vo": false
+    },
+    {
+     "t": "22:30",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
+   "date": "2027-01-02"
   },
   {
    "title": "Angry Birds 3 - Terremoto In Famiglia",
    "year": 2026,
    "slug": "angry-birds-3-terremoto-in-famiglia",
    "times": [
+    {
+     "t": "10:10",
+     "vo": false
+    },
     {
      "t": "14:00",
      "vo": false
@@ -1490,7 +1598,7 @@
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Bentornati Al Sud",
@@ -1498,7 +1606,15 @@
    "slug": "bentornati-al-sud",
    "times": [
     {
-     "t": "13:50",
+     "t": "10:30",
+     "vo": false
+    },
+    {
+     "t": "11:40",
+     "vo": false
+    },
+    {
+     "t": "13:20",
      "vo": false
     },
     {
@@ -1531,7 +1647,7 @@
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Jumanji - Open World",
@@ -1539,7 +1655,7 @@
    "slug": "jumanji-open-world",
    "times": [
     {
-     "t": "13:40",
+     "t": "11:10",
      "vo": false
     },
     {
@@ -1564,7 +1680,7 @@
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Dune - Parte Tre",
@@ -1572,7 +1688,11 @@
    "slug": "dune-parte-tre",
    "times": [
     {
-     "t": "14:30",
+     "t": "10:40",
+     "vo": true
+    },
+    {
+     "t": "14:40",
      "vo": false
     },
     {
@@ -1581,13 +1701,25 @@
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Avengers - Doomsday",
    "year": 2026,
    "slug": "avengers-doomsday",
    "times": [
+    {
+     "t": "10:50",
+     "vo": false
+    },
+    {
+     "t": "11:30",
+     "vo": true
+    },
+    {
+     "t": "13:00",
+     "vo": false
+    },
     {
      "t": "14:20",
      "vo": false
@@ -1597,11 +1729,15 @@
      "vo": false
     },
     {
+     "t": "18:30",
+     "vo": false
+    },
+    {
      "t": "20:10",
      "vo": false
     },
     {
-     "t": "21:20",
+     "t": "21:30",
      "vo": false
     },
     {
@@ -1610,7 +1746,7 @@
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Nella Gioia E Nel Dolore",
@@ -1620,23 +1756,31 @@
     {
      "t": "15:00",
      "vo": false
-    }
-   ],
-   "cinema": "UCI Lingotto",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Cambiare L'Acqua Ai Fiori",
-   "year": 2026,
-   "slug": "cambiare-lacqua-ai-fiori",
-   "times": [
+    },
     {
-     "t": "18:30",
+     "t": "20:30",
      "vo": false
     }
    ],
    "cinema": "UCI Lingotto",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Hexe - Il Regno Delle Streghe",
+   "year": 2026,
+   "slug": "hexe-il-regno-delle-streghe",
+   "times": [
+    {
+     "t": "10:20",
+     "vo": false
+    },
+    {
+     "t": "13:50",
+     "vo": false
+    }
+   ],
+   "cinema": "UCI Lingotto",
+   "date": "2027-01-02"
   }
  ]
 }

@@ -1762,5 +1762,17 @@
   "tmdb": 41585,
   "url": "https://letterboxd.com/pippega/film/mary-forever/",
   "review": ""
+ },
+ "letterboxd-watch-1672070791": {
+  "guid": "letterboxd-watch-1672070791",
+  "title": "The Whisper Man",
+  "year": 2026,
+  "rating": 3.5,
+  "like": false,
+  "rewatch": false,
+  "watched": "2027-01-01",
+  "tmdb": 860508,
+  "url": "https://letterboxd.com/pippega/film/the-whisper-man/",
+  "review": ""
  }
 }
